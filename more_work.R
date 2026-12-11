@@ -5,13 +5,13 @@ portfolio_urls <- if (identical(Sys.getenv("PORTFOLIO_LOCAL"), "1")) {
        revenue    = "http://127.0.0.1:7461/",
        enrollment = "http://127.0.0.1:7462/",
        species    = "https://jakeklyn.shinyapps.io/species-explorer/",
-       film       = "https://jakeklyn.shinyapps.io/film/")
+       film       = "https://jakeklyn-film.softshoulder-site.workers.dev/")
 } else {
   list(portfolio  = "https://jakeklyn.shinyapps.io/portfolio/",
        revenue    = "https://jakeklyn.shinyapps.io/revenue-forecast/",
        enrollment = "https://jakeklyn.shinyapps.io/enrollment-report/",
        species    = "https://jakeklyn.shinyapps.io/species-explorer/",
-       film       = "https://jakeklyn.shinyapps.io/film/")
+       film       = "https://jakeklyn-film.softshoulder-site.workers.dev/")
 }
 
 portfolio_titles <- c(revenue = "Revenue forecast", enrollment = "Enrollment report", species = "Species Explorer")
