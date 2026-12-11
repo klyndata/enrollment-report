@@ -7,11 +7,11 @@ portfolio_urls <- if (identical(Sys.getenv("PORTFOLIO_LOCAL"), "1")) {
        species    = "https://jakeklyn.shinyapps.io/species-explorer/",
        film       = "https://jakeklyn-film.softshoulder-site.workers.dev/")
 } else {
-  list(portfolio  = "https://jakeklyn.shinyapps.io/portfolio/",
+  list(portfolio  = "https://jakeklyn.com/",
        revenue    = "https://jakeklyn.shinyapps.io/revenue-forecast/",
        enrollment = "https://jakeklyn.shinyapps.io/enrollment-report/",
        species    = "https://jakeklyn.shinyapps.io/species-explorer/",
-       film       = "https://jakeklyn-film.softshoulder-site.workers.dev/")
+       film       = "https://film.jakeklyn.com/")
 }
 
 portfolio_titles <- c(revenue = "Revenue forecast", enrollment = "Enrollment report", species = "Species Explorer")
