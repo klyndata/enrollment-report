@@ -38,11 +38,12 @@ if(/[?&]notrack/.test(location.search))s.setItem("visit-ignore","1");
 if(s.getItem("visit-ignore")){if(now-(+s.getItem("visit-owner")||0)>36e5){s.setItem("visit-owner",now);navigator.sendBeacon(E,JSON.stringify({app:APP,event:"owner"}));}return;}
 var send=function(o){o.app=APP;navigator.sendBeacon(E,JSON.stringify(o));};
 var t=null;try{t=JSON.parse(s.getItem("visit-trail"));}catch(e){}
-if(!t||now-t.last>18e5)t={last:now,secs:0,views:[],sent:""};
+var vc=null;try{vc=JSON.parse(s.getItem("visit-count"));}catch(e){}if(!vc)vc={n:0,first:now};
+if(!t||now-t.last>18e5){t={last:now,secs:0,views:[],sent:""};vc.n++;s.setItem("visit-count",JSON.stringify(vc));}
 if(t.views.indexOf(APP)<0)t.views.push(APP);
 t.last=now;s.setItem("visit-trail",JSON.stringify(t));
 var k="visit:"+APP;
-if(now-(+s.getItem(k)||0)>18e5){s.setItem(k,now);send({ref:document.referrer,page:location.pathname});}
+if(now-(+s.getItem(k)||0)>18e5){s.setItem(k,now);send({ref:document.referrer,page:location.pathname,visits:vc.n,first:vc.first});}
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href$=\'.pdf\']");if(a)send({event:"resume"});},true);
 var since=document.visibilityState==="visible"?Date.now():0;
 var flush=function(){var n=Date.now();if(since){t.secs+=(n-since)/1000;since=0;}t.last=n;
