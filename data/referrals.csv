@@ -1,0 +1,2004 @@
+"id","site","channel","referred","passed_prescreen","booked_visit","screened","enrolled","status","lost_at_step","reason"
+"R00001","Site 01","Patient advocacy group",2026-01-16,,,,,"Lost",1,"Did not meet criteria"
+"R00002","Site 02","Online ads",2026-01-20,2026-01-22,2026-02-02,2026-02-14,,"Lost",4,"Withdrew before randomization"
+"R00003","Site 02","Patient advocacy group",2026-01-21,2026-01-24,2026-01-27,2026-01-29,2026-02-13,"Enrolled",,
+"R00004","Site 02","Physician referral",2026-01-21,2026-01-27,2026-02-11,,,"Lost",3,"Withdrew"
+"R00005","Site 02","Online ads",2026-01-23,2026-01-27,2026-01-31,2026-02-07,,"Lost",4,"Exclusion found at visit"
+"R00006","Site 01","Physician referral",2026-01-26,2026-01-30,2026-02-07,2026-02-15,2026-03-08,"Enrolled",,
+"R00007","Site 02","Patient advocacy group",2026-01-26,,,,,"Lost",1,"Did not meet criteria"
+"R00008","Site 01","Online ads",2026-01-27,2026-01-29,,,,"Lost",2,"Declined after learning more"
+"R00009","Site 02","Online ads",2026-01-27,2026-01-31,2026-02-04,,,"Lost",3,"Withdrew"
+"R00010","Site 02","Online ads",2026-01-27,,,,,"Lost",1,"Did not meet criteria"
+"R00011","Site 01","Online ads",2026-01-28,,,,,"Lost",1,"Did not meet criteria"
+"R00012","Site 02","Physician referral",2026-01-28,2026-01-30,2026-02-03,2026-02-11,,"Lost",4,"Lab results out of range"
+"R00013","Site 01","Patient advocacy group",2026-01-29,2026-02-02,2026-02-15,2026-02-27,2026-03-18,"Enrolled",,
+"R00014","Site 01","Online ads",2026-01-30,,,,,"Lost",1,"Did not meet criteria"
+"R00015","Site 01","Online ads",2026-01-31,,,,,"Lost",1,"Did not meet criteria"
+"R00016","Site 04","Online ads",2026-02-02,2026-02-05,,,,"Lost",2,"Declined after learning more"
+"R00017","Site 04","Physician referral",2026-02-02,2026-02-06,,,,"Lost",2,"Declined after learning more"
+"R00018","Site 03","Patient advocacy group",2026-02-03,,,,,"Lost",1,"Not interested"
+"R00019","Site 03","Online ads",2026-02-03,,,,,"Lost",1,"Did not meet criteria"
+"R00020","Site 01","Patient advocacy group",2026-02-04,,,,,"Lost",1,"Did not meet criteria"
+"R00021","Site 03","Patient advocacy group",2026-02-04,2026-02-08,2026-02-11,2026-03-15,2026-04-09,"Enrolled",,
+"R00022","Site 03","Physician referral",2026-02-04,2026-02-12,2026-02-14,2026-02-26,2026-03-06,"Enrolled",,
+"R00023","Site 04","Online ads",2026-02-05,,,,,"Lost",1,"Could not be reached"
+"R00024","Site 01","Patient advocacy group",2026-02-06,,,,,"Lost",1,"Did not meet criteria"
+"R00025","Site 04","Patient advocacy group",2026-02-06,2026-02-08,2026-02-12,2026-03-02,2026-03-10,"Enrolled",,
+"R00026","Site 04","Physician referral",2026-02-06,,,,,"Lost",1,"Did not meet criteria"
+"R00027","Site 04","Physician referral",2026-02-07,2026-02-11,,,,"Lost",2,"Too far to travel"
+"R00028","Site 03","Online ads",2026-02-09,,,,,"Lost",1,"Could not be reached"
+"R00029","Site 01","Physician referral",2026-02-10,2026-02-12,2026-02-18,2026-02-24,,"Lost",4,"Exclusion found at visit"
+"R00030","Site 02","Online ads",2026-02-10,2026-02-15,,,,"Lost",2,"Declined after learning more"
+"R00031","Site 02","Online ads",2026-02-11,2026-02-13,2026-02-17,2026-03-20,2026-04-01,"Enrolled",,
+"R00032","Site 04","Online ads",2026-02-11,,,,,"Lost",1,"Did not meet criteria"
+"R00033","Site 04","Physician referral",2026-02-11,2026-02-14,2026-02-20,2026-03-05,2026-03-22,"Enrolled",,
+"R00034","Site 02","Patient advocacy group",2026-02-12,,,,,"Lost",1,"Did not meet criteria"
+"R00035","Site 04","Physician referral",2026-02-12,2026-02-14,2026-02-15,2026-03-05,2026-03-24,"Enrolled",,
+"R00036","Site 01","Physician referral",2026-02-13,2026-02-16,2026-02-20,2026-02-25,2026-03-20,"Enrolled",,
+"R00037","Site 03","Physician referral",2026-02-13,2026-02-23,2026-02-26,2026-03-09,,"Lost",4,"Lab results out of range"
+"R00038","Site 02","Patient advocacy group",2026-02-17,,,,,"Lost",1,"Could not be reached"
+"R00039","Site 01","Patient advocacy group",2026-02-18,2026-02-23,,,,"Lost",2,"Too far to travel"
+"R00040","Site 01","Online ads",2026-02-18,,,,,"Lost",1,"Did not meet criteria"
+"R00041","Site 02","Online ads",2026-02-18,2026-02-21,2026-03-02,2026-03-03,2026-03-16,"Enrolled",,
+"R00042","Site 04","Online ads",2026-02-18,2026-02-21,2026-02-28,2026-03-04,2026-03-17,"Enrolled",,
+"R00043","Site 04","Patient advocacy group",2026-02-19,,,,,"Lost",1,"Could not be reached"
+"R00044","Site 02","Online ads",2026-02-20,,,,,"Lost",1,"Did not meet criteria"
+"R00045","Site 02","Patient advocacy group",2026-02-20,,,,,"Lost",1,"Not interested"
+"R00046","Site 03","Patient advocacy group",2026-02-20,2026-02-23,2026-02-28,,,"Lost",3,"Missed the visit"
+"R00047","Site 01","Patient advocacy group",2026-02-22,,,,,"Lost",1,"Could not be reached"
+"R00048","Site 02","Patient advocacy group",2026-02-22,2026-02-28,2026-03-09,2026-03-10,2026-04-03,"Enrolled",,
+"R00049","Site 01","Physician referral",2026-02-23,2026-02-26,2026-02-28,2026-03-04,2026-03-15,"Enrolled",,
+"R00050","Site 03","Online ads",2026-02-23,,,,,"Lost",1,"Did not meet criteria"
+"R00051","Site 04","Online ads",2026-02-23,,,,,"Lost",1,"Not interested"
+"R00052","Site 05","Online ads",2026-02-23,,,,,"Lost",1,"Did not meet criteria"
+"R00053","Site 04","Online ads",2026-02-24,2026-02-26,2026-03-01,2026-03-06,2026-03-22,"Enrolled",,
+"R00054","Site 04","Patient advocacy group",2026-02-24,2026-02-26,2026-03-10,2026-03-10,2026-04-05,"Enrolled",,
+"R00055","Site 01","Online ads",2026-02-25,2026-02-27,2026-03-05,2026-03-08,2026-04-07,"Enrolled",,
+"R00056","Site 02","Patient advocacy group",2026-02-25,,,,,"Lost",1,"Did not meet criteria"
+"R00057","Site 01","Patient advocacy group",2026-02-26,2026-03-02,2026-03-14,,,"Lost",3,"Withdrew"
+"R00058","Site 02","Online ads",2026-02-26,,,,,"Lost",1,"Did not meet criteria"
+"R00059","Site 02","Online ads",2026-02-27,,,,,"Lost",1,"Did not meet criteria"
+"R00060","Site 05","Patient advocacy group",2026-02-27,,,,,"Lost",1,"Could not be reached"
+"R00061","Site 02","Patient advocacy group",2026-02-28,,,,,"Lost",1,"Did not meet criteria"
+"R00062","Site 05","Physician referral",2026-03-01,2026-03-05,2026-03-06,2026-03-18,,"Lost",4,"Exclusion found at visit"
+"R00063","Site 07","Patient advocacy group",2026-03-02,2026-03-09,2026-03-16,2026-03-19,2026-04-02,"Enrolled",,
+"R00064","Site 07","Patient advocacy group",2026-03-02,,,,,"Lost",1,"Did not meet criteria"
+"R00065","Site 01","Physician referral",2026-03-03,2026-03-06,2026-03-13,2026-03-23,2026-04-09,"Enrolled",,
+"R00066","Site 03","Online ads",2026-03-03,2026-03-05,,,,"Lost",2,"Too far to travel"
+"R00067","Site 01","Physician referral",2026-03-04,2026-03-09,2026-03-11,2026-03-21,,"Lost",4,"Lab results out of range"
+"R00068","Site 04","Physician referral",2026-03-04,2026-03-06,2026-03-12,2026-03-24,,"Lost",4,"Exclusion found at visit"
+"R00069","Site 04","Physician referral",2026-03-04,2026-03-06,2026-03-12,2026-04-17,,"Lost",4,"Lab results out of range"
+"R00070","Site 05","Online ads",2026-03-04,,,,,"Lost",1,"Did not meet criteria"
+"R00071","Site 07","Online ads",2026-03-04,,,,,"Lost",1,"Could not be reached"
+"R00072","Site 07","Physician referral",2026-03-04,2026-03-07,2026-03-11,,,"Lost",3,"Withdrew"
+"R00073","Site 01","Physician referral",2026-03-05,2026-03-11,2026-03-15,2026-03-19,2026-04-01,"Enrolled",,
+"R00074","Site 05","Physician referral",2026-03-05,2026-03-07,2026-03-14,2026-03-17,2026-04-05,"Enrolled",,
+"R00075","Site 05","Patient advocacy group",2026-03-05,2026-03-07,,,,"Lost",2,"Declined after learning more"
+"R00076","Site 04","Online ads",2026-03-06,2026-03-08,,,,"Lost",2,"Declined after learning more"
+"R00077","Site 06","Online ads",2026-03-06,,,,,"Lost",1,"Did not meet criteria"
+"R00078","Site 06","Online ads",2026-03-06,2026-03-09,2026-03-11,2026-03-23,2026-05-11,"Enrolled",,
+"R00079","Site 01","Online ads",2026-03-07,,,,,"Lost",1,"Did not meet criteria"
+"R00080","Site 02","Online ads",2026-03-07,,,,,"Lost",1,"Could not be reached"
+"R00081","Site 07","Physician referral",2026-03-07,2026-03-12,2026-03-17,2026-04-14,2026-05-12,"Enrolled",,
+"R00082","Site 02","Online ads",2026-03-08,,,,,"Lost",1,"Did not meet criteria"
+"R00083","Site 05","Physician referral",2026-03-08,,,,,"Lost",1,"Did not meet criteria"
+"R00084","Site 03","Physician referral",2026-03-09,,,,,"Lost",1,"Could not be reached"
+"R00085","Site 05","Physician referral",2026-03-09,,,,,"Lost",1,"Could not be reached"
+"R00086","Site 07","Online ads",2026-03-09,2026-03-11,2026-03-16,,,"Lost",3,"Missed the visit"
+"R00087","Site 07","Patient advocacy group",2026-03-09,2026-03-14,2026-03-23,2026-04-07,,"Lost",4,"Lab results out of range"
+"R00088","Site 04","Physician referral",2026-03-10,2026-03-12,2026-03-17,2026-03-31,2026-04-15,"Enrolled",,
+"R00089","Site 05","Patient advocacy group",2026-03-10,,,,,"Lost",1,"Not interested"
+"R00090","Site 06","Online ads",2026-03-10,,,,,"Lost",1,"Did not meet criteria"
+"R00091","Site 06","Online ads",2026-03-10,,,,,"Lost",1,"Could not be reached"
+"R00092","Site 01","Patient advocacy group",2026-03-11,,,,,"Lost",1,"Could not be reached"
+"R00093","Site 03","Online ads",2026-03-11,2026-03-13,,,,"Lost",2,"Could not be reached"
+"R00094","Site 05","Online ads",2026-03-11,2026-03-14,2026-03-16,2026-03-24,,"Lost",4,"Exclusion found at visit"
+"R00095","Site 06","Online ads",2026-03-11,,,,,"Lost",1,"Did not meet criteria"
+"R00096","Site 01","Online ads",2026-03-12,2026-03-15,2026-03-18,2026-03-19,2026-04-05,"Enrolled",,
+"R00097","Site 05","Physician referral",2026-03-12,,,,,"Lost",1,"Did not meet criteria"
+"R00098","Site 07","Online ads",2026-03-12,,,,,"Lost",1,"Did not meet criteria"
+"R00099","Site 07","Physician referral",2026-03-12,,,,,"Lost",1,"Could not be reached"
+"R00100","Site 05","Online ads",2026-03-13,,,,,"Lost",1,"Did not meet criteria"
+"R00101","Site 03","Online ads",2026-03-14,,,,,"Lost",1,"Could not be reached"
+"R00102","Site 03","Physician referral",2026-03-14,2026-03-16,2026-03-19,2026-04-06,,"Lost",4,"Exclusion found at visit"
+"R00103","Site 01","Online ads",2026-03-16,,,,,"Lost",1,"Not interested"
+"R00104","Site 01","Online ads",2026-03-16,,,,,"Lost",1,"Could not be reached"
+"R00105","Site 03","Online ads",2026-03-16,,,,,"Lost",1,"Could not be reached"
+"R00106","Site 04","Online ads",2026-03-16,,,,,"Lost",1,"Did not meet criteria"
+"R00107","Site 04","Patient advocacy group",2026-03-16,,,,,"Lost",1,"Did not meet criteria"
+"R00108","Site 06","Patient advocacy group",2026-03-16,,,,,"Lost",1,"Not interested"
+"R00109","Site 08","Physician referral",2026-03-16,,,,,"Lost",1,"Could not be reached"
+"R00110","Site 01","Physician referral",2026-03-17,,,,,"Lost",1,"Did not meet criteria"
+"R00111","Site 02","Patient advocacy group",2026-03-17,,,,,"Lost",1,"Did not meet criteria"
+"R00112","Site 05","Physician referral",2026-03-17,2026-03-21,2026-04-01,2026-04-12,,"Lost",4,"Exclusion found at visit"
+"R00113","Site 07","Online ads",2026-03-17,,,,,"Lost",1,"Not interested"
+"R00114","Site 01","Online ads",2026-03-18,,,,,"Lost",1,"Did not meet criteria"
+"R00115","Site 02","Online ads",2026-03-19,,,,,"Lost",1,"Did not meet criteria"
+"R00116","Site 04","Online ads",2026-03-19,,,,,"Lost",1,"Did not meet criteria"
+"R00117","Site 05","Patient advocacy group",2026-03-19,2026-03-26,,,,"Lost",2,"Too far to travel"
+"R00118","Site 06","Online ads",2026-03-19,,,,,"Lost",1,"Could not be reached"
+"R00119","Site 02","Patient advocacy group",2026-03-20,2026-03-23,2026-03-31,2026-04-13,2026-04-24,"Enrolled",,
+"R00120","Site 02","Physician referral",2026-03-20,,,,,"Lost",1,"Could not be reached"
+"R00121","Site 03","Online ads",2026-03-20,,,,,"Lost",1,"Could not be reached"
+"R00122","Site 03","Patient advocacy group",2026-03-20,2026-03-23,,,,"Lost",2,"Declined after learning more"
+"R00123","Site 07","Patient advocacy group",2026-03-20,,,,,"Lost",1,"Did not meet criteria"
+"R00124","Site 07","Patient advocacy group",2026-03-20,2026-03-25,,,,"Lost",2,"Declined after learning more"
+"R00125","Site 07","Physician referral",2026-03-20,2026-03-21,2026-03-23,2026-03-27,,"Lost",4,"Lab results out of range"
+"R00126","Site 07","Online ads",2026-03-21,2026-03-23,2026-03-29,,,"Lost",3,"Missed the visit"
+"R00127","Site 03","Physician referral",2026-03-22,,,,,"Lost",1,"Did not meet criteria"
+"R00128","Site 01","Physician referral",2026-03-23,2026-03-28,,,,"Lost",2,"Declined after learning more"
+"R00129","Site 03","Patient advocacy group",2026-03-23,2026-03-27,2026-04-04,2026-04-06,2026-05-04,"Enrolled",,
+"R00130","Site 03","Physician referral",2026-03-23,,,,,"Lost",1,"Did not meet criteria"
+"R00131","Site 03","Physician referral",2026-03-23,2026-03-24,2026-03-29,2026-04-03,2026-04-17,"Enrolled",,
+"R00132","Site 05","Physician referral",2026-03-23,2026-03-25,,,,"Lost",2,"Too far to travel"
+"R00133","Site 05","Online ads",2026-03-23,,,,,"Lost",1,"Did not meet criteria"
+"R00134","Site 07","Physician referral",2026-03-23,,,,,"Lost",1,"Did not meet criteria"
+"R00135","Site 01","Physician referral",2026-03-24,2026-03-29,,,,"Lost",2,"Could not be reached"
+"R00136","Site 02","Patient advocacy group",2026-03-24,,,,,"Lost",1,"Could not be reached"
+"R00137","Site 02","Physician referral",2026-03-24,2026-03-31,2026-04-04,2026-04-21,,"Lost",4,"Lab results out of range"
+"R00138","Site 03","Online ads",2026-03-24,,,,,"Lost",1,"Did not meet criteria"
+"R00139","Site 01","Online ads",2026-03-25,,,,,"Lost",1,"Did not meet criteria"
+"R00140","Site 01","Online ads",2026-03-25,,,,,"Lost",1,"Did not meet criteria"
+"R00141","Site 03","Patient advocacy group",2026-03-25,,,,,"Lost",1,"Could not be reached"
+"R00142","Site 05","Patient advocacy group",2026-03-25,,,,,"Lost",1,"Did not meet criteria"
+"R00143","Site 02","Patient advocacy group",2026-03-26,2026-03-29,2026-04-05,2026-04-13,2026-04-25,"Enrolled",,
+"R00144","Site 03","Online ads",2026-03-26,,,,,"Lost",1,"Not interested"
+"R00145","Site 04","Patient advocacy group",2026-03-26,,,,,"Lost",1,"Did not meet criteria"
+"R00146","Site 08","Patient advocacy group",2026-03-26,2026-03-30,2026-04-10,2026-04-23,2026-05-04,"Enrolled",,
+"R00147","Site 08","Online ads",2026-03-26,2026-03-29,2026-03-31,,,"Lost",3,"Withdrew"
+"R00148","Site 01","Physician referral",2026-03-27,2026-03-29,2026-04-01,2026-04-07,2026-04-25,"Enrolled",,
+"R00149","Site 06","Patient advocacy group",2026-03-27,,,,,"Lost",1,"Could not be reached"
+"R00150","Site 06","Online ads",2026-03-27,,,,,"Lost",1,"Did not meet criteria"
+"R00151","Site 02","Online ads",2026-03-28,,,,,"Lost",1,"Did not meet criteria"
+"R00152","Site 02","Physician referral",2026-03-29,,,,,"Lost",1,"Could not be reached"
+"R00153","Site 04","Physician referral",2026-03-29,2026-04-04,2026-04-06,2026-06-17,,"Lost",4,"Lab results out of range"
+"R00154","Site 05","Physician referral",2026-03-29,2026-03-31,,,,"Lost",2,"Could not be reached"
+"R00155","Site 01","Physician referral",2026-03-30,,,,,"Lost",1,"Could not be reached"
+"R00156","Site 03","Online ads",2026-03-30,,,,,"Lost",1,"Could not be reached"
+"R00157","Site 04","Patient advocacy group",2026-03-30,,,,,"Lost",1,"Could not be reached"
+"R00158","Site 05","Physician referral",2026-03-30,2026-04-01,2026-04-04,,,"Lost",3,"Missed the visit"
+"R00159","Site 05","Online ads",2026-03-30,2026-04-01,2026-04-08,,,"Lost",3,"Missed the visit"
+"R00160","Site 01","Physician referral",2026-03-31,2026-04-02,2026-04-10,2026-04-20,2026-04-30,"Enrolled",,
+"R00161","Site 01","Online ads",2026-03-31,,,,,"Lost",1,"Did not meet criteria"
+"R00162","Site 01","Physician referral",2026-03-31,2026-04-03,2026-04-07,2026-04-25,2026-05-21,"Enrolled",,
+"R00163","Site 02","Online ads",2026-03-31,,,,,"Lost",1,"Did not meet criteria"
+"R00164","Site 03","Patient advocacy group",2026-03-31,2026-04-04,2026-04-11,2026-04-17,,"Lost",4,"Exclusion found at visit"
+"R00165","Site 04","Patient advocacy group",2026-03-31,,,,,"Lost",1,"Not interested"
+"R00166","Site 01","Patient advocacy group",2026-04-01,,,,,"Lost",1,"Did not meet criteria"
+"R00167","Site 02","Physician referral",2026-04-01,2026-04-04,,,,"Lost",2,"Could not be reached"
+"R00168","Site 02","Physician referral",2026-04-01,2026-04-04,2026-04-08,2026-04-20,2026-05-17,"Enrolled",,
+"R00169","Site 05","Online ads",2026-04-01,,,,,"Lost",1,"Did not meet criteria"
+"R00170","Site 05","Physician referral",2026-04-01,2026-04-03,2026-04-07,2026-04-29,2026-05-21,"Enrolled",,
+"R00171","Site 01","Physician referral",2026-04-02,,,,,"Lost",1,"Did not meet criteria"
+"R00172","Site 01","Online ads",2026-04-02,,,,,"Lost",1,"Did not meet criteria"
+"R00173","Site 01","Physician referral",2026-04-02,2026-04-06,,,,"Lost",2,"Declined after learning more"
+"R00174","Site 02","Physician referral",2026-04-02,2026-04-06,2026-04-09,2026-04-17,,"Lost",4,"Lab results out of range"
+"R00175","Site 03","Physician referral",2026-04-02,2026-04-06,2026-04-07,2026-04-19,2026-05-11,"Enrolled",,
+"R00176","Site 08","Physician referral",2026-04-02,,,,,"Lost",1,"Did not meet criteria"
+"R00177","Site 01","Online ads",2026-04-03,,,,,"Lost",1,"Could not be reached"
+"R00178","Site 02","Online ads",2026-04-03,2026-04-06,2026-04-09,2026-04-25,2026-05-07,"Enrolled",,
+"R00179","Site 04","Online ads",2026-04-03,,,,,"Lost",1,"Not interested"
+"R00180","Site 04","Physician referral",2026-04-03,2026-04-07,2026-04-10,2026-04-14,2026-05-03,"Enrolled",,
+"R00181","Site 06","Patient advocacy group",2026-04-03,2026-04-10,2026-04-17,2026-04-26,2026-05-15,"Enrolled",,
+"R00182","Site 08","Physician referral",2026-04-03,,,,,"Lost",1,"Not interested"
+"R00183","Site 02","Online ads",2026-04-04,,,,,"Lost",1,"Did not meet criteria"
+"R00184","Site 01","Patient advocacy group",2026-04-06,,,,,"Lost",1,"Did not meet criteria"
+"R00185","Site 02","Physician referral",2026-04-06,2026-04-14,,,,"Lost",2,"Declined after learning more"
+"R00186","Site 02","Online ads",2026-04-06,,,,,"Lost",1,"Could not be reached"
+"R00187","Site 03","Online ads",2026-04-06,,,,,"Lost",1,"Did not meet criteria"
+"R00188","Site 07","Patient advocacy group",2026-04-06,,,,,"Lost",1,"Did not meet criteria"
+"R00189","Site 07","Patient advocacy group",2026-04-06,2026-04-08,2026-04-14,2026-04-17,,"Lost",4,"Withdrew before randomization"
+"R00190","Site 08","Physician referral",2026-04-06,2026-04-08,,,,"Lost",2,"Could not be reached"
+"R00191","Site 01","Online ads",2026-04-07,,,,,"Lost",1,"Did not meet criteria"
+"R00192","Site 02","Physician referral",2026-04-07,2026-04-09,2026-04-16,2026-04-19,2026-05-16,"Enrolled",,
+"R00193","Site 02","Online ads",2026-04-07,,,,,"Lost",1,"Did not meet criteria"
+"R00194","Site 03","Online ads",2026-04-07,,,,,"Lost",1,"Could not be reached"
+"R00195","Site 03","Patient advocacy group",2026-04-07,2026-04-09,2026-04-13,2026-04-29,2026-05-18,"Enrolled",,
+"R00196","Site 03","Physician referral",2026-04-07,,,,,"Lost",1,"Did not meet criteria"
+"R00197","Site 05","Physician referral",2026-04-07,2026-04-11,2026-04-24,2026-04-27,,"Lost",4,"Exclusion found at visit"
+"R00198","Site 05","Physician referral",2026-04-07,2026-04-10,2026-04-18,2026-04-20,,"Lost",4,"Lab results out of range"
+"R00199","Site 05","Physician referral",2026-04-08,,,,,"Lost",1,"Did not meet criteria"
+"R00200","Site 05","Online ads",2026-04-08,,,,,"Lost",1,"Could not be reached"
+"R00201","Site 07","Physician referral",2026-04-08,2026-04-11,2026-04-13,2026-04-17,2026-05-09,"Enrolled",,
+"R00202","Site 08","Physician referral",2026-04-08,2026-04-12,2026-04-17,2026-05-09,2026-05-26,"Enrolled",,
+"R00203","Site 09","Online ads",2026-04-08,2026-04-13,,,,"Lost",2,"Too far to travel"
+"R00204","Site 01","Patient advocacy group",2026-04-09,2026-04-13,2026-04-18,2026-05-05,2026-05-22,"Enrolled",,
+"R00205","Site 02","Physician referral",2026-04-09,,,,,"Lost",1,"Not interested"
+"R00206","Site 03","Physician referral",2026-04-09,,,,,"Lost",1,"Could not be reached"
+"R00207","Site 07","Online ads",2026-04-09,,,,,"Lost",1,"Could not be reached"
+"R00208","Site 07","Physician referral",2026-04-09,2026-04-15,2026-04-23,,,"Lost",3,"Withdrew"
+"R00209","Site 07","Online ads",2026-04-09,,,,,"Lost",1,"Not interested"
+"R00210","Site 01","Online ads",2026-04-10,,,,,"Lost",1,"Did not meet criteria"
+"R00211","Site 03","Physician referral",2026-04-10,,,,,"Lost",1,"Did not meet criteria"
+"R00212","Site 03","Online ads",2026-04-10,2026-04-12,,,,"Lost",2,"Too far to travel"
+"R00213","Site 04","Patient advocacy group",2026-04-10,,,,,"Lost",1,"Did not meet criteria"
+"R00214","Site 04","Online ads",2026-04-10,2026-04-15,,,,"Lost",2,"Too far to travel"
+"R00215","Site 06","Physician referral",2026-04-10,2026-04-13,2026-04-20,2026-05-14,,"Lost",4,"Lab results out of range"
+"R00216","Site 07","Physician referral",2026-04-10,,,,,"Lost",1,"Did not meet criteria"
+"R00217","Site 07","Online ads",2026-04-10,2026-04-21,2026-04-26,2026-04-27,,"Lost",4,"Lab results out of range"
+"R00218","Site 08","Online ads",2026-04-10,,,,,"Lost",1,"Did not meet criteria"
+"R00219","Site 09","Physician referral",2026-04-10,,,,,"Lost",1,"Could not be reached"
+"R00220","Site 02","Patient advocacy group",2026-04-12,,,,,"Lost",1,"Not interested"
+"R00221","Site 07","Online ads",2026-04-12,,,,,"Lost",1,"Did not meet criteria"
+"R00222","Site 09","Physician referral",2026-04-12,2026-04-17,2026-04-28,2026-05-06,2026-05-22,"Enrolled",,
+"R00223","Site 01","Online ads",2026-04-13,2026-04-18,2026-04-21,2026-05-10,,"Lost",4,"Exclusion found at visit"
+"R00224","Site 03","Online ads",2026-04-13,,,,,"Lost",1,"Not interested"
+"R00225","Site 03","Physician referral",2026-04-13,,,,,"Lost",1,"Did not meet criteria"
+"R00226","Site 03","Patient advocacy group",2026-04-13,2026-04-20,,,,"Lost",2,"Declined after learning more"
+"R00227","Site 03","Patient advocacy group",2026-04-13,,,,,"Lost",1,"Could not be reached"
+"R00228","Site 03","Online ads",2026-04-13,,,,,"Lost",1,"Did not meet criteria"
+"R00229","Site 04","Physician referral",2026-04-13,,,,,"Lost",1,"Did not meet criteria"
+"R00230","Site 05","Physician referral",2026-04-13,2026-04-17,,,,"Lost",2,"Declined after learning more"
+"R00231","Site 07","Patient advocacy group",2026-04-13,2026-04-16,2026-04-22,2026-05-01,,"Lost",4,"Lab results out of range"
+"R00232","Site 07","Patient advocacy group",2026-04-13,2026-04-17,2026-04-20,2026-04-23,,"Lost",4,"Lab results out of range"
+"R00233","Site 01","Online ads",2026-04-14,,,,,"Lost",1,"Not interested"
+"R00234","Site 01","Online ads",2026-04-14,,,,,"Lost",1,"Did not meet criteria"
+"R00235","Site 04","Online ads",2026-04-14,2026-04-19,,,,"Lost",2,"Declined after learning more"
+"R00236","Site 04","Patient advocacy group",2026-04-14,2026-04-21,2026-04-25,2026-05-25,,"Lost",4,"Lab results out of range"
+"R00237","Site 08","Online ads",2026-04-14,,,,,"Lost",1,"Did not meet criteria"
+"R00238","Site 02","Online ads",2026-04-15,,,,,"Lost",1,"Did not meet criteria"
+"R00239","Site 03","Online ads",2026-04-15,,,,,"Lost",1,"Could not be reached"
+"R00240","Site 04","Patient advocacy group",2026-04-15,2026-04-18,2026-04-22,2026-07-08,2026-07-20,"Enrolled",,
+"R00241","Site 04","Online ads",2026-04-15,,,,,"Lost",1,"Could not be reached"
+"R00242","Site 04","Online ads",2026-04-15,,,,,"Lost",1,"Did not meet criteria"
+"R00243","Site 04","Online ads",2026-04-15,,,,,"Lost",1,"Did not meet criteria"
+"R00244","Site 05","Online ads",2026-04-15,,,,,"Lost",1,"Could not be reached"
+"R00245","Site 06","Online ads",2026-04-15,,,,,"Lost",1,"Did not meet criteria"
+"R00246","Site 07","Online ads",2026-04-15,,,,,"Lost",1,"Could not be reached"
+"R00247","Site 07","Online ads",2026-04-15,,,,,"Lost",1,"Did not meet criteria"
+"R00248","Site 02","Patient advocacy group",2026-04-16,2026-04-22,,,,"Lost",2,"Too far to travel"
+"R00249","Site 03","Physician referral",2026-04-16,,,,,"Lost",1,"Could not be reached"
+"R00250","Site 04","Patient advocacy group",2026-04-16,,,,,"Lost",1,"Did not meet criteria"
+"R00251","Site 05","Physician referral",2026-04-16,2026-04-19,2026-04-25,2026-05-03,2026-05-17,"Enrolled",,
+"R00252","Site 06","Online ads",2026-04-16,2026-04-19,,,,"Lost",2,"Declined after learning more"
+"R00253","Site 08","Physician referral",2026-04-16,,,,,"Lost",1,"Not interested"
+"R00254","Site 09","Online ads",2026-04-16,,,,,"Lost",1,"Did not meet criteria"
+"R00255","Site 02","Online ads",2026-04-17,,,,,"Lost",1,"Did not meet criteria"
+"R00256","Site 02","Physician referral",2026-04-17,2026-04-19,2026-04-29,2026-05-08,2026-05-21,"Enrolled",,
+"R00257","Site 02","Online ads",2026-04-17,2026-04-21,,,,"Lost",2,"Declined after learning more"
+"R00258","Site 03","Patient advocacy group",2026-04-17,,,,,"Lost",1,"Did not meet criteria"
+"R00259","Site 04","Online ads",2026-04-17,2026-04-20,,,,"Lost",2,"Too far to travel"
+"R00260","Site 05","Online ads",2026-04-17,2026-04-21,2026-04-23,2026-05-07,2026-05-26,"Enrolled",,
+"R00261","Site 06","Online ads",2026-04-17,,,,,"Lost",1,"Did not meet criteria"
+"R00262","Site 06","Physician referral",2026-04-17,2026-04-20,2026-04-26,2026-06-22,2026-07-25,"Enrolled",,
+"R00263","Site 07","Online ads",2026-04-17,,,,,"Lost",1,"Did not meet criteria"
+"R00264","Site 07","Physician referral",2026-04-17,2026-04-27,2026-05-02,2026-05-08,2026-06-01,"Enrolled",,
+"R00265","Site 02","Online ads",2026-04-18,,,,,"Lost",1,"Did not meet criteria"
+"R00266","Site 03","Online ads",2026-04-18,,,,,"Lost",1,"Not interested"
+"R00267","Site 03","Patient advocacy group",2026-04-18,,,,,"Lost",1,"Did not meet criteria"
+"R00268","Site 02","Physician referral",2026-04-19,2026-04-23,2026-04-29,2026-05-07,,"Lost",4,"Lab results out of range"
+"R00269","Site 04","Physician referral",2026-04-19,,,,,"Lost",1,"Did not meet criteria"
+"R00270","Site 05","Patient advocacy group",2026-04-19,2026-04-21,,,,"Lost",2,"Too far to travel"
+"R00271","Site 08","Online ads",2026-04-19,,,,,"Lost",1,"Did not meet criteria"
+"R00272","Site 01","Online ads",2026-04-20,2026-04-26,,,,"Lost",2,"Declined after learning more"
+"R00273","Site 01","Online ads",2026-04-20,2026-04-25,2026-04-30,2026-05-19,,"Lost",4,"Exclusion found at visit"
+"R00274","Site 02","Physician referral",2026-04-20,,,,,"Lost",1,"Did not meet criteria"
+"R00275","Site 05","Online ads",2026-04-20,,,,,"Lost",1,"Could not be reached"
+"R00276","Site 06","Online ads",2026-04-20,2026-04-24,,,,"Lost",2,"Too far to travel"
+"R00277","Site 06","Patient advocacy group",2026-04-20,,,,,"Lost",1,"Did not meet criteria"
+"R00278","Site 06","Online ads",2026-04-20,2026-04-21,2026-04-29,2026-05-25,2026-06-07,"Enrolled",,
+"R00279","Site 07","Physician referral",2026-04-20,,,,,"Lost",1,"Not interested"
+"R00280","Site 08","Online ads",2026-04-20,,,,,"Lost",1,"Not interested"
+"R00281","Site 08","Online ads",2026-04-20,2026-04-24,,,,"Lost",2,"Too far to travel"
+"R00282","Site 01","Online ads",2026-04-21,,,,,"Lost",1,"Did not meet criteria"
+"R00283","Site 02","Online ads",2026-04-21,,,,,"Lost",1,"Did not meet criteria"
+"R00284","Site 03","Patient advocacy group",2026-04-21,2026-04-23,2026-04-26,2026-05-01,2026-05-18,"Enrolled",,
+"R00285","Site 03","Physician referral",2026-04-21,2026-04-25,2026-04-27,2026-05-07,,"Lost",4,"Lab results out of range"
+"R00286","Site 04","Online ads",2026-04-21,2026-04-24,2026-05-07,2026-05-30,,"Lost",4,"Lab results out of range"
+"R00287","Site 05","Online ads",2026-04-21,2026-04-26,,,,"Lost",2,"Too far to travel"
+"R00288","Site 06","Physician referral",2026-04-21,,,,,"Lost",1,"Not interested"
+"R00289","Site 09","Physician referral",2026-04-21,2026-04-26,2026-05-03,,,"Lost",3,"Withdrew"
+"R00290","Site 01","Online ads",2026-04-22,,,,,"Lost",1,"Did not meet criteria"
+"R00291","Site 03","Physician referral",2026-04-22,2026-04-26,2026-04-30,2026-05-05,2026-05-17,"Enrolled",,
+"R00292","Site 06","Patient advocacy group",2026-04-22,,,,,"Lost",1,"Did not meet criteria"
+"R00293","Site 07","Online ads",2026-04-22,,,,,"Lost",1,"Did not meet criteria"
+"R00294","Site 09","Online ads",2026-04-22,,,,,"Lost",1,"Could not be reached"
+"R00295","Site 09","Online ads",2026-04-22,,,,,"Lost",1,"Did not meet criteria"
+"R00296","Site 01","Physician referral",2026-04-23,,,,,"Lost",1,"Did not meet criteria"
+"R00297","Site 02","Physician referral",2026-04-23,,,,,"Lost",1,"Did not meet criteria"
+"R00298","Site 04","Physician referral",2026-04-23,2026-04-25,2026-05-02,2026-05-06,,"Lost",4,"Exclusion found at visit"
+"R00299","Site 05","Physician referral",2026-04-23,,,,,"Lost",1,"Did not meet criteria"
+"R00300","Site 08","Physician referral",2026-04-23,2026-04-30,2026-05-05,2026-05-23,2026-06-05,"Enrolled",,
+"R00301","Site 10","Physician referral",2026-04-23,2026-04-29,2026-05-02,2026-05-14,2026-06-02,"Enrolled",,
+"R00302","Site 02","Patient advocacy group",2026-04-24,2026-04-27,2026-05-01,2026-05-10,2026-05-20,"Enrolled",,
+"R00303","Site 02","Patient advocacy group",2026-04-24,,,,,"Lost",1,"Not interested"
+"R00304","Site 03","Patient advocacy group",2026-04-24,,,,,"Lost",1,"Did not meet criteria"
+"R00305","Site 04","Physician referral",2026-04-24,,,,,"Lost",1,"Did not meet criteria"
+"R00306","Site 05","Online ads",2026-04-24,2026-04-27,2026-05-05,2026-05-25,2026-06-10,"Enrolled",,
+"R00307","Site 07","Patient advocacy group",2026-04-24,,,,,"Lost",1,"Could not be reached"
+"R00308","Site 07","Patient advocacy group",2026-04-24,,,,,"Lost",1,"Did not meet criteria"
+"R00309","Site 08","Physician referral",2026-04-24,,,,,"Lost",1,"Did not meet criteria"
+"R00310","Site 09","Patient advocacy group",2026-04-24,,,,,"Lost",1,"Did not meet criteria"
+"R00311","Site 03","Online ads",2026-04-25,,,,,"Lost",1,"Did not meet criteria"
+"R00312","Site 04","Patient advocacy group",2026-04-25,,,,,"Lost",1,"Did not meet criteria"
+"R00313","Site 05","Online ads",2026-04-25,2026-04-27,2026-05-05,2026-05-15,2026-06-04,"Enrolled",,
+"R00314","Site 05","Online ads",2026-04-26,,,,,"Lost",1,"Did not meet criteria"
+"R00315","Site 01","Patient advocacy group",2026-04-27,,,,,"Lost",1,"Could not be reached"
+"R00316","Site 02","Patient advocacy group",2026-04-27,,,,,"Lost",1,"Not interested"
+"R00317","Site 02","Physician referral",2026-04-27,,,,,"Lost",1,"Did not meet criteria"
+"R00318","Site 04","Online ads",2026-04-27,,,,,"Lost",1,"Did not meet criteria"
+"R00319","Site 01","Physician referral",2026-04-28,2026-04-30,2026-05-09,2026-06-15,,"Lost",4,"Lab results out of range"
+"R00320","Site 03","Physician referral",2026-04-28,,,,,"Lost",1,"Did not meet criteria"
+"R00321","Site 03","Patient advocacy group",2026-04-28,2026-04-29,2026-05-07,2026-05-18,2026-06-05,"Enrolled",,
+"R00322","Site 05","Patient advocacy group",2026-04-28,2026-05-01,2026-05-03,2026-05-07,2026-05-23,"Enrolled",,
+"R00323","Site 05","Physician referral",2026-04-28,,,,,"Lost",1,"Did not meet criteria"
+"R00324","Site 06","Patient advocacy group",2026-04-28,,,,,"Lost",1,"Did not meet criteria"
+"R00325","Site 07","Online ads",2026-04-28,2026-04-30,2026-05-05,2026-05-16,2026-06-10,"Enrolled",,
+"R00326","Site 09","Physician referral",2026-04-28,,,,,"Lost",1,"Did not meet criteria"
+"R00327","Site 01","Online ads",2026-04-29,,,,,"Lost",1,"Did not meet criteria"
+"R00328","Site 02","Physician referral",2026-04-29,2026-05-01,2026-05-03,2026-05-18,2026-06-14,"Enrolled",,
+"R00329","Site 03","Online ads",2026-04-29,2026-05-03,2026-05-12,2026-05-17,2026-06-12,"Enrolled",,
+"R00330","Site 05","Physician referral",2026-04-29,2026-05-02,2026-05-04,2026-05-07,2026-05-25,"Enrolled",,
+"R00331","Site 05","Online ads",2026-04-29,,,,,"Lost",1,"Did not meet criteria"
+"R00332","Site 09","Physician referral",2026-04-29,2026-05-01,2026-05-03,,,"Lost",3,"Missed the visit"
+"R00333","Site 10","Patient advocacy group",2026-04-29,,,,,"Lost",1,"Did not meet criteria"
+"R00334","Site 01","Physician referral",2026-04-30,,,,,"Lost",1,"Did not meet criteria"
+"R00335","Site 02","Physician referral",2026-04-30,2026-05-02,2026-05-04,2026-05-21,2026-06-05,"Enrolled",,
+"R00336","Site 03","Physician referral",2026-04-30,2026-05-04,2026-05-07,,,"Lost",3,"Missed the visit"
+"R00337","Site 07","Online ads",2026-04-30,2026-05-02,,,,"Lost",2,"Too far to travel"
+"R00338","Site 09","Patient advocacy group",2026-04-30,2026-05-03,,,,"Lost",2,"Too far to travel"
+"R00339","Site 10","Patient advocacy group",2026-04-30,2026-05-01,2026-05-07,,,"Lost",3,"Withdrew"
+"R00340","Site 10","Patient advocacy group",2026-04-30,,,,,"Lost",1,"Did not meet criteria"
+"R00341","Site 01","Online ads",2026-05-01,,,,,"Lost",1,"Did not meet criteria"
+"R00342","Site 01","Online ads",2026-05-01,,,,,"Lost",1,"Could not be reached"
+"R00343","Site 02","Physician referral",2026-05-01,2026-05-04,2026-05-07,2026-05-11,2026-05-19,"Enrolled",,
+"R00344","Site 04","Online ads",2026-05-01,,,,,"Lost",1,"Did not meet criteria"
+"R00345","Site 04","Physician referral",2026-05-01,2026-05-06,2026-05-11,2026-05-21,2026-06-07,"Enrolled",,
+"R00346","Site 04","Physician referral",2026-05-01,,,,,"Lost",1,"Did not meet criteria"
+"R00347","Site 05","Online ads",2026-05-01,,,,,"Lost",1,"Did not meet criteria"
+"R00348","Site 07","Online ads",2026-05-01,,,,,"Lost",1,"Could not be reached"
+"R00349","Site 02","Physician referral",2026-05-02,,,,,"Lost",1,"Could not be reached"
+"R00350","Site 02","Physician referral",2026-05-02,,,,,"Lost",1,"Did not meet criteria"
+"R00351","Site 06","Physician referral",2026-05-02,,,,,"Lost",1,"Could not be reached"
+"R00352","Site 02","Online ads",2026-05-03,2026-05-06,,,,"Lost",2,"Declined after learning more"
+"R00353","Site 06","Online ads",2026-05-03,,,,,"Lost",1,"Did not meet criteria"
+"R00354","Site 07","Physician referral",2026-05-03,,,,,"Lost",1,"Not interested"
+"R00355","Site 10","Online ads",2026-05-03,,,,,"Lost",1,"Not interested"
+"R00356","Site 01","Patient advocacy group",2026-05-04,2026-05-07,2026-05-15,2026-05-23,2026-06-07,"Enrolled",,
+"R00357","Site 02","Online ads",2026-05-04,,,,,"Lost",1,"Could not be reached"
+"R00358","Site 05","Physician referral",2026-05-04,,,,,"Lost",1,"Did not meet criteria"
+"R00359","Site 05","Online ads",2026-05-04,,,,,"Lost",1,"Did not meet criteria"
+"R00360","Site 09","Physician referral",2026-05-04,2026-05-07,2026-05-23,2026-06-08,2026-06-29,"Enrolled",,
+"R00361","Site 11","Online ads",2026-05-04,,,,,"Lost",1,"Did not meet criteria"
+"R00362","Site 02","Online ads",2026-05-05,,,,,"Lost",1,"Could not be reached"
+"R00363","Site 02","Patient advocacy group",2026-05-05,2026-05-07,2026-05-20,2026-06-12,2026-06-20,"Enrolled",,
+"R00364","Site 03","Physician referral",2026-05-05,,,,,"Lost",1,"Did not meet criteria"
+"R00365","Site 03","Online ads",2026-05-05,2026-05-09,,,,"Lost",2,"Declined after learning more"
+"R00366","Site 03","Online ads",2026-05-05,2026-05-08,2026-05-14,2026-06-01,2026-07-01,"Enrolled",,
+"R00367","Site 04","Online ads",2026-05-05,,,,,"Lost",1,"Did not meet criteria"
+"R00368","Site 05","Patient advocacy group",2026-05-05,2026-05-08,,,,"Lost",2,"Too far to travel"
+"R00369","Site 05","Online ads",2026-05-05,2026-05-14,2026-05-18,2026-06-01,2026-06-18,"Enrolled",,
+"R00370","Site 06","Patient advocacy group",2026-05-05,2026-05-07,2026-05-10,2026-05-24,2026-06-12,"Enrolled",,
+"R00371","Site 07","Online ads",2026-05-05,,,,,"Lost",1,"Could not be reached"
+"R00372","Site 09","Physician referral",2026-05-05,2026-05-09,2026-05-12,2026-05-13,2026-05-29,"Enrolled",,
+"R00373","Site 11","Online ads",2026-05-05,,,,,"Lost",1,"Not interested"
+"R00374","Site 01","Online ads",2026-05-06,2026-05-10,,,,"Lost",2,"Too far to travel"
+"R00375","Site 01","Online ads",2026-05-06,2026-05-11,2026-05-19,2026-06-07,2026-06-18,"Enrolled",,
+"R00376","Site 01","Patient advocacy group",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00377","Site 02","Physician referral",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00378","Site 02","Online ads",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00379","Site 04","Online ads",2026-05-06,,,,,"Lost",1,"Could not be reached"
+"R00380","Site 05","Online ads",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00381","Site 07","Patient advocacy group",2026-05-06,2026-05-09,2026-05-14,2026-05-22,,"Lost",4,"Exclusion found at visit"
+"R00382","Site 08","Physician referral",2026-05-06,,,,,"Lost",1,"Could not be reached"
+"R00383","Site 09","Physician referral",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00384","Site 11","Physician referral",2026-05-06,,,,,"Lost",1,"Did not meet criteria"
+"R00385","Site 03","Physician referral",2026-05-07,,,,,"Lost",1,"Could not be reached"
+"R00386","Site 03","Online ads",2026-05-07,2026-05-10,2026-05-25,2026-06-02,,"Lost",4,"Exclusion found at visit"
+"R00387","Site 05","Online ads",2026-05-07,,,,,"Lost",1,"Did not meet criteria"
+"R00388","Site 05","Online ads",2026-05-07,2026-05-13,2026-05-25,2026-06-11,2026-06-28,"Enrolled",,
+"R00389","Site 05","Physician referral",2026-05-07,2026-05-14,2026-05-19,2026-05-25,2026-06-14,"Enrolled",,
+"R00390","Site 06","Physician referral",2026-05-07,2026-05-09,2026-05-13,2026-05-14,,"Lost",4,"Lab results out of range"
+"R00391","Site 06","Online ads",2026-05-07,,,,,"Lost",1,"Not interested"
+"R00392","Site 06","Online ads",2026-05-07,,,,,"Lost",1,"Did not meet criteria"
+"R00393","Site 07","Online ads",2026-05-07,2026-05-08,2026-05-14,2026-05-19,,"Lost",4,"Lab results out of range"
+"R00394","Site 07","Physician referral",2026-05-07,,,,,"Lost",1,"Did not meet criteria"
+"R00395","Site 08","Physician referral",2026-05-07,2026-05-09,2026-05-15,2026-05-21,,"Lost",4,"Lab results out of range"
+"R00396","Site 08","Online ads",2026-05-07,,,,,"Lost",1,"Did not meet criteria"
+"R00397","Site 08","Patient advocacy group",2026-05-07,,,,,"Lost",1,"Not interested"
+"R00398","Site 02","Online ads",2026-05-08,,,,,"Lost",1,"Did not meet criteria"
+"R00399","Site 02","Patient advocacy group",2026-05-08,2026-05-10,2026-05-15,2026-05-27,2026-06-05,"Enrolled",,
+"R00400","Site 04","Online ads",2026-05-08,,,,,"Lost",1,"Did not meet criteria"
+"R00401","Site 04","Online ads",2026-05-08,,,,,"Lost",1,"Did not meet criteria"
+"R00402","Site 04","Patient advocacy group",2026-05-08,2026-05-10,2026-05-14,2026-06-22,,"Lost",4,"Lab results out of range"
+"R00403","Site 05","Online ads",2026-05-08,2026-05-10,2026-05-21,2026-05-26,,"Lost",4,"Exclusion found at visit"
+"R00404","Site 05","Patient advocacy group",2026-05-08,2026-05-10,2026-05-18,,,"Lost",3,"Withdrew"
+"R00405","Site 06","Online ads",2026-05-08,2026-05-13,,,,"Lost",2,"Could not be reached"
+"R00406","Site 06","Physician referral",2026-05-08,2026-05-11,2026-05-16,2026-05-19,2026-06-02,"Enrolled",,
+"R00407","Site 06","Physician referral",2026-05-08,2026-05-12,2026-05-14,2026-05-30,,"Lost",4,"Withdrew before randomization"
+"R00408","Site 08","Physician referral",2026-05-08,2026-05-13,2026-05-16,2026-06-19,,"Lost",4,"Lab results out of range"
+"R00409","Site 02","Online ads",2026-05-09,,,,,"Lost",1,"Not interested"
+"R00410","Site 06","Online ads",2026-05-10,2026-05-14,2026-05-20,,,"Lost",3,"Missed the visit"
+"R00411","Site 07","Patient advocacy group",2026-05-10,,,,,"Lost",1,"Not interested"
+"R00412","Site 01","Online ads",2026-05-11,,,,,"Lost",1,"Could not be reached"
+"R00413","Site 07","Patient advocacy group",2026-05-11,2026-05-13,2026-05-16,2026-05-20,,"Lost",4,"Withdrew before randomization"
+"R00414","Site 01","Physician referral",2026-05-12,,,,,"Lost",1,"Did not meet criteria"
+"R00415","Site 01","Online ads",2026-05-12,2026-05-13,2026-05-16,2026-05-28,,"Lost",4,"Withdrew before randomization"
+"R00416","Site 01","Physician referral",2026-05-12,2026-05-15,2026-05-23,2026-06-12,2026-06-30,"Enrolled",,
+"R00417","Site 03","Online ads",2026-05-12,,,,,"Lost",1,"Did not meet criteria"
+"R00418","Site 04","Online ads",2026-05-12,,,,,"Lost",1,"Could not be reached"
+"R00419","Site 05","Online ads",2026-05-12,2026-05-16,2026-05-21,2026-06-05,2026-06-14,"Enrolled",,
+"R00420","Site 06","Physician referral",2026-05-12,2026-05-14,2026-05-18,2026-06-06,,"Lost",4,"Lab results out of range"
+"R00421","Site 11","Online ads",2026-05-12,,,,,"Lost",1,"Could not be reached"
+"R00422","Site 01","Patient advocacy group",2026-05-13,2026-05-18,2026-05-20,2026-06-05,2026-06-15,"Enrolled",,
+"R00423","Site 03","Online ads",2026-05-13,,,,,"Lost",1,"Not interested"
+"R00424","Site 04","Patient advocacy group",2026-05-13,2026-05-17,2026-05-28,,,"Lost",3,"Missed the visit"
+"R00425","Site 05","Patient advocacy group",2026-05-13,2026-05-14,,,,"Lost",2,"Declined after learning more"
+"R00426","Site 06","Online ads",2026-05-13,,,,,"Lost",1,"Could not be reached"
+"R00427","Site 06","Online ads",2026-05-14,2026-05-19,,,,"Lost",2,"Too far to travel"
+"R00428","Site 07","Online ads",2026-05-14,2026-05-19,2026-05-26,2026-06-01,,"Lost",4,"Lab results out of range"
+"R00429","Site 07","Online ads",2026-05-14,,,,,"Lost",1,"Could not be reached"
+"R00430","Site 10","Online ads",2026-05-14,,,,,"Lost",1,"Did not meet criteria"
+"R00431","Site 10","Online ads",2026-05-14,2026-05-16,2026-05-24,2026-06-13,,"Lost",4,"Lab results out of range"
+"R00432","Site 11","Online ads",2026-05-14,2026-05-16,,,,"Lost",2,"Too far to travel"
+"R00433","Site 01","Online ads",2026-05-15,,,,,"Lost",1,"Could not be reached"
+"R00434","Site 04","Physician referral",2026-05-15,2026-05-18,2026-05-22,,,"Lost",3,"Missed the visit"
+"R00435","Site 05","Physician referral",2026-05-15,,,,,"Lost",1,"Did not meet criteria"
+"R00436","Site 05","Physician referral",2026-05-15,2026-05-18,2026-05-20,2026-05-24,,"Lost",4,"Exclusion found at visit"
+"R00437","Site 06","Online ads",2026-05-15,2026-05-23,,,,"Lost",2,"Declined after learning more"
+"R00438","Site 07","Patient advocacy group",2026-05-15,,,,,"Lost",1,"Did not meet criteria"
+"R00439","Site 07","Online ads",2026-05-15,,,,,"Lost",1,"Did not meet criteria"
+"R00440","Site 10","Online ads",2026-05-15,,,,,"Lost",1,"Could not be reached"
+"R00441","Site 02","Patient advocacy group",2026-05-17,,,,,"Lost",1,"Did not meet criteria"
+"R00442","Site 07","Online ads",2026-05-17,,,,,"Lost",1,"Could not be reached"
+"R00443","Site 07","Physician referral",2026-05-17,2026-05-22,2026-05-25,,,"Lost",3,"Missed the visit"
+"R00444","Site 08","Physician referral",2026-05-17,2026-05-26,2026-05-29,2026-06-07,,"Lost",4,"Lab results out of range"
+"R00445","Site 02","Online ads",2026-05-18,,,,,"Lost",1,"Did not meet criteria"
+"R00446","Site 03","Online ads",2026-05-18,2026-05-22,,,,"Lost",2,"Declined after learning more"
+"R00447","Site 06","Online ads",2026-05-18,,,,,"Lost",1,"Did not meet criteria"
+"R00448","Site 06","Online ads",2026-05-18,,,,,"Lost",1,"Did not meet criteria"
+"R00449","Site 07","Patient advocacy group",2026-05-18,2026-05-22,2026-05-31,2026-06-01,2026-07-01,"Enrolled",,
+"R00450","Site 08","Patient advocacy group",2026-05-18,,,,,"Lost",1,"Could not be reached"
+"R00451","Site 01","Online ads",2026-05-19,,,,,"Lost",1,"Did not meet criteria"
+"R00452","Site 02","Online ads",2026-05-19,2026-05-23,2026-05-26,,,"Lost",3,"Missed the visit"
+"R00453","Site 02","Patient advocacy group",2026-05-19,,,,,"Lost",1,"Could not be reached"
+"R00454","Site 03","Online ads",2026-05-19,2026-05-23,2026-05-31,2026-06-22,,"Lost",4,"Lab results out of range"
+"R00455","Site 06","Physician referral",2026-05-19,2026-05-23,2026-05-26,2026-05-30,,"Lost",4,"Lab results out of range"
+"R00456","Site 08","Online ads",2026-05-19,,,,,"Lost",1,"Did not meet criteria"
+"R00457","Site 09","Online ads",2026-05-19,,,,,"Lost",1,"Did not meet criteria"
+"R00458","Site 02","Online ads",2026-05-20,,,,,"Lost",1,"Did not meet criteria"
+"R00459","Site 04","Physician referral",2026-05-20,2026-05-23,2026-05-28,2026-06-17,,"Lost",4,"Lab results out of range"
+"R00460","Site 04","Patient advocacy group",2026-05-20,2026-05-25,2026-06-07,2026-06-16,2026-06-30,"Enrolled",,
+"R00461","Site 06","Physician referral",2026-05-20,2026-05-22,2026-05-25,2026-06-24,,"Lost",4,"Exclusion found at visit"
+"R00462","Site 09","Physician referral",2026-05-20,,,,,"Lost",1,"Did not meet criteria"
+"R00463","Site 01","Physician referral",2026-05-21,,,,,"Lost",1,"Could not be reached"
+"R00464","Site 03","Online ads",2026-05-21,2026-05-23,2026-06-03,2026-07-14,2026-08-08,"Enrolled",,
+"R00465","Site 04","Online ads",2026-05-21,,,,,"Lost",1,"Did not meet criteria"
+"R00466","Site 06","Online ads",2026-05-21,,,,,"Lost",1,"Not interested"
+"R00467","Site 07","Physician referral",2026-05-21,2026-05-24,2026-05-28,2026-06-02,2026-06-09,"Enrolled",,
+"R00468","Site 08","Physician referral",2026-05-21,,,,,"Lost",1,"Did not meet criteria"
+"R00469","Site 01","Online ads",2026-05-22,,,,,"Lost",1,"Not interested"
+"R00470","Site 03","Patient advocacy group",2026-05-22,2026-05-28,2026-06-04,2026-06-11,2026-06-30,"Enrolled",,
+"R00471","Site 04","Online ads",2026-05-22,,,,,"Lost",1,"Did not meet criteria"
+"R00472","Site 05","Physician referral",2026-05-22,2026-05-27,,,,"Lost",2,"Too far to travel"
+"R00473","Site 01","Online ads",2026-05-23,,,,,"Lost",1,"Did not meet criteria"
+"R00474","Site 04","Online ads",2026-05-23,,,,,"Lost",1,"Did not meet criteria"
+"R00475","Site 04","Physician referral",2026-05-23,2026-05-28,2026-05-30,2026-06-17,2026-07-02,"Enrolled",,
+"R00476","Site 04","Physician referral",2026-05-23,,,,,"Lost",1,"Did not meet criteria"
+"R00477","Site 06","Online ads",2026-05-23,2026-05-26,,,,"Lost",2,"Declined after learning more"
+"R00478","Site 07","Patient advocacy group",2026-05-23,2026-05-25,,,,"Lost",2,"Too far to travel"
+"R00479","Site 03","Online ads",2026-05-24,,,,,"Lost",1,"Did not meet criteria"
+"R00480","Site 06","Physician referral",2026-05-24,2026-06-06,2026-06-18,2026-07-01,2026-07-29,"Enrolled",,
+"R00481","Site 01","Online ads",2026-05-25,,,,,"Lost",1,"Could not be reached"
+"R00482","Site 01","Physician referral",2026-05-25,2026-05-27,2026-05-30,2026-06-12,2026-06-27,"Enrolled",,
+"R00483","Site 02","Patient advocacy group",2026-05-25,2026-05-28,2026-06-01,2026-06-17,,"Lost",4,"Lab results out of range"
+"R00484","Site 03","Online ads",2026-05-25,2026-05-29,2026-06-03,,,"Lost",3,"Withdrew"
+"R00485","Site 06","Online ads",2026-05-25,,,,,"Lost",1,"Could not be reached"
+"R00486","Site 07","Online ads",2026-05-25,,,,,"Lost",1,"Could not be reached"
+"R00487","Site 07","Online ads",2026-05-25,2026-05-29,2026-06-02,2026-06-03,2026-07-06,"Enrolled",,
+"R00488","Site 07","Physician referral",2026-05-25,2026-05-28,2026-06-01,,,"Lost",3,"Missed the visit"
+"R00489","Site 08","Patient advocacy group",2026-05-25,,,,,"Lost",1,"Not interested"
+"R00490","Site 10","Online ads",2026-05-25,2026-05-30,2026-06-05,2026-06-30,2026-07-12,"Enrolled",,
+"R00491","Site 10","Online ads",2026-05-25,,,,,"Lost",1,"Could not be reached"
+"R00492","Site 11","Patient advocacy group",2026-05-25,2026-05-31,,,,"Lost",2,"Too far to travel"
+"R00493","Site 01","Online ads",2026-05-26,,,,,"Lost",1,"Could not be reached"
+"R00494","Site 01","Patient advocacy group",2026-05-26,,,,,"Lost",1,"Could not be reached"
+"R00495","Site 01","Patient advocacy group",2026-05-26,2026-05-30,2026-06-06,2026-06-09,2026-07-02,"Enrolled",,
+"R00496","Site 02","Online ads",2026-05-26,2026-05-28,2026-05-31,2026-06-19,,"Lost",4,"Exclusion found at visit"
+"R00497","Site 02","Online ads",2026-05-26,2026-05-29,2026-06-03,2026-06-16,2026-07-01,"Enrolled",,
+"R00498","Site 02","Patient advocacy group",2026-05-26,,,,,"Lost",1,"Did not meet criteria"
+"R00499","Site 03","Physician referral",2026-05-26,2026-05-30,2026-06-13,2026-06-30,,"Lost",4,"Lab results out of range"
+"R00500","Site 05","Physician referral",2026-05-26,2026-06-03,2026-06-09,2026-06-10,2026-06-24,"Enrolled",,
+"R00501","Site 11","Physician referral",2026-05-26,2026-05-28,2026-06-01,2026-06-26,,"Lost",4,"Lab results out of range"
+"R00502","Site 11","Online ads",2026-05-26,,,,,"Lost",1,"Did not meet criteria"
+"R00503","Site 01","Online ads",2026-05-27,2026-06-06,2026-06-12,2026-06-13,2026-07-07,"Enrolled",,
+"R00504","Site 01","Online ads",2026-05-27,,,,,"Lost",1,"Did not meet criteria"
+"R00505","Site 01","Physician referral",2026-05-27,2026-06-02,2026-06-07,2026-06-09,2026-06-21,"Enrolled",,
+"R00506","Site 01","Online ads",2026-05-27,2026-05-30,2026-06-07,2026-06-15,2026-06-29,"Enrolled",,
+"R00507","Site 02","Physician referral",2026-05-27,2026-06-01,2026-06-07,2026-06-18,2026-07-12,"Enrolled",,
+"R00508","Site 04","Physician referral",2026-05-27,2026-05-31,2026-06-04,2026-06-11,2026-06-20,"Enrolled",,
+"R00509","Site 05","Online ads",2026-05-27,,,,,"Lost",1,"Did not meet criteria"
+"R00510","Site 06","Physician referral",2026-05-27,2026-05-30,2026-06-02,2026-06-22,,"Lost",4,"Lab results out of range"
+"R00511","Site 06","Patient advocacy group",2026-05-27,2026-05-30,2026-06-07,2026-06-17,2026-07-01,"Enrolled",,
+"R00512","Site 08","Online ads",2026-05-27,,,,,"Lost",1,"Did not meet criteria"
+"R00513","Site 04","Physician referral",2026-05-28,,,,,"Lost",1,"Could not be reached"
+"R00514","Site 07","Online ads",2026-05-28,2026-06-03,2026-06-07,2026-06-13,2026-06-30,"Enrolled",,
+"R00515","Site 07","Patient advocacy group",2026-05-28,,,,,"Lost",1,"Could not be reached"
+"R00516","Site 01","Patient advocacy group",2026-05-29,,,,,"Lost",1,"Could not be reached"
+"R00517","Site 01","Physician referral",2026-05-29,2026-05-31,2026-06-04,2026-06-06,,"Lost",4,"Lab results out of range"
+"R00518","Site 02","Patient advocacy group",2026-05-29,,,,,"Lost",1,"Did not meet criteria"
+"R00519","Site 02","Patient advocacy group",2026-05-29,2026-05-31,2026-06-09,2026-06-27,,"Lost",4,"Lab results out of range"
+"R00520","Site 04","Patient advocacy group",2026-05-29,2026-05-31,2026-06-14,2026-06-30,2026-07-07,"Enrolled",,
+"R00521","Site 04","Patient advocacy group",2026-05-29,2026-06-01,2026-06-04,2026-06-19,2026-07-11,"Enrolled",,
+"R00522","Site 05","Physician referral",2026-05-29,,,,,"Lost",1,"Not interested"
+"R00523","Site 06","Online ads",2026-05-29,2026-05-30,2026-06-10,2026-06-24,2026-07-17,"Enrolled",,
+"R00524","Site 07","Patient advocacy group",2026-05-29,2026-06-01,2026-06-04,2026-06-05,2026-06-23,"Enrolled",,
+"R00525","Site 08","Online ads",2026-05-29,,,,,"Lost",1,"Could not be reached"
+"R00526","Site 09","Online ads",2026-05-29,2026-06-01,2026-06-12,2026-06-23,2026-07-15,"Enrolled",,
+"R00527","Site 05","Online ads",2026-05-30,,,,,"Lost",1,"Did not meet criteria"
+"R00528","Site 07","Online ads",2026-05-30,2026-06-03,2026-06-06,2026-06-21,2026-07-06,"Enrolled",,
+"R00529","Site 09","Patient advocacy group",2026-05-30,,,,,"Lost",1,"Could not be reached"
+"R00530","Site 03","Online ads",2026-05-31,,,,,"Lost",1,"Not interested"
+"R00531","Site 03","Online ads",2026-05-31,2026-06-02,2026-06-05,2026-06-12,2026-07-04,"Enrolled",,
+"R00532","Site 06","Physician referral",2026-05-31,,,,,"Lost",1,"Could not be reached"
+"R00533","Site 01","Physician referral",2026-06-01,,,,,"Lost",1,"Did not meet criteria"
+"R00534","Site 01","Physician referral",2026-06-01,,,,,"Lost",1,"Did not meet criteria"
+"R00535","Site 01","Physician referral",2026-06-01,,,,,"Lost",1,"Not interested"
+"R00536","Site 02","Physician referral",2026-06-01,,,,,"Lost",1,"Not interested"
+"R00537","Site 02","Online ads",2026-06-01,,,,,"Lost",1,"Not interested"
+"R00538","Site 05","Online ads",2026-06-01,,,,,"Lost",1,"Did not meet criteria"
+"R00539","Site 05","Online ads",2026-06-01,,,,,"Lost",1,"Did not meet criteria"
+"R00540","Site 06","Online ads",2026-06-01,,,,,"Lost",1,"Could not be reached"
+"R00541","Site 06","Online ads",2026-06-01,2026-06-08,2026-06-14,2026-06-16,,"Lost",4,"Exclusion found at visit"
+"R00542","Site 08","Physician referral",2026-06-01,2026-06-04,2026-06-07,2026-06-30,,"Lost",4,"Exclusion found at visit"
+"R00543","Site 09","Online ads",2026-06-01,,,,,"Lost",1,"Could not be reached"
+"R00544","Site 10","Patient advocacy group",2026-06-01,2026-06-08,2026-06-12,2026-06-23,2026-07-02,"Enrolled",,
+"R00545","Site 11","Physician referral",2026-06-01,,,,,"Lost",1,"Did not meet criteria"
+"R00546","Site 01","Online ads",2026-06-02,,,,,"Lost",1,"Not interested"
+"R00547","Site 02","Physician referral",2026-06-02,2026-06-08,2026-06-16,2026-06-28,2026-07-15,"Enrolled",,
+"R00548","Site 02","Online ads",2026-06-02,,,,,"Lost",1,"Not interested"
+"R00549","Site 03","Patient advocacy group",2026-06-02,,,,,"Lost",1,"Could not be reached"
+"R00550","Site 06","Patient advocacy group",2026-06-02,2026-06-04,2026-06-06,2026-06-19,,"Lost",4,"Exclusion found at visit"
+"R00551","Site 06","Online ads",2026-06-02,2026-06-07,2026-06-14,,,"Lost",3,"Missed the visit"
+"R00552","Site 06","Physician referral",2026-06-02,2026-06-06,,,,"Lost",2,"Too far to travel"
+"R00553","Site 07","Physician referral",2026-06-02,,,,,"Lost",1,"Not interested"
+"R00554","Site 07","Patient advocacy group",2026-06-02,2026-06-05,2026-06-11,2026-06-17,2026-06-23,"Enrolled",,
+"R00555","Site 08","Patient advocacy group",2026-06-02,2026-06-10,2026-06-13,2026-06-17,2026-07-18,"Enrolled",,
+"R00556","Site 11","Physician referral",2026-06-02,,,,,"Lost",1,"Did not meet criteria"
+"R00557","Site 11","Patient advocacy group",2026-06-02,2026-06-05,2026-06-11,,,"Lost",3,"Withdrew"
+"R00558","Site 01","Online ads",2026-06-03,2026-06-10,,,,"Lost",2,"Too far to travel"
+"R00559","Site 02","Online ads",2026-06-03,2026-06-05,2026-06-21,,,"Lost",3,"Missed the visit"
+"R00560","Site 03","Online ads",2026-06-03,2026-06-09,2026-06-19,2026-06-26,2026-07-21,"Enrolled",,
+"R00561","Site 03","Patient advocacy group",2026-06-03,,,,,"Lost",1,"Could not be reached"
+"R00562","Site 06","Online ads",2026-06-03,,,,,"Lost",1,"Could not be reached"
+"R00563","Site 07","Patient advocacy group",2026-06-03,2026-06-09,2026-06-24,,,"Lost",3,"Withdrew"
+"R00564","Site 08","Online ads",2026-06-03,2026-06-05,2026-06-06,2026-06-25,,"Lost",4,"Lab results out of range"
+"R00565","Site 09","Patient advocacy group",2026-06-03,2026-06-06,2026-06-11,2026-07-01,,"Lost",4,"Lab results out of range"
+"R00566","Site 01","Physician referral",2026-06-04,2026-06-06,2026-06-08,2026-06-16,,"Lost",4,"Exclusion found at visit"
+"R00567","Site 01","Physician referral",2026-06-04,2026-06-08,2026-06-13,2026-06-18,,"Lost",4,"Lab results out of range"
+"R00568","Site 04","Online ads",2026-06-04,,,,,"Lost",1,"Not interested"
+"R00569","Site 04","Online ads",2026-06-04,2026-06-07,,,,"Lost",2,"Declined after learning more"
+"R00570","Site 06","Physician referral",2026-06-04,2026-06-06,2026-06-14,2026-06-16,2026-06-27,"Enrolled",,
+"R00571","Site 06","Online ads",2026-06-04,,,,,"Lost",1,"Did not meet criteria"
+"R00572","Site 07","Online ads",2026-06-04,,,,,"Lost",1,"Did not meet criteria"
+"R00573","Site 10","Patient advocacy group",2026-06-04,2026-06-09,2026-06-17,2026-06-28,2026-07-07,"Enrolled",,
+"R00574","Site 02","Patient advocacy group",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00575","Site 03","Online ads",2026-06-05,,,,,"Lost",1,"Could not be reached"
+"R00576","Site 03","Online ads",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00577","Site 04","Online ads",2026-06-05,,,,,"Lost",1,"Could not be reached"
+"R00578","Site 05","Online ads",2026-06-05,,,,,"Lost",1,"Could not be reached"
+"R00579","Site 05","Online ads",2026-06-05,,,,,"Lost",1,"Could not be reached"
+"R00580","Site 06","Online ads",2026-06-05,2026-06-09,,,,"Lost",2,"Could not be reached"
+"R00581","Site 06","Physician referral",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00582","Site 07","Patient advocacy group",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00583","Site 07","Patient advocacy group",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00584","Site 08","Physician referral",2026-06-05,2026-06-07,2026-06-10,2026-07-12,,"Lost",4,"Lab results out of range"
+"R00585","Site 08","Physician referral",2026-06-05,,,,,"Lost",1,"Not interested"
+"R00586","Site 09","Physician referral",2026-06-05,,,,,"Lost",1,"Could not be reached"
+"R00587","Site 09","Patient advocacy group",2026-06-05,2026-06-06,2026-06-14,2026-06-18,,"Lost",4,"Lab results out of range"
+"R00588","Site 11","Online ads",2026-06-05,,,,,"Lost",1,"Did not meet criteria"
+"R00589","Site 11","Patient advocacy group",2026-06-05,2026-06-12,2026-06-18,2026-10-15,,"Lost",4,"Lab results out of range"
+"R00590","Site 01","Online ads",2026-06-06,,,,,"Lost",1,"Did not meet criteria"
+"R00591","Site 06","Physician referral",2026-06-06,2026-06-13,2026-06-16,2026-06-26,2026-07-08,"Enrolled",,
+"R00592","Site 07","Physician referral",2026-06-06,2026-06-15,,,,"Lost",2,"Could not be reached"
+"R00593","Site 01","Online ads",2026-06-07,2026-06-10,,,,"Lost",2,"Declined after learning more"
+"R00594","Site 05","Patient advocacy group",2026-06-07,,,,,"Lost",1,"Did not meet criteria"
+"R00595","Site 11","Online ads",2026-06-07,,,,,"Lost",1,"Not interested"
+"R00596","Site 01","Patient advocacy group",2026-06-08,,,,,"Lost",1,"Did not meet criteria"
+"R00597","Site 01","Physician referral",2026-06-08,2026-06-12,2026-06-23,2026-07-29,,"Lost",4,"Withdrew before randomization"
+"R00598","Site 02","Physician referral",2026-06-08,2026-06-11,2026-06-14,2026-06-18,2026-06-30,"Enrolled",,
+"R00599","Site 05","Patient advocacy group",2026-06-08,,,,,"Lost",1,"Did not meet criteria"
+"R00600","Site 05","Online ads",2026-06-08,2026-06-13,,,,"Lost",2,"Too far to travel"
+"R00601","Site 05","Online ads",2026-06-08,,,,,"Lost",1,"Did not meet criteria"
+"R00602","Site 06","Online ads",2026-06-08,,,,,"Lost",1,"Could not be reached"
+"R00603","Site 09","Patient advocacy group",2026-06-08,2026-06-10,2026-06-13,2026-06-30,,"Lost",4,"Lab results out of range"
+"R00604","Site 10","Online ads",2026-06-08,,,,,"Lost",1,"Did not meet criteria"
+"R00605","Site 10","Physician referral",2026-06-08,2026-06-10,,,,"Lost",2,"Too far to travel"
+"R00606","Site 11","Physician referral",2026-06-08,2026-06-11,2026-06-16,2026-07-09,2026-08-13,"Enrolled",,
+"R00607","Site 11","Online ads",2026-06-08,,,,,"Lost",1,"Not interested"
+"R00608","Site 02","Online ads",2026-06-09,,,,,"Lost",1,"Did not meet criteria"
+"R00609","Site 02","Online ads",2026-06-09,,,,,"Lost",1,"Did not meet criteria"
+"R00610","Site 06","Physician referral",2026-06-09,,,,,"Lost",1,"Did not meet criteria"
+"R00611","Site 06","Physician referral",2026-06-09,,,,,"Lost",1,"Did not meet criteria"
+"R00612","Site 06","Patient advocacy group",2026-06-09,2026-06-18,2026-06-26,2026-07-26,,"Lost",4,"Lab results out of range"
+"R00613","Site 07","Online ads",2026-06-09,2026-06-15,,,,"Lost",2,"Too far to travel"
+"R00614","Site 08","Online ads",2026-06-09,,,,,"Lost",1,"Did not meet criteria"
+"R00615","Site 01","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00616","Site 01","Online ads",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00617","Site 01","Online ads",2026-06-10,2026-06-12,,,,"Lost",2,"Declined after learning more"
+"R00618","Site 02","Online ads",2026-06-10,2026-06-12,2026-06-15,2026-06-23,2026-07-10,"Enrolled",,
+"R00619","Site 03","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00620","Site 03","Physician referral",2026-06-10,,,,,"Lost",1,"Could not be reached"
+"R00621","Site 03","Online ads",2026-06-10,,,,,"Lost",1,"Could not be reached"
+"R00622","Site 04","Online ads",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00623","Site 04","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00624","Site 05","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00625","Site 05","Online ads",2026-06-10,,,,,"Lost",1,"Could not be reached"
+"R00626","Site 08","Online ads",2026-06-10,2026-06-13,,,,"Lost",2,"Declined after learning more"
+"R00627","Site 09","Online ads",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00628","Site 09","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00629","Site 10","Physician referral",2026-06-10,,,,,"Lost",1,"Did not meet criteria"
+"R00630","Site 01","Online ads",2026-06-11,,,,,"Lost",1,"Did not meet criteria"
+"R00631","Site 03","Online ads",2026-06-11,2026-06-16,2026-06-22,,,"Lost",3,"Missed the visit"
+"R00632","Site 05","Patient advocacy group",2026-06-11,2026-06-22,,,,"Lost",2,"Could not be reached"
+"R00633","Site 05","Patient advocacy group",2026-06-11,,,,,"Lost",1,"Could not be reached"
+"R00634","Site 06","Physician referral",2026-06-11,,,,,"Lost",1,"Did not meet criteria"
+"R00635","Site 08","Online ads",2026-06-11,2026-06-14,2026-06-23,2026-07-20,2026-08-16,"Enrolled",,
+"R00636","Site 08","Online ads",2026-06-11,,,,,"Lost",1,"Not interested"
+"R00637","Site 10","Physician referral",2026-06-11,2026-06-19,2026-06-21,2026-07-08,2026-07-21,"Enrolled",,
+"R00638","Site 02","Patient advocacy group",2026-06-12,,,,,"Lost",1,"Did not meet criteria"
+"R00639","Site 02","Physician referral",2026-06-12,2026-06-16,2026-06-20,2026-06-26,2026-07-05,"Enrolled",,
+"R00640","Site 03","Online ads",2026-06-12,,,,,"Lost",1,"Did not meet criteria"
+"R00641","Site 05","Physician referral",2026-06-12,2026-06-19,2026-06-23,2026-06-29,,"Lost",4,"Lab results out of range"
+"R00642","Site 06","Online ads",2026-06-12,,,,,"Lost",1,"Not interested"
+"R00643","Site 07","Online ads",2026-06-12,,,,,"Lost",1,"Did not meet criteria"
+"R00644","Site 08","Patient advocacy group",2026-06-12,2026-06-16,2026-06-21,2026-06-30,,"Lost",4,"Exclusion found at visit"
+"R00645","Site 08","Patient advocacy group",2026-06-12,2026-06-17,2026-06-21,2026-07-08,2026-07-27,"Enrolled",,
+"R00646","Site 09","Online ads",2026-06-12,,,,,"Lost",1,"Did not meet criteria"
+"R00647","Site 04","Patient advocacy group",2026-06-13,,,,,"Lost",1,"Did not meet criteria"
+"R00648","Site 06","Physician referral",2026-06-13,,,,,"Lost",1,"Could not be reached"
+"R00649","Site 05","Patient advocacy group",2026-06-14,2026-06-21,2026-06-27,2026-07-13,,"Lost",4,"Exclusion found at visit"
+"R00650","Site 01","Patient advocacy group",2026-06-15,2026-06-18,,,,"Lost",2,"Could not be reached"
+"R00651","Site 01","Online ads",2026-06-15,,,,,"Lost",1,"Not interested"
+"R00652","Site 01","Online ads",2026-06-15,,,,,"Lost",1,"Did not meet criteria"
+"R00653","Site 02","Online ads",2026-06-15,,,,,"Lost",1,"Could not be reached"
+"R00654","Site 04","Patient advocacy group",2026-06-15,,,,,"Lost",1,"Did not meet criteria"
+"R00655","Site 05","Online ads",2026-06-15,,,,,"Lost",1,"Did not meet criteria"
+"R00656","Site 05","Online ads",2026-06-15,,,,,"Lost",1,"Did not meet criteria"
+"R00657","Site 07","Physician referral",2026-06-15,2026-06-17,2026-06-21,2026-06-25,2026-07-20,"Enrolled",,
+"R00658","Site 07","Patient advocacy group",2026-06-15,2026-06-19,2026-06-22,2026-06-28,2026-07-05,"Enrolled",,
+"R00659","Site 07","Physician referral",2026-06-15,2026-06-18,2026-06-24,,,"Lost",3,"Missed the visit"
+"R00660","Site 08","Online ads",2026-06-15,,,,,"Lost",1,"Did not meet criteria"
+"R00661","Site 09","Patient advocacy group",2026-06-15,2026-06-18,2026-06-21,2026-07-01,,"Lost",4,"Lab results out of range"
+"R00662","Site 01","Physician referral",2026-06-16,,,,,"Lost",1,"Could not be reached"
+"R00663","Site 02","Online ads",2026-06-16,2026-06-21,,,,"Lost",2,"Declined after learning more"
+"R00664","Site 04","Online ads",2026-06-16,,,,,"Lost",1,"Could not be reached"
+"R00665","Site 06","Patient advocacy group",2026-06-16,2026-06-27,2026-06-30,,,"Lost",3,"Withdrew"
+"R00666","Site 09","Patient advocacy group",2026-06-16,,,,,"Lost",1,"Did not meet criteria"
+"R00667","Site 05","Physician referral",2026-06-17,2026-06-25,2026-06-27,2026-07-09,,"Lost",4,"Withdrew before randomization"
+"R00668","Site 06","Patient advocacy group",2026-06-17,2026-06-20,2026-06-25,2026-07-11,2026-07-26,"Enrolled",,
+"R00669","Site 08","Physician referral",2026-06-17,,,,,"Lost",1,"Not interested"
+"R00670","Site 09","Online ads",2026-06-17,2026-06-22,2026-07-03,,,"Lost",3,"Withdrew"
+"R00671","Site 12","Online ads",2026-06-17,,,,,"Lost",1,"Did not meet criteria"
+"R00672","Site 12","Online ads",2026-06-17,,,,,"Lost",1,"Did not meet criteria"
+"R00673","Site 01","Patient advocacy group",2026-06-18,2026-06-21,2026-06-27,2026-06-29,2026-07-21,"Enrolled",,
+"R00674","Site 01","Physician referral",2026-06-18,2026-06-21,2026-06-26,,,"Lost",3,"Withdrew"
+"R00675","Site 02","Patient advocacy group",2026-06-18,2026-06-21,2026-06-29,,,"Lost",3,"Missed the visit"
+"R00676","Site 03","Physician referral",2026-06-18,2026-06-20,,,,"Lost",2,"Could not be reached"
+"R00677","Site 05","Physician referral",2026-06-18,2026-06-24,2026-06-28,2026-07-19,2026-08-16,"Enrolled",,
+"R00678","Site 06","Online ads",2026-06-18,,,,,"Lost",1,"Not interested"
+"R00679","Site 07","Online ads",2026-06-18,,,,,"Lost",1,"Could not be reached"
+"R00680","Site 11","Online ads",2026-06-18,2026-06-23,,,,"Lost",2,"Declined after learning more"
+"R00681","Site 01","Online ads",2026-06-19,,,,,"Lost",1,"Could not be reached"
+"R00682","Site 01","Online ads",2026-06-19,2026-06-23,,,,"Lost",2,"Declined after learning more"
+"R00683","Site 01","Online ads",2026-06-19,,,,,"Lost",1,"Could not be reached"
+"R00684","Site 02","Patient advocacy group",2026-06-19,2026-06-30,2026-07-10,2026-07-24,2026-08-01,"Enrolled",,
+"R00685","Site 03","Physician referral",2026-06-19,,,,,"Lost",1,"Did not meet criteria"
+"R00686","Site 05","Online ads",2026-06-19,2026-06-22,2026-06-25,2026-07-08,2026-07-28,"Enrolled",,
+"R00687","Site 08","Online ads",2026-06-19,,,,,"Lost",1,"Did not meet criteria"
+"R00688","Site 08","Online ads",2026-06-19,,,,,"Lost",1,"Did not meet criteria"
+"R00689","Site 10","Online ads",2026-06-19,2026-06-21,,,,"Lost",2,"Too far to travel"
+"R00690","Site 12","Physician referral",2026-06-19,2026-06-20,2026-06-25,2026-07-05,2026-08-12,"Enrolled",,
+"R00691","Site 03","Patient advocacy group",2026-06-20,2026-06-24,2026-07-03,2026-07-15,2026-08-09,"Enrolled",,
+"R00692","Site 05","Physician referral",2026-06-20,,,,,"Lost",1,"Did not meet criteria"
+"R00693","Site 07","Physician referral",2026-06-20,2026-06-22,2026-06-25,2026-07-02,,"Lost",4,"Withdrew before randomization"
+"R00694","Site 10","Online ads",2026-06-20,,,,,"Lost",1,"Could not be reached"
+"R00695","Site 02","Patient advocacy group",2026-06-21,2026-06-25,2026-06-27,2026-07-06,,"Lost",4,"Lab results out of range"
+"R00696","Site 03","Physician referral",2026-06-21,2026-06-26,2026-06-29,,,"Lost",3,"Withdrew"
+"R00697","Site 06","Online ads",2026-06-21,2026-06-24,2026-06-30,2026-08-11,,"Lost",4,"Exclusion found at visit"
+"R00698","Site 02","Physician referral",2026-06-22,2026-06-24,2026-07-04,2026-07-22,2026-08-12,"Enrolled",,
+"R00699","Site 04","Physician referral",2026-06-22,2026-06-23,2026-06-24,2026-07-02,2026-07-17,"Enrolled",,
+"R00700","Site 05","Patient advocacy group",2026-06-22,,,,,"Lost",1,"Could not be reached"
+"R00701","Site 05","Online ads",2026-06-22,,,,,"Lost",1,"Could not be reached"
+"R00702","Site 07","Physician referral",2026-06-22,,,,,"Lost",1,"Did not meet criteria"
+"R00703","Site 07","Patient advocacy group",2026-06-22,,,,,"Lost",1,"Could not be reached"
+"R00704","Site 07","Physician referral",2026-06-22,,,,,"Lost",1,"Did not meet criteria"
+"R00705","Site 07","Online ads",2026-06-22,,,,,"Lost",1,"Not interested"
+"R00706","Site 07","Physician referral",2026-06-22,,,,,"Lost",1,"Did not meet criteria"
+"R00707","Site 09","Online ads",2026-06-22,2026-06-27,2026-07-03,2026-07-06,2026-08-03,"Enrolled",,
+"R00708","Site 09","Physician referral",2026-06-22,,,,,"Lost",1,"Could not be reached"
+"R00709","Site 01","Physician referral",2026-06-23,,,,,"Lost",1,"Did not meet criteria"
+"R00710","Site 01","Physician referral",2026-06-23,,,,,"Lost",1,"Did not meet criteria"
+"R00711","Site 04","Physician referral",2026-06-23,2026-06-25,2026-06-30,2026-08-06,2026-08-25,"Enrolled",,
+"R00712","Site 09","Online ads",2026-06-23,,,,,"Lost",1,"Did not meet criteria"
+"R00713","Site 09","Online ads",2026-06-23,,,,,"Lost",1,"Not interested"
+"R00714","Site 10","Online ads",2026-06-23,,,,,"Lost",1,"Could not be reached"
+"R00715","Site 11","Physician referral",2026-06-23,,,,,"Lost",1,"Did not meet criteria"
+"R00716","Site 12","Online ads",2026-06-23,2026-06-27,2026-07-01,2026-07-12,,"Lost",4,"Lab results out of range"
+"R00717","Site 01","Patient advocacy group",2026-06-24,,,,,"Lost",1,"Did not meet criteria"
+"R00718","Site 01","Patient advocacy group",2026-06-24,,,,,"Lost",1,"Did not meet criteria"
+"R00719","Site 01","Patient advocacy group",2026-06-24,,,,,"Lost",1,"Not interested"
+"R00720","Site 02","Online ads",2026-06-24,,,,,"Lost",1,"Not interested"
+"R00721","Site 06","Patient advocacy group",2026-06-24,,,,,"Lost",1,"Could not be reached"
+"R00722","Site 06","Physician referral",2026-06-24,2026-06-27,,,,"Lost",2,"Too far to travel"
+"R00723","Site 08","Patient advocacy group",2026-06-24,2026-06-29,,,,"Lost",2,"Too far to travel"
+"R00724","Site 08","Online ads",2026-06-24,,,,,"Lost",1,"Not interested"
+"R00725","Site 09","Online ads",2026-06-24,,,,,"Lost",1,"Could not be reached"
+"R00726","Site 10","Physician referral",2026-06-24,,,,,"Lost",1,"Did not meet criteria"
+"R00727","Site 02","Patient advocacy group",2026-06-25,2026-06-27,2026-07-06,2026-07-10,2026-07-24,"Enrolled",,
+"R00728","Site 02","Online ads",2026-06-25,2026-06-28,2026-07-08,2026-07-22,2026-07-29,"Enrolled",,
+"R00729","Site 03","Patient advocacy group",2026-06-25,2026-07-02,,,,"Lost",2,"Too far to travel"
+"R00730","Site 05","Physician referral",2026-06-25,2026-06-27,2026-07-07,2026-07-12,,"Lost",4,"Lab results out of range"
+"R00731","Site 06","Online ads",2026-06-25,,,,,"Lost",1,"Did not meet criteria"
+"R00732","Site 07","Patient advocacy group",2026-06-25,,,,,"Lost",1,"Did not meet criteria"
+"R00733","Site 08","Physician referral",2026-06-25,,,,,"Lost",1,"Did not meet criteria"
+"R00734","Site 09","Online ads",2026-06-25,2026-07-01,,,,"Lost",2,"Too far to travel"
+"R00735","Site 09","Physician referral",2026-06-25,2026-06-27,2026-07-03,2026-07-12,,"Lost",4,"Lab results out of range"
+"R00736","Site 09","Physician referral",2026-06-25,2026-06-30,2026-07-10,2026-07-13,2026-08-07,"Enrolled",,
+"R00737","Site 11","Patient advocacy group",2026-06-25,2026-07-01,2026-07-11,2026-08-12,,"Lost",4,"Lab results out of range"
+"R00738","Site 02","Physician referral",2026-06-26,,,,,"Lost",1,"Did not meet criteria"
+"R00739","Site 03","Physician referral",2026-06-26,,,,,"Lost",1,"Did not meet criteria"
+"R00740","Site 03","Patient advocacy group",2026-06-26,2026-07-05,2026-07-07,,,"Lost",3,"Missed the visit"
+"R00741","Site 04","Patient advocacy group",2026-06-26,,,,,"Lost",1,"Could not be reached"
+"R00742","Site 04","Physician referral",2026-06-26,2026-07-02,2026-07-05,2026-07-07,,"Lost",4,"Lab results out of range"
+"R00743","Site 05","Online ads",2026-06-26,2026-06-30,2026-07-04,,,"Lost",3,"Withdrew"
+"R00744","Site 06","Online ads",2026-06-26,,,,,"Lost",1,"Could not be reached"
+"R00745","Site 07","Physician referral",2026-06-26,2026-06-29,2026-07-03,2026-07-13,,"Lost",4,"Exclusion found at visit"
+"R00746","Site 07","Physician referral",2026-06-26,2026-07-01,2026-07-03,,,"Lost",3,"Missed the visit"
+"R00747","Site 07","Online ads",2026-06-26,,,,,"Lost",1,"Could not be reached"
+"R00748","Site 08","Patient advocacy group",2026-06-26,,,,,"Lost",1,"Did not meet criteria"
+"R00749","Site 09","Patient advocacy group",2026-06-26,2026-06-29,,,,"Lost",2,"Declined after learning more"
+"R00750","Site 09","Patient advocacy group",2026-06-26,,,,,"Lost",1,"Could not be reached"
+"R00751","Site 10","Online ads",2026-06-26,,,,,"Lost",1,"Did not meet criteria"
+"R00752","Site 12","Online ads",2026-06-26,2026-06-30,2026-07-17,2026-08-05,2026-09-04,"Enrolled",,
+"R00753","Site 03","Physician referral",2026-06-27,2026-07-02,2026-07-06,,,"Lost",3,"Missed the visit"
+"R00754","Site 06","Patient advocacy group",2026-06-27,2026-06-30,2026-07-08,2026-07-10,,"Lost",4,"Lab results out of range"
+"R00755","Site 10","Online ads",2026-06-27,,,,,"Lost",1,"Not interested"
+"R00756","Site 10","Online ads",2026-06-27,,,,,"Lost",1,"Not interested"
+"R00757","Site 04","Patient advocacy group",2026-06-28,,,,,"Lost",1,"Not interested"
+"R00758","Site 05","Physician referral",2026-06-28,2026-06-30,2026-07-03,,,"Lost",3,"Withdrew"
+"R00759","Site 09","Online ads",2026-06-28,,,,,"Lost",1,"Did not meet criteria"
+"R00760","Site 01","Online ads",2026-06-29,,,,,"Lost",1,"Did not meet criteria"
+"R00761","Site 02","Online ads",2026-06-29,2026-06-30,2026-07-03,2026-07-09,,"Lost",4,"Lab results out of range"
+"R00762","Site 03","Online ads",2026-06-29,,,,,"Lost",1,"Could not be reached"
+"R00763","Site 03","Patient advocacy group",2026-06-29,2026-07-05,2026-07-10,2026-08-13,2026-09-17,"Enrolled",,
+"R00764","Site 03","Patient advocacy group",2026-06-29,2026-07-01,2026-07-13,2026-07-21,,"Lost",4,"Lab results out of range"
+"R00765","Site 04","Physician referral",2026-06-29,,,,,"Lost",1,"Did not meet criteria"
+"R00766","Site 05","Online ads",2026-06-29,,,,,"Lost",1,"Could not be reached"
+"R00767","Site 05","Patient advocacy group",2026-06-29,,,,,"Lost",1,"Did not meet criteria"
+"R00768","Site 05","Online ads",2026-06-29,,,,,"Lost",1,"Not interested"
+"R00769","Site 11","Online ads",2026-06-29,2026-07-03,,,,"Lost",2,"Too far to travel"
+"R00770","Site 11","Online ads",2026-06-29,2026-06-30,2026-07-04,2026-09-17,2026-09-28,"Enrolled",,
+"R00771","Site 02","Patient advocacy group",2026-06-30,,,,,"Lost",1,"Not interested"
+"R00772","Site 07","Online ads",2026-06-30,,,,,"Lost",1,"Did not meet criteria"
+"R00773","Site 08","Online ads",2026-06-30,,,,,"Lost",1,"Could not be reached"
+"R00774","Site 09","Physician referral",2026-06-30,2026-07-05,2026-07-14,2026-07-19,,"Lost",4,"Lab results out of range"
+"R00775","Site 09","Patient advocacy group",2026-06-30,,,,,"Lost",1,"Did not meet criteria"
+"R00776","Site 12","Physician referral",2026-06-30,,,,,"Lost",1,"Could not be reached"
+"R00777","Site 01","Online ads",2026-07-01,,,,,"Lost",1,"Not interested"
+"R00778","Site 02","Online ads",2026-07-01,,,,,"Lost",1,"Did not meet criteria"
+"R00779","Site 03","Online ads",2026-07-01,,,,,"Lost",1,"Did not meet criteria"
+"R00780","Site 04","Online ads",2026-07-01,,,,,"Lost",1,"Could not be reached"
+"R00781","Site 05","Online ads",2026-07-01,,,,,"Lost",1,"Did not meet criteria"
+"R00782","Site 06","Online ads",2026-07-01,,,,,"Lost",1,"Did not meet criteria"
+"R00783","Site 07","Online ads",2026-07-01,2026-07-05,2026-07-16,2026-07-20,,"Lost",4,"Lab results out of range"
+"R00784","Site 10","Online ads",2026-07-01,,,,,"Lost",1,"Did not meet criteria"
+"R00785","Site 10","Physician referral",2026-07-01,2026-07-05,2026-07-16,,,"Lost",3,"Missed the visit"
+"R00786","Site 01","Online ads",2026-07-02,2026-07-06,,,,"Lost",2,"Could not be reached"
+"R00787","Site 01","Online ads",2026-07-02,,,,,"Lost",1,"Could not be reached"
+"R00788","Site 01","Online ads",2026-07-02,,,,,"Lost",1,"Not interested"
+"R00789","Site 02","Physician referral",2026-07-02,,,,,"Lost",1,"Could not be reached"
+"R00790","Site 03","Online ads",2026-07-02,,,,,"Lost",1,"Did not meet criteria"
+"R00791","Site 03","Patient advocacy group",2026-07-02,2026-07-15,2026-07-17,2026-07-29,,"Lost",4,"Exclusion found at visit"
+"R00792","Site 04","Online ads",2026-07-02,2026-07-05,2026-07-19,,,"Lost",3,"Missed the visit"
+"R00793","Site 05","Patient advocacy group",2026-07-02,,,,,"Lost",1,"Did not meet criteria"
+"R00794","Site 06","Online ads",2026-07-02,2026-07-08,2026-07-13,2026-09-09,,"Lost",4,"Lab results out of range"
+"R00795","Site 07","Online ads",2026-07-02,,,,,"Lost",1,"Did not meet criteria"
+"R00796","Site 07","Online ads",2026-07-02,,,,,"Lost",1,"Did not meet criteria"
+"R00797","Site 09","Physician referral",2026-07-02,2026-07-05,,,,"Lost",2,"Declined after learning more"
+"R00798","Site 09","Online ads",2026-07-02,,,,,"Lost",1,"Did not meet criteria"
+"R00799","Site 11","Online ads",2026-07-02,2026-07-06,2026-07-09,,,"Lost",3,"Missed the visit"
+"R00800","Site 11","Online ads",2026-07-02,,,,,"Lost",1,"Could not be reached"
+"R00801","Site 02","Patient advocacy group",2026-07-03,,,,,"Lost",1,"Could not be reached"
+"R00802","Site 02","Patient advocacy group",2026-07-03,2026-07-06,2026-07-25,2026-08-05,,"Lost",4,"Lab results out of range"
+"R00803","Site 03","Patient advocacy group",2026-07-03,,,,,"Lost",1,"Did not meet criteria"
+"R00804","Site 03","Patient advocacy group",2026-07-03,2026-07-06,2026-07-11,2026-07-17,,"Lost",4,"Withdrew before randomization"
+"R00805","Site 03","Patient advocacy group",2026-07-03,,,,,"Lost",1,"Did not meet criteria"
+"R00806","Site 04","Online ads",2026-07-03,2026-07-06,2026-07-12,2026-07-15,,"Lost",4,"Lab results out of range"
+"R00807","Site 05","Physician referral",2026-07-03,2026-07-06,2026-07-13,2026-07-27,,"Lost",4,"Lab results out of range"
+"R00808","Site 07","Physician referral",2026-07-03,2026-07-06,,,,"Lost",2,"Too far to travel"
+"R00809","Site 07","Online ads",2026-07-03,,,,,"Lost",1,"Did not meet criteria"
+"R00810","Site 08","Patient advocacy group",2026-07-03,2026-07-10,2026-07-13,2026-07-17,2026-08-02,"Enrolled",,
+"R00811","Site 08","Online ads",2026-07-03,,,,,"Lost",1,"Did not meet criteria"
+"R00812","Site 02","Patient advocacy group",2026-07-04,,,,,"Lost",1,"Could not be reached"
+"R00813","Site 06","Patient advocacy group",2026-07-04,,,,,"Lost",1,"Did not meet criteria"
+"R00814","Site 07","Online ads",2026-07-04,,,,,"Lost",1,"Did not meet criteria"
+"R00815","Site 09","Online ads",2026-07-04,,,,,"Lost",1,"Did not meet criteria"
+"R00816","Site 11","Online ads",2026-07-04,2026-07-07,,,,"Lost",2,"Too far to travel"
+"R00817","Site 02","Physician referral",2026-07-05,2026-07-13,2026-07-25,2026-07-28,2026-08-06,"Enrolled",,
+"R00818","Site 05","Patient advocacy group",2026-07-05,2026-07-08,2026-07-15,2026-07-29,,"Lost",4,"Lab results out of range"
+"R00819","Site 07","Physician referral",2026-07-05,,,,,"Lost",1,"Not interested"
+"R00820","Site 01","Patient advocacy group",2026-07-06,2026-07-10,2026-07-14,2026-07-26,2026-08-25,"Enrolled",,
+"R00821","Site 01","Online ads",2026-07-06,,,,,"Lost",1,"Could not be reached"
+"R00822","Site 02","Online ads",2026-07-06,,,,,"Lost",1,"Did not meet criteria"
+"R00823","Site 02","Patient advocacy group",2026-07-06,,,,,"Lost",1,"Could not be reached"
+"R00824","Site 05","Online ads",2026-07-06,,,,,"Lost",1,"Did not meet criteria"
+"R00825","Site 07","Online ads",2026-07-06,,,,,"Lost",1,"Did not meet criteria"
+"R00826","Site 07","Online ads",2026-07-06,2026-07-08,2026-07-11,2026-07-17,,"Lost",4,"Exclusion found at visit"
+"R00827","Site 11","Patient advocacy group",2026-07-06,,,,,"Lost",1,"Could not be reached"
+"R00828","Site 12","Online ads",2026-07-06,,,,,"Lost",1,"Did not meet criteria"
+"R00829","Site 01","Patient advocacy group",2026-07-07,,,,,"Lost",1,"Not interested"
+"R00830","Site 04","Online ads",2026-07-07,,,,,"Lost",1,"Did not meet criteria"
+"R00831","Site 05","Physician referral",2026-07-07,2026-07-15,2026-07-26,2026-07-30,2026-08-19,"Enrolled",,
+"R00832","Site 05","Online ads",2026-07-07,2026-07-10,,,,"Lost",2,"Could not be reached"
+"R00833","Site 08","Online ads",2026-07-07,,,,,"Lost",1,"Could not be reached"
+"R00834","Site 08","Physician referral",2026-07-07,2026-07-13,2026-07-17,2026-07-28,,"Lost",4,"Lab results out of range"
+"R00835","Site 12","Online ads",2026-07-07,,,,,"Lost",1,"Did not meet criteria"
+"R00836","Site 01","Patient advocacy group",2026-07-08,2026-07-18,2026-07-23,,,"Lost",3,"Missed the visit"
+"R00837","Site 01","Online ads",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00838","Site 02","Patient advocacy group",2026-07-08,2026-07-12,2026-07-26,2026-08-01,2026-08-14,"Enrolled",,
+"R00839","Site 02","Patient advocacy group",2026-07-08,2026-07-11,2026-07-14,2026-07-27,2026-08-14,"Enrolled",,
+"R00840","Site 04","Patient advocacy group",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00841","Site 05","Online ads",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00842","Site 05","Physician referral",2026-07-08,2026-07-11,2026-07-16,,,"Lost",3,"Missed the visit"
+"R00843","Site 06","Online ads",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00844","Site 07","Physician referral",2026-07-08,2026-07-11,2026-07-17,2026-07-21,,"Lost",4,"Exclusion found at visit"
+"R00845","Site 07","Physician referral",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00846","Site 08","Physician referral",2026-07-08,2026-07-12,2026-07-17,2026-07-23,2026-08-07,"Enrolled",,
+"R00847","Site 12","Online ads",2026-07-08,,,,,"Lost",1,"Did not meet criteria"
+"R00848","Site 02","Online ads",2026-07-09,,,,,"Lost",1,"Could not be reached"
+"R00849","Site 05","Online ads",2026-07-09,2026-07-13,2026-07-16,2026-07-25,2026-08-07,"Enrolled",,
+"R00850","Site 05","Physician referral",2026-07-09,2026-07-14,2026-07-21,2026-07-31,2026-08-12,"Enrolled",,
+"R00851","Site 06","Online ads",2026-07-09,,,,,"Lost",1,"Did not meet criteria"
+"R00852","Site 06","Online ads",2026-07-09,,,,,"Lost",1,"Did not meet criteria"
+"R00853","Site 07","Physician referral",2026-07-09,2026-07-14,2026-07-17,,,"Lost",3,"Missed the visit"
+"R00854","Site 09","Physician referral",2026-07-09,2026-07-11,2026-07-19,2026-07-30,,"Lost",4,"Lab results out of range"
+"R00855","Site 11","Physician referral",2026-07-09,2026-07-11,2026-07-19,2026-08-04,,"Lost",4,"Exclusion found at visit"
+"R00856","Site 11","Patient advocacy group",2026-07-09,,,,,"Lost",1,"Could not be reached"
+"R00857","Site 01","Patient advocacy group",2026-07-10,2026-07-13,2026-07-16,2026-07-23,2026-08-07,"Enrolled",,
+"R00858","Site 01","Physician referral",2026-07-10,2026-07-14,2026-07-18,2026-07-22,2026-08-06,"Enrolled",,
+"R00859","Site 03","Physician referral",2026-07-10,2026-07-16,2026-08-02,,,"Lost",3,"Missed the visit"
+"R00860","Site 03","Physician referral",2026-07-10,,,,,"Lost",1,"Did not meet criteria"
+"R00861","Site 04","Patient advocacy group",2026-07-10,,,,,"Lost",1,"Did not meet criteria"
+"R00862","Site 06","Patient advocacy group",2026-07-10,,,,,"Lost",1,"Could not be reached"
+"R00863","Site 08","Patient advocacy group",2026-07-10,,,,,"Lost",1,"Could not be reached"
+"R00864","Site 09","Online ads",2026-07-10,,,,,"Lost",1,"Could not be reached"
+"R00865","Site 01","Physician referral",2026-07-11,2026-07-16,2026-07-19,2026-07-22,2026-08-12,"Enrolled",,
+"R00866","Site 07","Online ads",2026-07-12,2026-07-17,,,,"Lost",2,"Too far to travel"
+"R00867","Site 11","Patient advocacy group",2026-07-12,,,,,"Lost",1,"Could not be reached"
+"R00868","Site 01","Patient advocacy group",2026-07-13,,,,,"Lost",1,"Not interested"
+"R00869","Site 01","Online ads",2026-07-13,,,,,"Lost",1,"Did not meet criteria"
+"R00870","Site 01","Online ads",2026-07-13,,,,,"Lost",1,"Could not be reached"
+"R00871","Site 03","Online ads",2026-07-13,,,,,"Lost",1,"Not interested"
+"R00872","Site 03","Patient advocacy group",2026-07-13,2026-07-16,2026-07-18,2026-08-04,,"Lost",4,"Exclusion found at visit"
+"R00873","Site 07","Patient advocacy group",2026-07-13,,,,,"Lost",1,"Did not meet criteria"
+"R00874","Site 10","Online ads",2026-07-13,,,,,"Lost",1,"Not interested"
+"R00875","Site 12","Online ads",2026-07-13,,,,,"Lost",1,"Did not meet criteria"
+"R00876","Site 01","Patient advocacy group",2026-07-14,,,,,"Lost",1,"Did not meet criteria"
+"R00877","Site 02","Online ads",2026-07-14,,,,,"Lost",1,"Did not meet criteria"
+"R00878","Site 03","Physician referral",2026-07-14,2026-07-21,2026-07-25,,,"Lost",3,"Withdrew"
+"R00879","Site 03","Online ads",2026-07-14,,,,,"Lost",1,"Did not meet criteria"
+"R00880","Site 04","Patient advocacy group",2026-07-14,2026-07-19,2026-07-24,2026-07-30,,"Lost",4,"Lab results out of range"
+"R00881","Site 04","Online ads",2026-07-14,2026-07-22,2026-08-05,2026-08-31,2026-09-26,"Enrolled",,
+"R00882","Site 06","Online ads",2026-07-14,,,,,"Lost",1,"Did not meet criteria"
+"R00883","Site 07","Online ads",2026-07-14,,,,,"Lost",1,"Could not be reached"
+"R00884","Site 10","Physician referral",2026-07-14,2026-07-16,2026-07-20,2026-07-28,,"Lost",4,"Exclusion found at visit"
+"R00885","Site 12","Physician referral",2026-07-14,2026-07-16,2026-07-18,2026-07-23,,"Lost",4,"Exclusion found at visit"
+"R00886","Site 02","Physician referral",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00887","Site 03","Online ads",2026-07-15,,,,,"Lost",1,"Could not be reached"
+"R00888","Site 05","Online ads",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00889","Site 06","Online ads",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00890","Site 07","Online ads",2026-07-15,,,,,"Lost",1,"Not interested"
+"R00891","Site 08","Patient advocacy group",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00892","Site 09","Online ads",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00893","Site 12","Physician referral",2026-07-15,,,,,"Lost",1,"Did not meet criteria"
+"R00894","Site 01","Physician referral",2026-07-16,,,,,"Lost",1,"Did not meet criteria"
+"R00895","Site 01","Patient advocacy group",2026-07-16,,,,,"Lost",1,"Did not meet criteria"
+"R00896","Site 05","Online ads",2026-07-16,2026-07-23,2026-07-26,2026-08-06,,"Lost",4,"Lab results out of range"
+"R00897","Site 05","Patient advocacy group",2026-07-16,2026-07-18,2026-07-21,,,"Lost",3,"Missed the visit"
+"R00898","Site 09","Online ads",2026-07-16,,,,,"Lost",1,"Could not be reached"
+"R00899","Site 11","Online ads",2026-07-16,2026-07-18,2026-07-22,2026-08-07,,"Lost",4,"Lab results out of range"
+"R00900","Site 12","Physician referral",2026-07-16,,,,,"Lost",1,"Did not meet criteria"
+"R00901","Site 01","Patient advocacy group",2026-07-17,,,,,"Lost",1,"Did not meet criteria"
+"R00902","Site 02","Online ads",2026-07-17,2026-07-23,2026-07-27,,,"Lost",3,"Missed the visit"
+"R00903","Site 02","Online ads",2026-07-17,,,,,"Lost",1,"Did not meet criteria"
+"R00904","Site 05","Online ads",2026-07-17,,,,,"Lost",1,"Did not meet criteria"
+"R00905","Site 06","Physician referral",2026-07-17,2026-07-22,2026-07-30,2026-08-20,2026-09-01,"Enrolled",,
+"R00906","Site 06","Patient advocacy group",2026-07-17,,,,,"Lost",1,"Not interested"
+"R00907","Site 08","Physician referral",2026-07-17,2026-07-23,2026-07-25,2026-08-25,,"Lost",4,"Lab results out of range"
+"R00908","Site 10","Physician referral",2026-07-17,2026-07-19,2026-07-27,2026-08-01,2026-08-09,"Enrolled",,
+"R00909","Site 10","Online ads",2026-07-17,,,,,"Lost",1,"Did not meet criteria"
+"R00910","Site 04","Patient advocacy group",2026-07-18,,,,,"Lost",1,"Could not be reached"
+"R00911","Site 11","Online ads",2026-07-18,,,,,"Lost",1,"Not interested"
+"R00912","Site 11","Physician referral",2026-07-19,2026-07-28,2026-08-09,2026-09-23,,"Lost",4,"Lab results out of range"
+"R00913","Site 11","Patient advocacy group",2026-07-19,2026-07-24,2026-07-29,2026-08-17,,"Lost",4,"Lab results out of range"
+"R00914","Site 11","Online ads",2026-07-19,,,,,"Lost",1,"Did not meet criteria"
+"R00915","Site 01","Physician referral",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00916","Site 01","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00917","Site 03","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00918","Site 04","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00919","Site 05","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00920","Site 05","Online ads",2026-07-20,,,,,"Lost",1,"Not interested"
+"R00921","Site 05","Physician referral",2026-07-20,,,,,"Lost",1,"Could not be reached"
+"R00922","Site 06","Online ads",2026-07-20,,,,,"Lost",1,"Not interested"
+"R00923","Site 06","Online ads",2026-07-20,2026-07-24,2026-08-01,2026-09-02,2026-09-19,"Enrolled",,
+"R00924","Site 07","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00925","Site 08","Physician referral",2026-07-20,2026-07-25,2026-08-03,2026-08-18,,"Lost",4,"Lab results out of range"
+"R00926","Site 09","Online ads",2026-07-20,2026-07-28,,,,"Lost",2,"Declined after learning more"
+"R00927","Site 12","Online ads",2026-07-20,,,,,"Lost",1,"Did not meet criteria"
+"R00928","Site 02","Patient advocacy group",2026-07-21,2026-07-23,2026-07-27,,,"Lost",3,"Missed the visit"
+"R00929","Site 04","Physician referral",2026-07-21,,,,,"Lost",1,"Did not meet criteria"
+"R00930","Site 05","Patient advocacy group",2026-07-21,2026-07-26,2026-08-01,2026-08-08,,"Lost",4,"Lab results out of range"
+"R00931","Site 05","Physician referral",2026-07-21,2026-07-29,2026-07-31,2026-08-04,2026-08-18,"Enrolled",,
+"R00932","Site 05","Physician referral",2026-07-21,2026-07-28,2026-08-06,2026-08-21,2026-09-17,"Enrolled",,
+"R00933","Site 06","Online ads",2026-07-21,,,,,"Lost",1,"Could not be reached"
+"R00934","Site 07","Physician referral",2026-07-21,,,,,"Lost",1,"Did not meet criteria"
+"R00935","Site 07","Online ads",2026-07-21,2026-07-25,2026-07-27,2026-07-31,2026-08-17,"Enrolled",,
+"R00936","Site 07","Patient advocacy group",2026-07-21,2026-07-23,,,,"Lost",2,"Declined after learning more"
+"R00937","Site 10","Online ads",2026-07-21,,,,,"Lost",1,"Did not meet criteria"
+"R00938","Site 01","Physician referral",2026-07-22,2026-07-30,2026-08-07,2026-08-18,2026-08-29,"Enrolled",,
+"R00939","Site 01","Physician referral",2026-07-22,2026-07-24,,,,"Lost",2,"Declined after learning more"
+"R00940","Site 01","Physician referral",2026-07-22,2026-07-24,,,,"Lost",2,"Could not be reached"
+"R00941","Site 02","Patient advocacy group",2026-07-22,2026-07-26,2026-07-31,2026-08-02,,"Lost",4,"Lab results out of range"
+"R00942","Site 03","Patient advocacy group",2026-07-22,,,,,"Lost",1,"Did not meet criteria"
+"R00943","Site 03","Online ads",2026-07-22,,,,,"Lost",1,"Did not meet criteria"
+"R00944","Site 07","Online ads",2026-07-22,2026-07-25,2026-08-06,2026-08-13,2026-08-25,"Enrolled",,
+"R00945","Site 09","Physician referral",2026-07-22,2026-07-27,2026-07-29,2026-08-07,,"Lost",4,"Withdrew before randomization"
+"R00946","Site 01","Online ads",2026-07-23,,,,,"Lost",1,"Could not be reached"
+"R00947","Site 01","Patient advocacy group",2026-07-23,2026-07-28,,,,"Lost",2,"Too far to travel"
+"R00948","Site 02","Patient advocacy group",2026-07-23,2026-07-25,2026-07-28,2026-08-15,2026-08-24,"Enrolled",,
+"R00949","Site 02","Physician referral",2026-07-23,2026-07-26,2026-08-14,2026-09-13,2026-09-27,"Enrolled",,
+"R00950","Site 03","Physician referral",2026-07-23,2026-07-31,2026-08-15,2026-08-28,2026-09-13,"Enrolled",,
+"R00951","Site 07","Patient advocacy group",2026-07-23,,,,,"Lost",1,"Could not be reached"
+"R00952","Site 08","Online ads",2026-07-23,2026-07-26,2026-07-29,2026-08-24,,"Lost",4,"Lab results out of range"
+"R00953","Site 08","Patient advocacy group",2026-07-23,,,,,"Lost",1,"Not interested"
+"R00954","Site 08","Online ads",2026-07-23,,,,,"Lost",1,"Did not meet criteria"
+"R00955","Site 08","Patient advocacy group",2026-07-23,,,,,"Lost",1,"Could not be reached"
+"R00956","Site 10","Physician referral",2026-07-23,,,,,"Lost",1,"Did not meet criteria"
+"R00957","Site 11","Physician referral",2026-07-23,2026-07-27,2026-07-30,2026-09-15,2026-09-27,"Enrolled",,
+"R00958","Site 11","Online ads",2026-07-23,2026-07-25,2026-08-01,2026-08-17,,"Lost",4,"Lab results out of range"
+"R00959","Site 12","Online ads",2026-07-23,,,,,"Lost",1,"Could not be reached"
+"R00960","Site 02","Online ads",2026-07-24,2026-07-28,,,,"Lost",2,"Could not be reached"
+"R00961","Site 02","Physician referral",2026-07-24,,,,,"Lost",1,"Not interested"
+"R00962","Site 02","Online ads",2026-07-24,,,,,"Lost",1,"Could not be reached"
+"R00963","Site 04","Physician referral",2026-07-24,2026-07-26,2026-08-03,2026-09-06,2026-10-04,"Enrolled",,
+"R00964","Site 06","Online ads",2026-07-24,,,,,"Lost",1,"Not interested"
+"R00965","Site 07","Patient advocacy group",2026-07-24,2026-07-27,2026-07-30,2026-08-07,2026-08-14,"Enrolled",,
+"R00966","Site 07","Online ads",2026-07-24,2026-07-29,2026-08-06,2026-08-11,2026-08-20,"Enrolled",,
+"R00967","Site 10","Physician referral",2026-07-25,,,,,"Lost",1,"Could not be reached"
+"R00968","Site 12","Physician referral",2026-07-25,,,,,"Lost",1,"Could not be reached"
+"R00969","Site 12","Online ads",2026-07-25,2026-07-28,2026-07-30,2026-08-26,,"Lost",4,"Lab results out of range"
+"R00970","Site 03","Online ads",2026-07-26,,,,,"Lost",1,"Did not meet criteria"
+"R00971","Site 03","Online ads",2026-07-26,2026-07-30,,,,"Lost",2,"Too far to travel"
+"R00972","Site 06","Physician referral",2026-07-26,2026-07-30,,,,"Lost",2,"Declined after learning more"
+"R00973","Site 07","Physician referral",2026-07-26,2026-07-28,2026-08-05,2026-08-10,2026-08-30,"Enrolled",,
+"R00974","Site 02","Physician referral",2026-07-27,2026-08-01,2026-08-04,2026-08-20,,"Lost",4,"Exclusion found at visit"
+"R00975","Site 03","Online ads",2026-07-27,,,,,"Lost",1,"Did not meet criteria"
+"R00976","Site 05","Physician referral",2026-07-27,2026-08-03,2026-08-07,,,"Lost",3,"Missed the visit"
+"R00977","Site 05","Online ads",2026-07-27,,,,,"Lost",1,"Did not meet criteria"
+"R00978","Site 05","Patient advocacy group",2026-07-27,,,,,"Lost",1,"Did not meet criteria"
+"R00979","Site 07","Patient advocacy group",2026-07-27,2026-07-31,2026-08-07,2026-08-19,2026-09-02,"Enrolled",,
+"R00980","Site 07","Physician referral",2026-07-27,,,,,"Lost",1,"Could not be reached"
+"R00981","Site 08","Online ads",2026-07-27,2026-08-01,2026-08-04,2026-08-17,,"Lost",4,"Exclusion found at visit"
+"R00982","Site 09","Physician referral",2026-07-27,2026-08-01,2026-08-05,2026-08-15,2026-08-23,"Enrolled",,
+"R00983","Site 09","Online ads",2026-07-27,,,,,"Lost",1,"Did not meet criteria"
+"R00984","Site 09","Online ads",2026-07-27,,,,,"Lost",1,"Did not meet criteria"
+"R00985","Site 01","Online ads",2026-07-28,,,,,"Lost",1,"Could not be reached"
+"R00986","Site 01","Online ads",2026-07-28,,,,,"Lost",1,"Could not be reached"
+"R00987","Site 01","Online ads",2026-07-28,2026-07-30,2026-08-04,2026-08-06,2026-08-26,"Enrolled",,
+"R00988","Site 05","Patient advocacy group",2026-07-28,,,,,"Lost",1,"Could not be reached"
+"R00989","Site 07","Online ads",2026-07-28,,,,,"Lost",1,"Not interested"
+"R00990","Site 07","Patient advocacy group",2026-07-28,2026-08-07,2026-08-11,2026-08-20,2026-09-04,"Enrolled",,
+"R00991","Site 12","Physician referral",2026-07-28,2026-08-03,2026-08-19,2026-09-03,,"Lost",4,"Withdrew before randomization"
+"R00992","Site 12","Online ads",2026-07-28,,,,,"Lost",1,"Did not meet criteria"
+"R00993","Site 01","Online ads",2026-07-29,2026-08-02,2026-08-04,2026-08-08,2026-08-29,"Enrolled",,
+"R00994","Site 01","Physician referral",2026-07-29,2026-07-30,2026-08-04,2026-08-14,2026-08-25,"Enrolled",,
+"R00995","Site 03","Online ads",2026-07-29,2026-08-02,2026-08-09,,,"Lost",3,"Missed the visit"
+"R00996","Site 03","Physician referral",2026-07-29,,,,,"Lost",1,"Did not meet criteria"
+"R00997","Site 03","Physician referral",2026-07-29,2026-08-02,2026-08-10,2026-08-18,,"Lost",4,"Lab results out of range"
+"R00998","Site 05","Online ads",2026-07-29,,,,,"Lost",1,"Did not meet criteria"
+"R00999","Site 06","Online ads",2026-07-29,,,,,"Lost",1,"Could not be reached"
+"R01000","Site 07","Online ads",2026-07-29,,,,,"Lost",1,"Did not meet criteria"
+"R01001","Site 08","Online ads",2026-07-29,,,,,"Lost",1,"Could not be reached"
+"R01002","Site 08","Online ads",2026-07-29,2026-07-31,2026-08-13,,,"Lost",3,"Missed the visit"
+"R01003","Site 09","Patient advocacy group",2026-07-29,,,,,"Lost",1,"Did not meet criteria"
+"R01004","Site 09","Online ads",2026-07-29,,,,,"Lost",1,"Could not be reached"
+"R01005","Site 01","Online ads",2026-07-30,,,,,"Lost",1,"Could not be reached"
+"R01006","Site 02","Patient advocacy group",2026-07-30,2026-08-05,,,,"Lost",2,"Too far to travel"
+"R01007","Site 04","Patient advocacy group",2026-07-30,2026-08-04,2026-08-21,2026-08-31,,"Lost",4,"Lab results out of range"
+"R01008","Site 05","Patient advocacy group",2026-07-30,2026-08-02,,,,"Lost",2,"Could not be reached"
+"R01009","Site 05","Physician referral",2026-07-30,2026-07-31,2026-08-07,2026-08-22,,"Lost",4,"Withdrew before randomization"
+"R01010","Site 06","Online ads",2026-07-30,,,,,"Lost",1,"Not interested"
+"R01011","Site 08","Patient advocacy group",2026-07-30,2026-07-31,2026-08-10,2026-08-16,2026-09-26,"Enrolled",,
+"R01012","Site 03","Patient advocacy group",2026-07-31,2026-08-01,2026-08-07,,,"Lost",3,"Missed the visit"
+"R01013","Site 05","Physician referral",2026-07-31,2026-08-03,2026-08-17,2026-08-24,2026-09-03,"Enrolled",,
+"R01014","Site 07","Physician referral",2026-07-31,,,,,"Lost",1,"Did not meet criteria"
+"R01015","Site 08","Online ads",2026-07-31,,,,,"Lost",1,"Could not be reached"
+"R01016","Site 09","Physician referral",2026-07-31,2026-08-09,2026-08-29,2026-09-14,2026-09-26,"Enrolled",,
+"R01017","Site 12","Patient advocacy group",2026-07-31,,,,,"Lost",1,"Could not be reached"
+"R01018","Site 02","Patient advocacy group",2026-08-01,,,,,"Lost",1,"Not interested"
+"R01019","Site 02","Online ads",2026-08-02,,,,,"Lost",1,"Not interested"
+"R01020","Site 02","Physician referral",2026-08-02,,,,,"Lost",1,"Did not meet criteria"
+"R01021","Site 03","Online ads",2026-08-02,2026-08-05,2026-08-14,2026-08-31,2026-09-16,"Enrolled",,
+"R01022","Site 03","Physician referral",2026-08-02,2026-08-05,2026-08-14,2026-08-23,2026-09-14,"Enrolled",,
+"R01023","Site 05","Online ads",2026-08-02,,,,,"Lost",1,"Could not be reached"
+"R01024","Site 12","Online ads",2026-08-02,,,,,"Lost",1,"Did not meet criteria"
+"R01025","Site 01","Patient advocacy group",2026-08-03,,,,,"Lost",1,"Could not be reached"
+"R01026","Site 01","Patient advocacy group",2026-08-03,,,,,"Lost",1,"Did not meet criteria"
+"R01027","Site 02","Physician referral",2026-08-03,2026-08-07,2026-08-22,2026-08-25,2026-09-08,"Enrolled",,
+"R01028","Site 05","Patient advocacy group",2026-08-03,2026-08-05,2026-08-09,2026-08-10,2026-08-23,"Enrolled",,
+"R01029","Site 07","Physician referral",2026-08-03,2026-08-08,2026-08-11,,,"Lost",3,"Missed the visit"
+"R01030","Site 09","Physician referral",2026-08-03,,,,,"Lost",1,"Did not meet criteria"
+"R01031","Site 10","Online ads",2026-08-03,,,,,"Lost",1,"Not interested"
+"R01032","Site 12","Online ads",2026-08-03,2026-08-06,2026-08-10,,,"Lost",3,"Withdrew"
+"R01033","Site 12","Online ads",2026-08-03,,,,,"Lost",1,"Did not meet criteria"
+"R01034","Site 01","Online ads",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01035","Site 02","Physician referral",2026-08-04,,,,,"Lost",1,"Could not be reached"
+"R01036","Site 02","Online ads",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01037","Site 02","Physician referral",2026-08-04,2026-08-09,2026-08-16,2026-08-26,,"Lost",4,"Exclusion found at visit"
+"R01038","Site 02","Online ads",2026-08-04,,,,,"Lost",1,"Not interested"
+"R01039","Site 02","Online ads",2026-08-04,2026-08-06,2026-08-07,,,"Lost",3,"Withdrew"
+"R01040","Site 03","Physician referral",2026-08-04,2026-08-06,2026-08-20,2026-09-03,2026-09-18,"Enrolled",,
+"R01041","Site 03","Patient advocacy group",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01042","Site 04","Online ads",2026-08-04,2026-08-06,2026-08-12,2026-08-24,,"Lost",4,"Lab results out of range"
+"R01043","Site 05","Online ads",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01044","Site 06","Online ads",2026-08-04,2026-08-10,2026-08-12,,,"Lost",3,"Missed the visit"
+"R01045","Site 06","Physician referral",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01046","Site 06","Online ads",2026-08-04,,,,,"Lost",1,"Not interested"
+"R01047","Site 07","Online ads",2026-08-04,,,,,"Lost",1,"Could not be reached"
+"R01048","Site 07","Patient advocacy group",2026-08-04,,,,,"Lost",1,"Could not be reached"
+"R01049","Site 09","Online ads",2026-08-04,,,,,"Lost",1,"Did not meet criteria"
+"R01050","Site 10","Physician referral",2026-08-04,2026-08-08,2026-08-11,2026-08-14,2026-09-09,"Enrolled",,
+"R01051","Site 11","Patient advocacy group",2026-08-04,2026-08-07,2026-08-12,2026-08-30,2026-09-11,"Enrolled",,
+"R01052","Site 01","Physician referral",2026-08-05,2026-08-08,2026-08-13,2026-08-18,2026-08-30,"Enrolled",,
+"R01053","Site 01","Online ads",2026-08-05,,,,,"Lost",1,"Could not be reached"
+"R01054","Site 01","Patient advocacy group",2026-08-05,2026-08-12,2026-08-23,2026-08-30,,"Lost",4,"Lab results out of range"
+"R01055","Site 02","Online ads",2026-08-05,,,,,"Lost",1,"Could not be reached"
+"R01056","Site 02","Physician referral",2026-08-05,2026-08-08,2026-08-15,2026-09-02,2026-09-24,"Enrolled",,
+"R01057","Site 06","Patient advocacy group",2026-08-05,2026-08-09,2026-08-13,2026-08-28,2026-10-01,"Enrolled",,
+"R01058","Site 08","Patient advocacy group",2026-08-05,2026-08-13,,,,"Lost",2,"Declined after learning more"
+"R01059","Site 08","Physician referral",2026-08-05,2026-08-09,2026-08-14,2026-09-01,,"Lost",4,"Lab results out of range"
+"R01060","Site 09","Patient advocacy group",2026-08-05,2026-08-08,2026-08-15,2026-08-20,2026-08-29,"Enrolled",,
+"R01061","Site 09","Online ads",2026-08-05,,,,,"Lost",1,"Did not meet criteria"
+"R01062","Site 09","Physician referral",2026-08-05,2026-08-08,2026-08-11,2026-08-22,,"Lost",4,"Exclusion found at visit"
+"R01063","Site 11","Patient advocacy group",2026-08-05,,,,,"Lost",1,"Could not be reached"
+"R01064","Site 02","Patient advocacy group",2026-08-06,2026-08-12,2026-08-19,,,"Lost",3,"Missed the visit"
+"R01065","Site 02","Patient advocacy group",2026-08-06,2026-08-09,2026-08-18,2026-08-24,2026-09-09,"Enrolled",,
+"R01066","Site 03","Online ads",2026-08-06,,,,,"Lost",1,"Did not meet criteria"
+"R01067","Site 03","Online ads",2026-08-06,2026-08-09,2026-08-13,,,"Lost",3,"Withdrew"
+"R01068","Site 03","Online ads",2026-08-06,2026-08-11,2026-08-14,2026-09-13,,"Lost",4,"Withdrew before randomization"
+"R01069","Site 04","Online ads",2026-08-06,2026-08-12,,,,"Lost",2,"Declined after learning more"
+"R01070","Site 08","Patient advocacy group",2026-08-06,2026-08-07,2026-08-13,,,"Lost",3,"Withdrew"
+"R01071","Site 10","Patient advocacy group",2026-08-06,,,,,"Lost",1,"Could not be reached"
+"R01072","Site 10","Physician referral",2026-08-06,2026-08-08,2026-08-18,,,"Lost",3,"Missed the visit"
+"R01073","Site 01","Patient advocacy group",2026-08-07,,,,,"Lost",1,"Did not meet criteria"
+"R01074","Site 02","Patient advocacy group",2026-08-07,2026-08-09,2026-08-11,,,"Lost",3,"Missed the visit"
+"R01075","Site 03","Online ads",2026-08-07,,,,,"Lost",1,"Did not meet criteria"
+"R01076","Site 04","Patient advocacy group",2026-08-07,2026-08-09,,,,"Lost",2,"Declined after learning more"
+"R01077","Site 06","Patient advocacy group",2026-08-07,2026-08-09,2026-08-12,2026-09-25,2026-10-14,"Enrolled",,
+"R01078","Site 06","Physician referral",2026-08-07,2026-08-11,2026-08-18,2026-08-27,,"Lost",4,"Lab results out of range"
+"R01079","Site 06","Physician referral",2026-08-07,2026-08-09,,,,"Lost",2,"Declined after learning more"
+"R01080","Site 01","Patient advocacy group",2026-08-08,2026-08-10,,,,"Lost",2,"Could not be reached"
+"R01081","Site 02","Patient advocacy group",2026-08-08,,,,,"Lost",1,"Could not be reached"
+"R01082","Site 09","Patient advocacy group",2026-08-08,2026-08-12,,,,"Lost",2,"Could not be reached"
+"R01083","Site 10","Online ads",2026-08-08,,,,,"Lost",1,"Did not meet criteria"
+"R01084","Site 02","Online ads",2026-08-09,,,,,"Lost",1,"Did not meet criteria"
+"R01085","Site 05","Patient advocacy group",2026-08-09,,,,,"Lost",1,"Did not meet criteria"
+"R01086","Site 01","Patient advocacy group",2026-08-10,,,,,"Lost",1,"Did not meet criteria"
+"R01087","Site 01","Online ads",2026-08-10,,,,,"Lost",1,"Did not meet criteria"
+"R01088","Site 03","Online ads",2026-08-10,,,,,"Lost",1,"Could not be reached"
+"R01089","Site 05","Online ads",2026-08-10,,,,,"Lost",1,"Did not meet criteria"
+"R01090","Site 06","Online ads",2026-08-10,,,,,"Lost",1,"Did not meet criteria"
+"R01091","Site 07","Physician referral",2026-08-10,2026-08-13,2026-08-21,2026-09-02,2026-09-21,"Enrolled",,
+"R01092","Site 07","Online ads",2026-08-10,2026-08-12,2026-08-17,2026-09-06,2026-09-20,"Enrolled",,
+"R01093","Site 09","Online ads",2026-08-10,,,,,"Lost",1,"Could not be reached"
+"R01094","Site 09","Physician referral",2026-08-10,2026-08-12,2026-08-16,2026-09-12,,"Lost",4,"Lab results out of range"
+"R01095","Site 10","Patient advocacy group",2026-08-10,,,,,"Lost",1,"Did not meet criteria"
+"R01096","Site 10","Patient advocacy group",2026-08-10,,,,,"Lost",1,"Not interested"
+"R01097","Site 12","Patient advocacy group",2026-08-10,,,,,"Lost",1,"Not interested"
+"R01098","Site 02","Patient advocacy group",2026-08-11,2026-08-14,2026-08-18,2026-09-11,2026-09-21,"Enrolled",,
+"R01099","Site 04","Patient advocacy group",2026-08-11,2026-08-13,2026-08-16,2026-08-31,2026-09-17,"Enrolled",,
+"R01100","Site 04","Physician referral",2026-08-11,2026-08-15,2026-08-20,,,"Lost",3,"Missed the visit"
+"R01101","Site 04","Patient advocacy group",2026-08-11,,,,,"Lost",1,"Did not meet criteria"
+"R01102","Site 05","Patient advocacy group",2026-08-11,,,,,"Lost",1,"Did not meet criteria"
+"R01103","Site 06","Online ads",2026-08-11,2026-08-12,2026-08-18,2026-09-18,2026-09-28,"Enrolled",,
+"R01104","Site 06","Physician referral",2026-08-11,2026-08-16,2026-08-19,2026-09-02,,"Lost",4,"Lab results out of range"
+"R01105","Site 06","Patient advocacy group",2026-08-11,2026-08-13,2026-08-18,2026-09-01,,"Lost",4,"Lab results out of range"
+"R01106","Site 07","Physician referral",2026-08-11,2026-08-17,2026-08-22,2026-08-25,2026-09-10,"Enrolled",,
+"R01107","Site 07","Online ads",2026-08-11,,,,,"Lost",1,"Did not meet criteria"
+"R01108","Site 07","Physician referral",2026-08-11,,,,,"Lost",1,"Could not be reached"
+"R01109","Site 09","Patient advocacy group",2026-08-11,2026-08-15,2026-08-20,2026-08-29,2026-09-25,"Enrolled",,
+"R01110","Site 02","Patient advocacy group",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01111","Site 02","Physician referral",2026-08-12,2026-08-15,2026-09-01,2026-09-04,2026-09-15,"Enrolled",,
+"R01112","Site 02","Online ads",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01113","Site 03","Online ads",2026-08-12,2026-08-13,2026-08-17,2026-09-04,,"Lost",4,"Lab results out of range"
+"R01114","Site 04","Online ads",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01115","Site 04","Physician referral",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01116","Site 04","Online ads",2026-08-12,,,,,"Lost",1,"Could not be reached"
+"R01117","Site 06","Online ads",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01118","Site 06","Patient advocacy group",2026-08-12,2026-08-13,2026-08-17,2026-09-07,2026-09-23,"Enrolled",,
+"R01119","Site 07","Patient advocacy group",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01120","Site 08","Online ads",2026-08-12,2026-08-15,,,,"Lost",2,"Declined after learning more"
+"R01121","Site 08","Physician referral",2026-08-12,2026-08-15,2026-08-17,2026-08-31,2026-10-05,"Enrolled",,
+"R01122","Site 09","Online ads",2026-08-12,,,,,"Lost",1,"Could not be reached"
+"R01123","Site 10","Physician referral",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01124","Site 12","Patient advocacy group",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01125","Site 12","Online ads",2026-08-12,,,,,"Lost",1,"Did not meet criteria"
+"R01126","Site 02","Physician referral",2026-08-13,2026-08-19,2026-08-25,2026-09-18,2026-10-02,"Enrolled",,
+"R01127","Site 05","Physician referral",2026-08-13,2026-08-17,2026-08-18,2026-08-29,,"Lost",4,"Exclusion found at visit"
+"R01128","Site 06","Patient advocacy group",2026-08-13,2026-08-14,2026-08-18,2026-09-09,,"Lost",4,"Exclusion found at visit"
+"R01129","Site 08","Patient advocacy group",2026-08-13,,,,,"Lost",1,"Did not meet criteria"
+"R01130","Site 09","Online ads",2026-08-13,,,,,"Lost",1,"Did not meet criteria"
+"R01131","Site 09","Online ads",2026-08-13,2026-08-17,2026-08-19,2026-08-23,2026-09-05,"Enrolled",,
+"R01132","Site 09","Physician referral",2026-08-13,2026-08-17,2026-09-03,,,"Lost",3,"Withdrew"
+"R01133","Site 10","Patient advocacy group",2026-08-13,2026-08-16,2026-08-23,2026-09-04,2026-09-20,"Enrolled",,
+"R01134","Site 12","Online ads",2026-08-13,2026-08-16,2026-08-18,2026-09-03,2026-09-24,"Enrolled",,
+"R01135","Site 12","Online ads",2026-08-13,,,,,"Lost",1,"Could not be reached"
+"R01136","Site 03","Online ads",2026-08-14,,,,,"Lost",1,"Did not meet criteria"
+"R01137","Site 06","Patient advocacy group",2026-08-14,,,,,"Lost",1,"Did not meet criteria"
+"R01138","Site 08","Online ads",2026-08-14,2026-08-20,,,,"Lost",2,"Declined after learning more"
+"R01139","Site 10","Online ads",2026-08-14,,,,,"Lost",1,"Did not meet criteria"
+"R01140","Site 10","Patient advocacy group",2026-08-14,2026-08-16,2026-08-24,2026-08-31,,"Lost",4,"Exclusion found at visit"
+"R01141","Site 12","Online ads",2026-08-14,,,,,"Lost",1,"Did not meet criteria"
+"R01142","Site 04","Patient advocacy group",2026-08-15,2026-08-19,2026-08-30,2026-09-03,2026-09-16,"Enrolled",,
+"R01143","Site 06","Online ads",2026-08-15,,,,,"Lost",1,"Did not meet criteria"
+"R01144","Site 07","Online ads",2026-08-15,,,,,"Lost",1,"Did not meet criteria"
+"R01145","Site 08","Online ads",2026-08-15,2026-08-20,,,,"Lost",2,"Declined after learning more"
+"R01146","Site 08","Online ads",2026-08-15,2026-08-19,2026-08-23,2026-09-15,2026-09-29,"Enrolled",,
+"R01147","Site 10","Online ads",2026-08-15,2026-08-17,2026-08-24,2026-09-02,2026-09-12,"Enrolled",,
+"R01148","Site 01","Patient advocacy group",2026-08-16,,,,,"Lost",1,"Could not be reached"
+"R01149","Site 03","Patient advocacy group",2026-08-16,,,,,"Lost",1,"Could not be reached"
+"R01150","Site 07","Online ads",2026-08-16,,,,,"Lost",1,"Did not meet criteria"
+"R01151","Site 08","Physician referral",2026-08-16,2026-08-18,2026-08-30,2026-09-05,2026-09-23,"Enrolled",,
+"R01152","Site 11","Physician referral",2026-08-16,,,,,"Lost",1,"Did not meet criteria"
+"R01153","Site 01","Physician referral",2026-08-17,2026-08-23,,,,"Lost",2,"Declined after learning more"
+"R01154","Site 01","Online ads",2026-08-17,,,,,"Lost",1,"Did not meet criteria"
+"R01155","Site 01","Online ads",2026-08-17,,,,,"Lost",1,"Could not be reached"
+"R01156","Site 01","Online ads",2026-08-17,,,,,"Lost",1,"Could not be reached"
+"R01157","Site 04","Physician referral",2026-08-17,2026-08-21,2026-08-23,2026-08-27,2026-09-16,"Enrolled",,
+"R01158","Site 04","Online ads",2026-08-17,,,,,"Lost",1,"Did not meet criteria"
+"R01159","Site 06","Patient advocacy group",2026-08-17,2026-08-20,2026-08-22,2026-09-09,2026-10-01,"Enrolled",,
+"R01160","Site 07","Physician referral",2026-08-17,2026-08-23,2026-08-25,2026-09-04,,"Lost",4,"Exclusion found at visit"
+"R01161","Site 07","Online ads",2026-08-17,2026-08-22,2026-09-04,2026-09-15,,"Lost",4,"Exclusion found at visit"
+"R01162","Site 08","Patient advocacy group",2026-08-17,2026-08-22,2026-09-03,2026-09-08,,"Lost",4,"Lab results out of range"
+"R01163","Site 08","Patient advocacy group",2026-08-17,,,,,"Lost",1,"Did not meet criteria"
+"R01164","Site 10","Patient advocacy group",2026-08-17,2026-08-19,2026-08-24,,,"Lost",3,"Missed the visit"
+"R01165","Site 01","Online ads",2026-08-18,,,,,"Lost",1,"Did not meet criteria"
+"R01166","Site 03","Physician referral",2026-08-18,2026-08-20,2026-08-25,2026-10-13,,"Lost",4,"Lab results out of range"
+"R01167","Site 05","Online ads",2026-08-18,,,,,"Lost",1,"Did not meet criteria"
+"R01168","Site 06","Online ads",2026-08-18,2026-08-25,,,,"Lost",2,"Too far to travel"
+"R01169","Site 01","Patient advocacy group",2026-08-19,,,,,"Lost",1,"Did not meet criteria"
+"R01170","Site 01","Physician referral",2026-08-19,2026-08-22,2026-08-31,,,"Lost",3,"Missed the visit"
+"R01171","Site 01","Physician referral",2026-08-19,2026-08-24,2026-08-27,2026-08-30,2026-09-15,"Enrolled",,
+"R01172","Site 04","Online ads",2026-08-19,,,,,"Lost",1,"Did not meet criteria"
+"R01173","Site 04","Online ads",2026-08-19,,,,,"Lost",1,"Did not meet criteria"
+"R01174","Site 08","Physician referral",2026-08-19,2026-08-21,2026-08-26,2026-09-20,2026-10-10,"Enrolled",,
+"R01175","Site 09","Physician referral",2026-08-19,2026-08-25,2026-08-29,2026-09-24,2026-10-08,"Enrolled",,
+"R01176","Site 12","Physician referral",2026-08-19,,,,,"Lost",1,"Not interested"
+"R01177","Site 01","Physician referral",2026-08-20,2026-08-21,2026-08-25,2026-08-29,,"Lost",4,"Lab results out of range"
+"R01178","Site 01","Physician referral",2026-08-20,2026-08-26,2026-09-02,2026-09-03,,"Lost",4,"Lab results out of range"
+"R01179","Site 06","Physician referral",2026-08-20,,,,,"Lost",1,"Did not meet criteria"
+"R01180","Site 07","Online ads",2026-08-20,,,,,"Lost",1,"Not interested"
+"R01181","Site 09","Patient advocacy group",2026-08-20,2026-08-25,2026-09-06,2026-09-10,,"Lost",4,"Exclusion found at visit"
+"R01182","Site 01","Physician referral",2026-08-21,,,,,"Lost",1,"Not interested"
+"R01183","Site 02","Online ads",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01184","Site 02","Online ads",2026-08-21,2026-08-30,2026-09-11,2026-09-19,2026-10-02,"Enrolled",,
+"R01185","Site 03","Online ads",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01186","Site 04","Online ads",2026-08-21,2026-08-29,,,,"Lost",2,"Too far to travel"
+"R01187","Site 05","Online ads",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01188","Site 06","Physician referral",2026-08-21,,,,,"Lost",1,"Could not be reached"
+"R01189","Site 07","Physician referral",2026-08-21,2026-08-23,2026-08-25,2026-09-01,,"Lost",4,"Withdrew before randomization"
+"R01190","Site 09","Online ads",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01191","Site 11","Online ads",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01192","Site 11","Physician referral",2026-08-21,2026-08-23,2026-08-26,2026-09-21,,"Lost",4,"Lab results out of range"
+"R01193","Site 11","Patient advocacy group",2026-08-21,,,,,"Lost",1,"Not interested"
+"R01194","Site 12","Patient advocacy group",2026-08-21,,,,,"Lost",1,"Did not meet criteria"
+"R01195","Site 11","Physician referral",2026-08-22,2026-08-28,2026-09-07,2026-09-21,2026-10-19,"Enrolled",,
+"R01196","Site 07","Physician referral",2026-08-23,2026-08-26,,,,"Lost",2,"Declined after learning more"
+"R01197","Site 09","Online ads",2026-08-23,,,,,"Lost",1,"Did not meet criteria"
+"R01198","Site 12","Online ads",2026-08-23,,,,,"Lost",1,"Did not meet criteria"
+"R01199","Site 01","Patient advocacy group",2026-08-24,,,,,"Lost",1,"Did not meet criteria"
+"R01200","Site 02","Physician referral",2026-08-24,2026-08-27,2026-09-05,2026-09-16,,"Lost",4,"Withdrew before randomization"
+"R01201","Site 02","Online ads",2026-08-24,,,,,"Lost",1,"Did not meet criteria"
+"R01202","Site 03","Online ads",2026-08-24,,,,,"Lost",1,"Did not meet criteria"
+"R01203","Site 04","Physician referral",2026-08-24,2026-08-29,2026-09-05,2026-09-21,2026-10-07,"Enrolled",,
+"R01204","Site 05","Patient advocacy group",2026-08-24,2026-08-26,2026-09-02,2026-09-07,2026-10-13,"Enrolled",,
+"R01205","Site 07","Physician referral",2026-08-24,2026-08-29,2026-09-01,2026-09-06,2026-09-24,"Enrolled",,
+"R01206","Site 07","Online ads",2026-08-24,2026-08-27,2026-09-03,2026-09-06,2026-09-18,"Enrolled",,
+"R01207","Site 08","Physician referral",2026-08-24,,,,,"Lost",1,"Did not meet criteria"
+"R01208","Site 09","Physician referral",2026-08-24,2026-08-26,,,,"Lost",2,"Too far to travel"
+"R01209","Site 12","Online ads",2026-08-24,,,,,"Lost",1,"Did not meet criteria"
+"R01210","Site 03","Online ads",2026-08-25,,,,,"Lost",1,"Did not meet criteria"
+"R01211","Site 04","Online ads",2026-08-25,2026-08-28,2026-09-03,,,"Lost",3,"Withdrew"
+"R01212","Site 04","Online ads",2026-08-25,2026-08-30,2026-09-07,2026-09-11,2026-09-22,"Enrolled",,
+"R01213","Site 04","Patient advocacy group",2026-08-25,,,,,"Lost",1,"Not interested"
+"R01214","Site 04","Online ads",2026-08-25,,,,,"Lost",1,"Could not be reached"
+"R01215","Site 05","Patient advocacy group",2026-08-25,,,,,"Lost",1,"Did not meet criteria"
+"R01216","Site 06","Physician referral",2026-08-25,2026-08-30,2026-09-02,2026-10-08,2026-10-16,"Enrolled",,
+"R01217","Site 08","Physician referral",2026-08-25,,,,,"Lost",1,"Did not meet criteria"
+"R01218","Site 09","Physician referral",2026-08-25,2026-08-31,,,,"Lost",2,"Too far to travel"
+"R01219","Site 09","Online ads",2026-08-25,,,,,"Lost",1,"Not interested"
+"R01220","Site 10","Physician referral",2026-08-25,2026-08-28,2026-08-30,2026-09-03,,"Lost",4,"Exclusion found at visit"
+"R01221","Site 01","Patient advocacy group",2026-08-26,,,,,"Lost",1,"Not interested"
+"R01222","Site 03","Online ads",2026-08-26,2026-08-30,2026-09-06,,,"Lost",3,"Missed the visit"
+"R01223","Site 03","Patient advocacy group",2026-08-26,2026-08-27,2026-09-02,2026-09-17,2026-10-20,"Enrolled",,
+"R01224","Site 04","Online ads",2026-08-26,,,,,"Lost",1,"Not interested"
+"R01225","Site 06","Physician referral",2026-08-26,2026-08-28,2026-09-12,2026-09-30,2026-10-15,"Enrolled",,
+"R01226","Site 07","Online ads",2026-08-26,,,,,"Lost",1,"Did not meet criteria"
+"R01227","Site 08","Online ads",2026-08-26,,,,,"Lost",1,"Not interested"
+"R01228","Site 09","Physician referral",2026-08-26,2026-08-27,2026-08-30,2026-09-02,2026-09-13,"Enrolled",,
+"R01229","Site 10","Online ads",2026-08-26,2026-08-30,2026-09-03,,,"Lost",3,"Missed the visit"
+"R01230","Site 10","Online ads",2026-08-26,,,,,"Lost",1,"Could not be reached"
+"R01231","Site 10","Online ads",2026-08-26,2026-08-31,2026-09-11,2026-10-14,2026-11-05,"Enrolled",,
+"R01232","Site 11","Patient advocacy group",2026-08-26,,,,,"Lost",1,"Not interested"
+"R01233","Site 12","Online ads",2026-08-26,2026-08-31,2026-09-10,2026-09-16,2026-09-29,"Enrolled",,
+"R01234","Site 01","Online ads",2026-08-27,,,,,"Lost",1,"Could not be reached"
+"R01235","Site 02","Online ads",2026-08-27,2026-09-01,,,,"Lost",2,"Too far to travel"
+"R01236","Site 03","Patient advocacy group",2026-08-27,2026-08-30,2026-09-08,,,"Lost",3,"Missed the visit"
+"R01237","Site 04","Patient advocacy group",2026-08-27,2026-09-01,2026-09-07,2026-09-12,2026-10-08,"Enrolled",,
+"R01238","Site 04","Physician referral",2026-08-27,2026-08-31,2026-09-05,2026-09-22,,"Lost",4,"Lab results out of range"
+"R01239","Site 05","Patient advocacy group",2026-08-27,2026-09-02,2026-09-06,2026-09-13,2026-09-29,"Enrolled",,
+"R01240","Site 05","Physician referral",2026-08-27,,,,,"Lost",1,"Not interested"
+"R01241","Site 07","Online ads",2026-08-27,,,,,"Lost",1,"Did not meet criteria"
+"R01242","Site 09","Online ads",2026-08-27,,,,,"Lost",1,"Did not meet criteria"
+"R01243","Site 09","Online ads",2026-08-27,,,,,"Lost",1,"Did not meet criteria"
+"R01244","Site 02","Online ads",2026-08-28,2026-09-01,2026-09-07,2026-09-21,2026-10-12,"Enrolled",,
+"R01245","Site 02","Online ads",2026-08-28,,,,,"Lost",1,"Did not meet criteria"
+"R01246","Site 02","Online ads",2026-08-28,,,,,"Lost",1,"Did not meet criteria"
+"R01247","Site 03","Online ads",2026-08-28,,,,,"Lost",1,"Could not be reached"
+"R01248","Site 03","Physician referral",2026-08-28,2026-09-06,2026-09-07,2026-10-12,2026-10-20,"Enrolled",,
+"R01249","Site 06","Online ads",2026-08-28,2026-08-30,2026-09-02,2026-09-06,2026-09-18,"Enrolled",,
+"R01250","Site 08","Physician referral",2026-08-28,,,,,"Lost",1,"Not interested"
+"R01251","Site 08","Online ads",2026-08-28,2026-09-03,2026-09-11,2026-09-24,,"Lost",4,"Lab results out of range"
+"R01252","Site 09","Online ads",2026-08-28,,,,,"Lost",1,"Not interested"
+"R01253","Site 09","Physician referral",2026-08-28,2026-08-31,2026-09-12,2026-09-19,2026-10-23,"Enrolled",,
+"R01254","Site 09","Online ads",2026-08-28,,,,,"Lost",1,"Did not meet criteria"
+"R01255","Site 10","Online ads",2026-08-28,,,,,"Lost",1,"Did not meet criteria"
+"R01256","Site 10","Physician referral",2026-08-28,2026-08-31,2026-09-05,2026-09-29,2026-10-13,"Enrolled",,
+"R01257","Site 11","Patient advocacy group",2026-08-28,,,,,"Lost",1,"Did not meet criteria"
+"R01258","Site 11","Online ads",2026-08-28,,,,,"Lost",1,"Could not be reached"
+"R01259","Site 02","Patient advocacy group",2026-08-29,,,,,"Lost",1,"Could not be reached"
+"R01260","Site 08","Online ads",2026-08-29,2026-09-01,2026-09-06,,,"Lost",3,"Missed the visit"
+"R01261","Site 03","Patient advocacy group",2026-08-30,2026-09-03,2026-09-06,2026-09-16,,"Lost",4,"Exclusion found at visit"
+"R01262","Site 02","Physician referral",2026-08-31,2026-09-03,2026-09-09,2026-09-19,2026-10-04,"Enrolled",,
+"R01263","Site 04","Patient advocacy group",2026-08-31,,,,,"Lost",1,"Could not be reached"
+"R01264","Site 05","Online ads",2026-08-31,,,,,"Lost",1,"Did not meet criteria"
+"R01265","Site 08","Physician referral",2026-08-31,,,,,"Lost",1,"Did not meet criteria"
+"R01266","Site 08","Online ads",2026-08-31,,,,,"Lost",1,"Could not be reached"
+"R01267","Site 09","Physician referral",2026-08-31,2026-09-04,2026-09-18,2026-09-20,,"Lost",4,"Exclusion found at visit"
+"R01268","Site 09","Physician referral",2026-08-31,,,,,"Lost",1,"Could not be reached"
+"R01269","Site 09","Patient advocacy group",2026-08-31,2026-09-03,2026-09-09,,,"Lost",3,"Missed the visit"
+"R01270","Site 10","Patient advocacy group",2026-08-31,,,,,"Lost",1,"Did not meet criteria"
+"R01271","Site 01","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01272","Site 01","Patient advocacy group",2026-09-01,2026-09-03,2026-09-06,2026-09-14,2026-10-09,"Enrolled",,
+"R01273","Site 01","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01274","Site 02","Patient advocacy group",2026-09-01,,,,,"Lost",1,"Could not be reached"
+"R01275","Site 02","Patient advocacy group",2026-09-01,,,,,"Lost",1,"Could not be reached"
+"R01276","Site 04","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01277","Site 05","Physician referral",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01278","Site 06","Online ads",2026-09-01,2026-09-04,2026-09-06,2026-09-17,2026-10-01,"Enrolled",,
+"R01279","Site 07","Physician referral",2026-09-01,,,,,"Lost",1,"Could not be reached"
+"R01280","Site 09","Physician referral",2026-09-01,,,,,"Lost",1,"Not interested"
+"R01281","Site 09","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01282","Site 11","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01283","Site 11","Online ads",2026-09-01,,,,,"Lost",1,"Did not meet criteria"
+"R01284","Site 01","Patient advocacy group",2026-09-02,,,,,"Lost",1,"Did not meet criteria"
+"R01285","Site 01","Online ads",2026-09-02,,,,,"Lost",1,"Did not meet criteria"
+"R01286","Site 03","Physician referral",2026-09-02,2026-09-06,2026-09-17,2026-10-04,,"Lost",4,"Withdrew before randomization"
+"R01287","Site 04","Online ads",2026-09-02,,,,,"Lost",1,"Could not be reached"
+"R01288","Site 04","Online ads",2026-09-02,2026-09-09,2026-09-18,2026-10-07,,"Lost",4,"Lab results out of range"
+"R01289","Site 05","Physician referral",2026-09-02,2026-09-06,2026-09-19,2026-09-23,2026-10-06,"Enrolled",,
+"R01290","Site 05","Online ads",2026-09-02,,,,,"Lost",1,"Could not be reached"
+"R01291","Site 07","Patient advocacy group",2026-09-02,2026-09-09,,,,"Lost",2,"Too far to travel"
+"R01292","Site 10","Physician referral",2026-09-02,,,,,"Lost",1,"Could not be reached"
+"R01293","Site 12","Physician referral",2026-09-02,,,,,"Lost",1,"Did not meet criteria"
+"R01294","Site 02","Patient advocacy group",2026-09-03,2026-09-08,2026-09-11,2026-09-20,,"Lost",4,"Exclusion found at visit"
+"R01295","Site 02","Patient advocacy group",2026-09-03,,,,,"Lost",1,"Did not meet criteria"
+"R01296","Site 04","Patient advocacy group",2026-09-03,,,,,"Lost",1,"Did not meet criteria"
+"R01297","Site 05","Online ads",2026-09-03,2026-09-05,,,,"Lost",2,"Declined after learning more"
+"R01298","Site 06","Online ads",2026-09-03,,,,,"Lost",1,"Not interested"
+"R01299","Site 07","Physician referral",2026-09-03,,,,,"Lost",1,"Did not meet criteria"
+"R01300","Site 07","Online ads",2026-09-03,2026-09-04,2026-09-09,2026-09-20,,"Lost",4,"Lab results out of range"
+"R01301","Site 09","Physician referral",2026-09-03,2026-09-08,2026-09-12,2026-09-13,,"Lost",4,"Lab results out of range"
+"R01302","Site 10","Physician referral",2026-09-03,2026-09-06,2026-09-12,2026-09-22,,"Lost",4,"Lab results out of range"
+"R01303","Site 03","Online ads",2026-09-04,2026-09-08,2026-09-10,2026-09-29,2026-10-10,"Enrolled",,
+"R01304","Site 03","Online ads",2026-09-04,2026-09-07,2026-09-17,2026-09-22,,"Lost",4,"Lab results out of range"
+"R01305","Site 03","Online ads",2026-09-04,2026-09-08,2026-09-15,2026-09-30,2026-10-29,"Enrolled",,
+"R01306","Site 03","Patient advocacy group",2026-09-04,2026-09-09,2026-09-22,2026-09-27,,"Lost",4,"Lab results out of range"
+"R01307","Site 05","Online ads",2026-09-04,,,,,"Lost",1,"Did not meet criteria"
+"R01308","Site 05","Online ads",2026-09-04,,,,,"Lost",1,"Could not be reached"
+"R01309","Site 06","Patient advocacy group",2026-09-04,2026-09-07,2026-09-20,2026-10-06,2026-10-23,"Enrolled",,
+"R01310","Site 07","Physician referral",2026-09-04,2026-09-11,2026-09-15,2026-09-22,2026-10-10,"Enrolled",,
+"R01311","Site 07","Physician referral",2026-09-04,2026-09-12,2026-09-16,2026-09-19,2026-10-04,"Enrolled",,
+"R01312","Site 08","Physician referral",2026-09-04,2026-09-06,2026-09-11,2026-09-12,,"Lost",4,"Lab results out of range"
+"R01313","Site 08","Patient advocacy group",2026-09-04,,,,,"Lost",1,"Did not meet criteria"
+"R01314","Site 10","Physician referral",2026-09-04,,,,,"Lost",1,"Did not meet criteria"
+"R01315","Site 12","Physician referral",2026-09-04,2026-09-10,2026-09-13,2026-09-21,2026-10-17,"Enrolled",,
+"R01316","Site 12","Physician referral",2026-09-04,2026-09-08,2026-09-13,2026-09-23,,"Lost",4,"Lab results out of range"
+"R01317","Site 01","Online ads",2026-09-05,,,,,"Lost",1,"Did not meet criteria"
+"R01318","Site 03","Physician referral",2026-09-05,2026-09-07,2026-09-14,2026-09-28,2026-10-17,"Enrolled",,
+"R01319","Site 06","Online ads",2026-09-05,,,,,"Lost",1,"Did not meet criteria"
+"R01320","Site 07","Physician referral",2026-09-05,2026-09-10,2026-09-12,2026-09-17,,"Lost",4,"Lab results out of range"
+"R01321","Site 07","Patient advocacy group",2026-09-05,,,,,"Lost",1,"Could not be reached"
+"R01322","Site 09","Online ads",2026-09-05,,,,,"Lost",1,"Not interested"
+"R01323","Site 02","Physician referral",2026-09-06,,,,,"Lost",1,"Did not meet criteria"
+"R01324","Site 07","Online ads",2026-09-06,2026-09-11,,,,"Lost",2,"Could not be reached"
+"R01325","Site 09","Online ads",2026-09-06,,,,,"Lost",1,"Did not meet criteria"
+"R01326","Site 10","Physician referral",2026-09-06,,,,,"Lost",1,"Could not be reached"
+"R01327","Site 01","Online ads",2026-09-07,,,,,"Lost",1,"Not interested"
+"R01328","Site 01","Online ads",2026-09-07,2026-09-09,2026-09-18,,,"Lost",3,"Missed the visit"
+"R01329","Site 04","Online ads",2026-09-07,2026-09-09,2026-09-20,,,"Lost",3,"Missed the visit"
+"R01330","Site 04","Online ads",2026-09-07,,,,,"Lost",1,"Did not meet criteria"
+"R01331","Site 06","Physician referral",2026-09-07,,,,,"Lost",1,"Did not meet criteria"
+"R01332","Site 06","Patient advocacy group",2026-09-07,,,,,"Lost",1,"Not interested"
+"R01333","Site 07","Physician referral",2026-09-07,,,,,"Lost",1,"Did not meet criteria"
+"R01334","Site 12","Online ads",2026-09-07,2026-09-11,,,,"Lost",2,"Declined after learning more"
+"R01335","Site 03","Patient advocacy group",2026-09-08,,,,,"Lost",1,"Did not meet criteria"
+"R01336","Site 03","Patient advocacy group",2026-09-08,2026-09-11,,,,"Lost",2,"Too far to travel"
+"R01337","Site 04","Online ads",2026-09-08,2026-09-14,2026-09-17,2026-10-23,,"Lost",4,"Withdrew before randomization"
+"R01338","Site 04","Patient advocacy group",2026-09-08,,,,,"Lost",1,"Did not meet criteria"
+"R01339","Site 09","Online ads",2026-09-08,,,,,"Lost",1,"Did not meet criteria"
+"R01340","Site 11","Online ads",2026-09-08,,,,,"Lost",1,"Did not meet criteria"
+"R01341","Site 11","Patient advocacy group",2026-09-08,,,,,"Lost",1,"Did not meet criteria"
+"R01342","Site 11","Physician referral",2026-09-08,,,,,"Lost",1,"Not interested"
+"R01343","Site 03","Online ads",2026-09-09,,,,,"Lost",1,"Could not be reached"
+"R01344","Site 04","Online ads",2026-09-09,,,,,"Lost",1,"Could not be reached"
+"R01345","Site 04","Online ads",2026-09-09,,,,,"Lost",1,"Did not meet criteria"
+"R01346","Site 05","Patient advocacy group",2026-09-09,,,,,"Lost",1,"Did not meet criteria"
+"R01347","Site 06","Online ads",2026-09-09,2026-09-22,2026-09-27,2026-10-23,,"Lost",4,"Lab results out of range"
+"R01348","Site 09","Physician referral",2026-09-09,2026-09-12,2026-09-16,2026-09-21,2026-10-06,"Enrolled",,
+"R01349","Site 01","Online ads",2026-09-10,,,,,"Lost",1,"Not interested"
+"R01350","Site 01","Patient advocacy group",2026-09-10,,,,,"Lost",1,"Did not meet criteria"
+"R01351","Site 01","Online ads",2026-09-10,,,,,"Lost",1,"Did not meet criteria"
+"R01352","Site 01","Patient advocacy group",2026-09-10,,,,,"Lost",1,"Could not be reached"
+"R01353","Site 02","Online ads",2026-09-10,,,,,"Lost",1,"Could not be reached"
+"R01354","Site 07","Physician referral",2026-09-10,,,,,"Lost",1,"Did not meet criteria"
+"R01355","Site 10","Physician referral",2026-09-10,,,,,"Lost",1,"Did not meet criteria"
+"R01356","Site 10","Online ads",2026-09-10,,,,,"Lost",1,"Not interested"
+"R01357","Site 01","Physician referral",2026-09-11,2026-09-12,2026-09-22,2026-09-26,2026-10-26,"Enrolled",,
+"R01358","Site 02","Physician referral",2026-09-11,,,,,"Lost",1,"Did not meet criteria"
+"R01359","Site 03","Online ads",2026-09-11,,,,,"Lost",1,"Not interested"
+"R01360","Site 05","Patient advocacy group",2026-09-11,2026-09-16,,,,"Lost",2,"Declined after learning more"
+"R01361","Site 05","Patient advocacy group",2026-09-11,2026-09-14,2026-09-26,2026-10-04,2026-10-18,"Enrolled",,
+"R01362","Site 06","Physician referral",2026-09-11,2026-09-13,2026-09-19,,,"Lost",3,"Missed the visit"
+"R01363","Site 07","Physician referral",2026-09-11,2026-09-18,2026-09-25,2026-10-08,2026-11-01,"Enrolled",,
+"R01364","Site 07","Online ads",2026-09-11,,,,,"Lost",1,"Did not meet criteria"
+"R01365","Site 08","Online ads",2026-09-11,,,,,"Lost",1,"Could not be reached"
+"R01366","Site 09","Physician referral",2026-09-11,2026-09-15,2026-09-28,2026-10-07,2026-10-24,"Enrolled",,
+"R01367","Site 10","Online ads",2026-09-11,,,,,"Lost",1,"Did not meet criteria"
+"R01368","Site 10","Online ads",2026-09-11,,,,,"Lost",1,"Did not meet criteria"
+"R01369","Site 12","Online ads",2026-09-11,,,,,"Lost",1,"Did not meet criteria"
+"R01370","Site 06","Online ads",2026-09-12,,,,,"Lost",1,"Did not meet criteria"
+"R01371","Site 06","Physician referral",2026-09-12,,,,,"Lost",1,"Could not be reached"
+"R01372","Site 07","Physician referral",2026-09-12,2026-09-14,2026-09-16,2026-09-24,2026-10-08,"Enrolled",,
+"R01373","Site 01","Physician referral",2026-09-13,2026-09-16,2026-09-23,2026-09-25,2026-10-15,"Enrolled",,
+"R01374","Site 02","Online ads",2026-09-13,,,,,"Lost",1,"Could not be reached"
+"R01375","Site 04","Patient advocacy group",2026-09-13,,,,,"Lost",1,"Did not meet criteria"
+"R01376","Site 02","Online ads",2026-09-14,,,,,"Lost",1,"Could not be reached"
+"R01377","Site 02","Physician referral",2026-09-14,2026-09-18,2026-09-22,2026-09-23,2026-10-15,"Enrolled",,
+"R01378","Site 04","Online ads",2026-09-14,,,,,"Lost",1,"Could not be reached"
+"R01379","Site 06","Physician referral",2026-09-14,,,,,"Lost",1,"Did not meet criteria"
+"R01380","Site 06","Online ads",2026-09-14,,,,,"Lost",1,"Did not meet criteria"
+"R01381","Site 07","Online ads",2026-09-14,2026-09-17,,,,"Lost",2,"Declined after learning more"
+"R01382","Site 07","Online ads",2026-09-14,2026-09-18,2026-09-27,2026-10-11,2026-10-19,"Enrolled",,
+"R01383","Site 08","Physician referral",2026-09-14,,,,,"Lost",1,"Did not meet criteria"
+"R01384","Site 10","Online ads",2026-09-14,,,,,"Lost",1,"Did not meet criteria"
+"R01385","Site 06","Physician referral",2026-09-15,,,,,"Lost",1,"Did not meet criteria"
+"R01386","Site 07","Online ads",2026-09-15,,,,,"Lost",1,"Did not meet criteria"
+"R01387","Site 08","Physician referral",2026-09-15,,,,,"Lost",1,"Did not meet criteria"
+"R01388","Site 08","Online ads",2026-09-15,,,,,"Lost",1,"Did not meet criteria"
+"R01389","Site 11","Patient advocacy group",2026-09-15,2026-09-22,2026-09-25,2026-10-11,2026-10-24,"Enrolled",,
+"R01390","Site 11","Physician referral",2026-09-15,,,,,"Lost",1,"Did not meet criteria"
+"R01391","Site 12","Online ads",2026-09-15,,,,,"Lost",1,"Not interested"
+"R01392","Site 01","Online ads",2026-09-16,2026-09-18,2026-09-21,2026-10-04,2026-10-13,"Enrolled",,
+"R01393","Site 02","Patient advocacy group",2026-09-16,,,,,"Lost",1,"Did not meet criteria"
+"R01394","Site 03","Patient advocacy group",2026-09-16,2026-09-19,2026-09-22,2026-09-28,,"Lost",4,"Lab results out of range"
+"R01395","Site 04","Physician referral",2026-09-16,,,,,"Lost",1,"Did not meet criteria"
+"R01396","Site 07","Physician referral",2026-09-16,,,,,"Lost",1,"Not interested"
+"R01397","Site 09","Online ads",2026-09-16,,,,,"Lost",1,"Could not be reached"
+"R01398","Site 03","Online ads",2026-09-17,,,,,"Lost",1,"Did not meet criteria"
+"R01399","Site 04","Physician referral",2026-09-17,2026-09-18,2026-09-22,2026-10-01,2026-10-23,"Enrolled",,
+"R01400","Site 04","Patient advocacy group",2026-09-17,,,,,"Lost",1,"Did not meet criteria"
+"R01401","Site 08","Physician referral",2026-09-17,2026-09-20,2026-09-22,2026-10-14,,"Lost",4,"Lab results out of range"
+"R01402","Site 08","Online ads",2026-09-17,,,,,"Lost",1,"Could not be reached"
+"R01403","Site 02","Physician referral",2026-09-18,2026-09-20,2026-09-28,2026-10-03,2026-11-04,"Enrolled",,
+"R01404","Site 03","Online ads",2026-09-18,2026-09-20,2026-09-22,,,"Lost",3,"Withdrew"
+"R01405","Site 04","Online ads",2026-09-18,,,,,"Lost",1,"Did not meet criteria"
+"R01406","Site 06","Patient advocacy group",2026-09-18,2026-09-26,2026-10-06,2026-10-19,,"Lost",4,"Exclusion found at visit"
+"R01407","Site 07","Online ads",2026-09-18,,,,,"Lost",1,"Did not meet criteria"
+"R01408","Site 08","Patient advocacy group",2026-09-18,2026-09-22,2026-09-30,2026-10-27,2026-11-20,"Enrolled",,
+"R01409","Site 10","Online ads",2026-09-18,2026-09-26,2026-09-29,,,"Lost",3,"Withdrew"
+"R01410","Site 12","Online ads",2026-09-18,,,,,"Lost",1,"Did not meet criteria"
+"R01411","Site 12","Physician referral",2026-09-18,2026-09-21,2026-09-25,2026-10-27,2026-11-10,"Enrolled",,
+"R01412","Site 01","Online ads",2026-09-19,2026-09-22,,,,"Lost",2,"Could not be reached"
+"R01413","Site 04","Online ads",2026-09-19,2026-09-23,,,,"Lost",2,"Declined after learning more"
+"R01414","Site 09","Online ads",2026-09-19,,,,,"Lost",1,"Not interested"
+"R01415","Site 10","Online ads",2026-09-19,,,,,"Lost",1,"Did not meet criteria"
+"R01416","Site 05","Physician referral",2026-09-20,,,,,"Lost",1,"Could not be reached"
+"R01417","Site 10","Online ads",2026-09-20,2026-09-28,2026-10-03,,,"Lost",3,"Withdrew"
+"R01418","Site 03","Online ads",2026-09-21,,,,,"Lost",1,"Could not be reached"
+"R01419","Site 03","Online ads",2026-09-21,2026-09-24,2026-09-27,2026-10-07,,"Lost",4,"Withdrew before randomization"
+"R01420","Site 03","Patient advocacy group",2026-09-21,2026-09-24,2026-10-08,2026-10-20,2026-11-11,"Enrolled",,
+"R01421","Site 04","Physician referral",2026-09-21,2026-09-23,2026-09-27,2026-10-03,,"Lost",4,"Lab results out of range"
+"R01422","Site 04","Physician referral",2026-09-21,,,,,"Lost",1,"Did not meet criteria"
+"R01423","Site 07","Online ads",2026-09-21,2026-09-22,,,,"Lost",2,"Declined after learning more"
+"R01424","Site 09","Patient advocacy group",2026-09-21,,,,,"Lost",1,"Did not meet criteria"
+"R01425","Site 09","Online ads",2026-09-21,,,,,"Lost",1,"Did not meet criteria"
+"R01426","Site 01","Physician referral",2026-09-22,2026-09-25,2026-10-07,2026-10-15,2026-11-02,"Enrolled",,
+"R01427","Site 01","Online ads",2026-09-22,2026-09-26,2026-09-30,2026-10-01,2026-10-08,"Enrolled",,
+"R01428","Site 01","Patient advocacy group",2026-09-22,,,,,"Lost",1,"Did not meet criteria"
+"R01429","Site 01","Online ads",2026-09-22,,,,,"Lost",1,"Did not meet criteria"
+"R01430","Site 04","Online ads",2026-09-22,,,,,"Lost",1,"Did not meet criteria"
+"R01431","Site 05","Patient advocacy group",2026-09-22,,,,,"Lost",1,"Did not meet criteria"
+"R01432","Site 07","Physician referral",2026-09-22,2026-09-27,2026-10-07,2026-10-12,2026-11-13,"Enrolled",,
+"R01433","Site 09","Patient advocacy group",2026-09-22,,,,,"Lost",1,"Not interested"
+"R01434","Site 09","Online ads",2026-09-22,,,,,"Lost",1,"Could not be reached"
+"R01435","Site 12","Online ads",2026-09-22,,,,,"Lost",1,"Did not meet criteria"
+"R01436","Site 01","Online ads",2026-09-23,,,,,"Lost",1,"Not interested"
+"R01437","Site 01","Physician referral",2026-09-23,2026-09-27,2026-10-04,2026-10-17,,"Lost",4,"Exclusion found at visit"
+"R01438","Site 02","Patient advocacy group",2026-09-23,2026-09-28,2026-10-06,2026-10-14,2026-11-03,"Enrolled",,
+"R01439","Site 02","Online ads",2026-09-23,,,,,"Lost",1,"Did not meet criteria"
+"R01440","Site 04","Patient advocacy group",2026-09-23,,,,,"Lost",1,"Did not meet criteria"
+"R01441","Site 05","Physician referral",2026-09-23,,,,,"Lost",1,"Could not be reached"
+"R01442","Site 05","Patient advocacy group",2026-09-23,2026-09-29,2026-10-04,2026-10-07,,"Lost",4,"Withdrew before randomization"
+"R01443","Site 05","Online ads",2026-09-23,,,,,"Lost",1,"Did not meet criteria"
+"R01444","Site 07","Online ads",2026-09-23,2026-09-29,2026-10-04,2026-10-30,2026-11-27,"Enrolled",,
+"R01445","Site 08","Patient advocacy group",2026-09-23,,,,,"Lost",1,"Could not be reached"
+"R01446","Site 10","Online ads",2026-09-23,2026-09-30,2026-10-05,2026-10-15,2026-11-06,"Enrolled",,
+"R01447","Site 11","Patient advocacy group",2026-09-23,,,,,"Lost",1,"Did not meet criteria"
+"R01448","Site 02","Patient advocacy group",2026-09-24,,,,,"Lost",1,"Could not be reached"
+"R01449","Site 02","Patient advocacy group",2026-09-24,2026-09-26,2026-09-28,2026-09-29,2026-10-31,"Enrolled",,
+"R01450","Site 03","Physician referral",2026-09-24,2026-09-26,2026-10-05,2026-10-07,2026-11-07,"Enrolled",,
+"R01451","Site 04","Online ads",2026-09-24,2026-09-28,2026-10-01,2026-10-25,,"Lost",4,"Lab results out of range"
+"R01452","Site 07","Patient advocacy group",2026-09-24,,,,,"Lost",1,"Not interested"
+"R01453","Site 07","Physician referral",2026-09-24,,,,,"Lost",1,"Did not meet criteria"
+"R01454","Site 09","Patient advocacy group",2026-09-24,,,,,"Lost",1,"Did not meet criteria"
+"R01455","Site 09","Physician referral",2026-09-24,,,,,"Lost",1,"Did not meet criteria"
+"R01456","Site 10","Patient advocacy group",2026-09-24,2026-09-29,2026-10-06,2026-10-17,2026-10-27,"Enrolled",,
+"R01457","Site 10","Patient advocacy group",2026-09-24,,,,,"Lost",1,"Could not be reached"
+"R01458","Site 10","Online ads",2026-09-24,,,,,"Lost",1,"Not interested"
+"R01459","Site 01","Patient advocacy group",2026-09-25,,,,,"Lost",1,"Could not be reached"
+"R01460","Site 01","Patient advocacy group",2026-09-25,,,,,"Lost",1,"Did not meet criteria"
+"R01461","Site 01","Patient advocacy group",2026-09-25,,,,,"Lost",1,"Did not meet criteria"
+"R01462","Site 06","Patient advocacy group",2026-09-25,,,,,"Lost",1,"Did not meet criteria"
+"R01463","Site 06","Patient advocacy group",2026-09-25,2026-09-27,2026-10-01,2026-10-08,,"Lost",4,"Lab results out of range"
+"R01464","Site 06","Online ads",2026-09-25,2026-09-28,2026-10-03,,,"Lost",3,"Missed the visit"
+"R01465","Site 07","Physician referral",2026-09-25,2026-09-30,2026-10-07,2026-10-19,2026-10-29,"Enrolled",,
+"R01466","Site 08","Physician referral",2026-09-25,,,,,"Lost",1,"Not interested"
+"R01467","Site 12","Patient advocacy group",2026-09-25,,,,,"Lost",1,"Did not meet criteria"
+"R01468","Site 04","Physician referral",2026-09-26,2026-09-29,2026-10-02,2026-11-15,,"In progress",,
+"R01469","Site 05","Patient advocacy group",2026-09-26,,,,,"Lost",1,"Could not be reached"
+"R01470","Site 10","Physician referral",2026-09-26,2026-09-28,2026-10-10,2026-10-28,,"Lost",4,"Exclusion found at visit"
+"R01471","Site 10","Online ads",2026-09-26,,,,,"Lost",1,"Did not meet criteria"
+"R01472","Site 02","Online ads",2026-09-27,,,,,"Lost",1,"Could not be reached"
+"R01473","Site 01","Physician referral",2026-09-28,2026-10-01,2026-10-04,2026-10-28,2026-11-06,"Enrolled",,
+"R01474","Site 02","Physician referral",2026-09-28,2026-10-01,2026-10-04,2026-10-06,2026-10-19,"Enrolled",,
+"R01475","Site 02","Online ads",2026-09-28,,,,,"Lost",1,"Did not meet criteria"
+"R01476","Site 04","Physician referral",2026-09-28,2026-10-02,2026-10-10,2026-11-11,2026-11-25,"Enrolled",,
+"R01477","Site 06","Online ads",2026-09-28,2026-09-30,2026-10-06,,,"Lost",3,"Missed the visit"
+"R01478","Site 08","Online ads",2026-09-28,,,,,"Lost",1,"Not interested"
+"R01479","Site 08","Online ads",2026-09-28,,,,,"Lost",1,"Did not meet criteria"
+"R01480","Site 09","Physician referral",2026-09-28,,,,,"Lost",1,"Did not meet criteria"
+"R01481","Site 09","Physician referral",2026-09-28,,,,,"Lost",1,"Did not meet criteria"
+"R01482","Site 01","Physician referral",2026-09-29,2026-10-02,2026-10-08,2026-10-17,2026-11-08,"Enrolled",,
+"R01483","Site 02","Online ads",2026-09-29,2026-10-01,2026-10-06,,,"Lost",3,"Withdrew"
+"R01484","Site 02","Patient advocacy group",2026-09-29,2026-10-07,2026-10-14,2026-10-26,2026-11-20,"Enrolled",,
+"R01485","Site 04","Online ads",2026-09-29,,,,,"Lost",1,"Did not meet criteria"
+"R01486","Site 04","Physician referral",2026-09-29,2026-10-01,2026-10-03,2026-11-13,,"In progress",,
+"R01487","Site 04","Patient advocacy group",2026-09-29,2026-10-03,2026-10-04,2026-10-24,2026-11-13,"Enrolled",,
+"R01488","Site 05","Online ads",2026-09-29,,,,,"Lost",1,"Did not meet criteria"
+"R01489","Site 06","Online ads",2026-09-29,2026-10-06,2026-10-13,,,"Lost",3,"Missed the visit"
+"R01490","Site 08","Patient advocacy group",2026-09-29,2026-09-30,,,,"Lost",2,"Too far to travel"
+"R01491","Site 10","Online ads",2026-09-29,2026-10-02,2026-10-07,2026-10-08,,"Lost",4,"Lab results out of range"
+"R01492","Site 01","Patient advocacy group",2026-09-30,2026-10-03,2026-10-08,,,"Lost",3,"Missed the visit"
+"R01493","Site 01","Patient advocacy group",2026-09-30,2026-10-02,,,,"Lost",2,"Declined after learning more"
+"R01494","Site 05","Patient advocacy group",2026-09-30,2026-10-02,2026-10-10,2026-10-20,2026-11-01,"Enrolled",,
+"R01495","Site 06","Patient advocacy group",2026-09-30,,,,,"Lost",1,"Could not be reached"
+"R01496","Site 06","Physician referral",2026-09-30,,,,,"Lost",1,"Did not meet criteria"
+"R01497","Site 06","Physician referral",2026-09-30,2026-10-06,2026-10-09,2026-11-06,2026-11-28,"Enrolled",,
+"R01498","Site 08","Patient advocacy group",2026-09-30,2026-10-06,2026-10-10,2026-11-02,2026-11-17,"Enrolled",,
+"R01499","Site 08","Physician referral",2026-09-30,,,,,"Lost",1,"Not interested"
+"R01500","Site 01","Online ads",2026-10-01,,,,,"Lost",1,"Did not meet criteria"
+"R01501","Site 01","Online ads",2026-10-01,,,,,"Lost",1,"Did not meet criteria"
+"R01502","Site 02","Online ads",2026-10-01,,,,,"Lost",1,"Could not be reached"
+"R01503","Site 07","Physician referral",2026-10-01,2026-10-05,2026-10-09,2026-10-29,,"In progress",,
+"R01504","Site 08","Patient advocacy group",2026-10-01,2026-10-06,2026-10-12,2026-10-19,2026-11-10,"Enrolled",,
+"R01505","Site 08","Online ads",2026-10-01,2026-10-03,2026-10-08,2026-11-11,,"In progress",,
+"R01506","Site 10","Online ads",2026-10-01,,,,,"Lost",1,"Did not meet criteria"
+"R01507","Site 12","Online ads",2026-10-01,,,,,"Lost",1,"Did not meet criteria"
+"R01508","Site 12","Online ads",2026-10-01,2026-10-03,,,,"Lost",2,"Could not be reached"
+"R01509","Site 12","Physician referral",2026-10-01,,,,,"Lost",1,"Did not meet criteria"
+"R01510","Site 01","Physician referral",2026-10-02,2026-10-09,2026-10-11,2026-10-31,,"In progress",,
+"R01511","Site 01","Online ads",2026-10-02,,,,,"Lost",1,"Did not meet criteria"
+"R01512","Site 01","Physician referral",2026-10-02,2026-10-06,,,,"Lost",2,"Could not be reached"
+"R01513","Site 05","Physician referral",2026-10-02,2026-10-04,2026-10-11,2026-10-15,2026-10-28,"Enrolled",,
+"R01514","Site 05","Online ads",2026-10-02,,,,,"Lost",1,"Did not meet criteria"
+"R01515","Site 06","Patient advocacy group",2026-10-02,,,,,"Lost",1,"Did not meet criteria"
+"R01516","Site 07","Physician referral",2026-10-02,2026-10-08,2026-10-17,2026-11-07,,"Lost",4,"Lab results out of range"
+"R01517","Site 07","Physician referral",2026-10-02,2026-10-04,2026-10-09,2026-10-24,,"Lost",4,"Exclusion found at visit"
+"R01518","Site 07","Online ads",2026-10-02,,,,,"Lost",1,"Did not meet criteria"
+"R01519","Site 09","Physician referral",2026-10-02,2026-10-04,2026-10-09,2026-10-17,,"Lost",4,"Withdrew before randomization"
+"R01520","Site 10","Online ads",2026-10-02,,,,,"Lost",1,"Could not be reached"
+"R01521","Site 10","Physician referral",2026-10-02,2026-10-04,2026-10-09,2026-10-31,,"Lost",4,"Exclusion found at visit"
+"R01522","Site 12","Online ads",2026-10-02,,,,,"Lost",1,"Did not meet criteria"
+"R01523","Site 08","Patient advocacy group",2026-10-03,2026-10-06,2026-10-09,,,"In progress",,
+"R01524","Site 01","Patient advocacy group",2026-10-04,2026-10-11,2026-10-21,2026-10-25,,"Lost",4,"Withdrew before randomization"
+"R01525","Site 05","Patient advocacy group",2026-10-04,,,,,"Lost",1,"Could not be reached"
+"R01526","Site 05","Patient advocacy group",2026-10-04,2026-10-07,,,,"Lost",2,"Too far to travel"
+"R01527","Site 05","Physician referral",2026-10-04,2026-10-09,2026-10-12,2026-10-21,2026-11-01,"Enrolled",,
+"R01528","Site 01","Patient advocacy group",2026-10-05,,,,,"Lost",1,"Could not be reached"
+"R01529","Site 01","Physician referral",2026-10-05,2026-10-08,2026-10-17,2026-10-23,,"Lost",4,"Withdrew before randomization"
+"R01530","Site 01","Patient advocacy group",2026-10-05,2026-10-12,2026-10-19,2026-11-11,,"In progress",,
+"R01531","Site 02","Online ads",2026-10-05,2026-10-07,,,,"Lost",2,"Too far to travel"
+"R01532","Site 03","Physician referral",2026-10-05,2026-10-09,2026-10-13,,,"Lost",3,"Withdrew"
+"R01533","Site 05","Physician referral",2026-10-05,,,,,"Lost",1,"Did not meet criteria"
+"R01534","Site 06","Physician referral",2026-10-05,2026-10-07,2026-10-11,2026-10-26,2026-11-29,"Enrolled",,
+"R01535","Site 07","Online ads",2026-10-05,,,,,"Lost",1,"Did not meet criteria"
+"R01536","Site 12","Physician referral",2026-10-05,,,,,"Lost",1,"Did not meet criteria"
+"R01537","Site 12","Online ads",2026-10-05,,,,,"Lost",1,"Did not meet criteria"
+"R01538","Site 12","Online ads",2026-10-05,,,,,"Lost",1,"Did not meet criteria"
+"R01539","Site 12","Patient advocacy group",2026-10-05,2026-10-13,2026-10-17,2026-10-29,,"Lost",4,"Withdrew before randomization"
+"R01540","Site 01","Online ads",2026-10-06,2026-10-14,2026-10-18,2026-10-26,2026-11-19,"Enrolled",,
+"R01541","Site 05","Patient advocacy group",2026-10-06,2026-10-12,2026-10-18,2026-10-27,,"Lost",4,"Exclusion found at visit"
+"R01542","Site 06","Patient advocacy group",2026-10-06,2026-10-11,2026-10-19,2026-10-25,,"Lost",4,"Lab results out of range"
+"R01543","Site 07","Physician referral",2026-10-06,,,,,"Lost",1,"Did not meet criteria"
+"R01544","Site 07","Physician referral",2026-10-06,2026-10-09,2026-10-14,2026-10-16,2026-11-02,"Enrolled",,
+"R01545","Site 07","Online ads",2026-10-06,2026-10-11,,,,"Lost",2,"Too far to travel"
+"R01546","Site 08","Physician referral",2026-10-06,,,,,"Lost",1,"Did not meet criteria"
+"R01547","Site 08","Online ads",2026-10-06,2026-10-09,2026-10-15,2026-10-30,2026-11-17,"Enrolled",,
+"R01548","Site 10","Online ads",2026-10-06,,,,,"Lost",1,"Did not meet criteria"
+"R01549","Site 09","Online ads",2026-10-07,,,,,"Lost",1,"Did not meet criteria"
+"R01550","Site 01","Physician referral",2026-10-08,2026-10-11,2026-10-21,2026-10-28,2026-11-11,"Enrolled",,
+"R01551","Site 03","Patient advocacy group",2026-10-08,2026-10-09,,,,"Lost",2,"Too far to travel"
+"R01552","Site 07","Physician referral",2026-10-08,2026-10-10,2026-10-11,2026-10-29,,"Lost",4,"Exclusion found at visit"
+"R01553","Site 08","Patient advocacy group",2026-10-08,2026-10-11,2026-10-15,2026-10-19,2026-10-31,"Enrolled",,
+"R01554","Site 08","Patient advocacy group",2026-10-08,2026-10-11,2026-10-14,2026-11-06,,"Lost",4,"Lab results out of range"
+"R01555","Site 10","Online ads",2026-10-08,,,,,"Lost",1,"Did not meet criteria"
+"R01556","Site 01","Online ads",2026-10-09,,,,,"Lost",1,"Could not be reached"
+"R01557","Site 04","Patient advocacy group",2026-10-09,,,,,"Lost",1,"Not interested"
+"R01558","Site 04","Online ads",2026-10-09,,,,,"Lost",1,"Did not meet criteria"
+"R01559","Site 04","Online ads",2026-10-09,,,,,"Lost",1,"Did not meet criteria"
+"R01560","Site 06","Online ads",2026-10-09,,,,,"Lost",1,"Did not meet criteria"
+"R01561","Site 07","Physician referral",2026-10-09,2026-10-14,,,,"Lost",2,"Declined after learning more"
+"R01562","Site 10","Online ads",2026-10-09,,,,,"Lost",1,"Did not meet criteria"
+"R01563","Site 11","Patient advocacy group",2026-10-09,,,,,"Lost",1,"Could not be reached"
+"R01564","Site 12","Physician referral",2026-10-09,2026-10-12,2026-10-16,2026-10-28,,"Lost",4,"Lab results out of range"
+"R01565","Site 12","Physician referral",2026-10-09,2026-10-11,2026-10-15,,,"Lost",3,"Missed the visit"
+"R01566","Site 02","Patient advocacy group",2026-10-10,,,,,"Lost",1,"Did not meet criteria"
+"R01567","Site 03","Online ads",2026-10-10,,,,,"Lost",1,"Did not meet criteria"
+"R01568","Site 03","Patient advocacy group",2026-10-10,,,,,"Lost",1,"Did not meet criteria"
+"R01569","Site 07","Online ads",2026-10-10,,,,,"Lost",1,"Could not be reached"
+"R01570","Site 08","Patient advocacy group",2026-10-10,2026-10-13,2026-10-15,2026-10-24,2026-11-21,"Enrolled",,
+"R01571","Site 11","Online ads",2026-10-10,,,,,"Lost",1,"Could not be reached"
+"R01572","Site 02","Online ads",2026-10-11,,,,,"Lost",1,"Did not meet criteria"
+"R01573","Site 02","Online ads",2026-10-11,,,,,"Lost",1,"Did not meet criteria"
+"R01574","Site 02","Physician referral",2026-10-11,2026-10-14,2026-10-21,2026-10-27,2026-11-05,"Enrolled",,
+"R01575","Site 03","Online ads",2026-10-11,,,,,"Lost",1,"Did not meet criteria"
+"R01576","Site 05","Patient advocacy group",2026-10-11,2026-10-14,2026-10-23,2026-10-30,2026-11-14,"Enrolled",,
+"R01577","Site 12","Patient advocacy group",2026-10-11,2026-10-13,2026-10-16,2026-11-07,,"Lost",4,"Lab results out of range"
+"R01578","Site 12","Physician referral",2026-10-11,,,,,"Lost",1,"Not interested"
+"R01579","Site 12","Patient advocacy group",2026-10-11,,,,,"Lost",1,"Not interested"
+"R01580","Site 01","Online ads",2026-10-12,2026-10-17,2026-10-26,,,"Lost",3,"Withdrew"
+"R01581","Site 02","Physician referral",2026-10-12,2026-10-16,2026-10-24,2026-11-05,2026-11-23,"Enrolled",,
+"R01582","Site 04","Physician referral",2026-10-12,2026-10-16,2026-10-23,2026-11-14,2026-11-27,"Enrolled",,
+"R01583","Site 04","Physician referral",2026-10-12,,,,,"Lost",1,"Did not meet criteria"
+"R01584","Site 04","Physician referral",2026-10-12,2026-10-17,2026-10-20,2026-11-01,2026-11-14,"Enrolled",,
+"R01585","Site 05","Online ads",2026-10-12,,,,,"Lost",1,"Could not be reached"
+"R01586","Site 07","Patient advocacy group",2026-10-12,,,,,"Lost",1,"Not interested"
+"R01587","Site 09","Patient advocacy group",2026-10-12,,,,,"Lost",1,"Did not meet criteria"
+"R01588","Site 12","Online ads",2026-10-12,,,,,"Lost",1,"Did not meet criteria"
+"R01589","Site 01","Online ads",2026-10-13,2026-10-23,,,,"Lost",2,"Declined after learning more"
+"R01590","Site 02","Patient advocacy group",2026-10-13,,,,,"Lost",1,"Could not be reached"
+"R01591","Site 06","Physician referral",2026-10-13,2026-10-16,2026-10-22,2026-11-10,,"Lost",4,"Lab results out of range"
+"R01592","Site 07","Online ads",2026-10-13,,,,,"Lost",1,"Not interested"
+"R01593","Site 08","Patient advocacy group",2026-10-13,2026-10-19,2026-10-29,,,"Lost",3,"Missed the visit"
+"R01594","Site 09","Online ads",2026-10-13,2026-10-15,2026-10-24,2026-10-31,,"Lost",4,"Lab results out of range"
+"R01595","Site 09","Online ads",2026-10-13,2026-10-18,2026-10-26,2026-10-29,,"Lost",4,"Exclusion found at visit"
+"R01596","Site 09","Physician referral",2026-10-13,,,,,"Lost",1,"Did not meet criteria"
+"R01597","Site 12","Online ads",2026-10-13,,,,,"Lost",1,"Did not meet criteria"
+"R01598","Site 01","Online ads",2026-10-14,2026-10-16,2026-10-19,2026-10-20,2026-11-12,"Enrolled",,
+"R01599","Site 02","Patient advocacy group",2026-10-14,,,,,"Lost",1,"Not interested"
+"R01600","Site 03","Online ads",2026-10-14,,,,,"Lost",1,"Not interested"
+"R01601","Site 05","Physician referral",2026-10-14,,,,,"Lost",1,"Did not meet criteria"
+"R01602","Site 09","Patient advocacy group",2026-10-14,,,,,"Lost",1,"Did not meet criteria"
+"R01603","Site 11","Online ads",2026-10-14,2026-10-19,2026-10-26,2026-11-16,,"In progress",,
+"R01604","Site 12","Physician referral",2026-10-14,,,,,"Lost",1,"Could not be reached"
+"R01605","Site 02","Online ads",2026-10-15,,,,,"Lost",1,"Did not meet criteria"
+"R01606","Site 04","Physician referral",2026-10-15,2026-10-18,2026-10-22,2026-11-09,2026-11-29,"Enrolled",,
+"R01607","Site 04","Online ads",2026-10-15,,,,,"Lost",1,"Could not be reached"
+"R01608","Site 07","Online ads",2026-10-15,,,,,"Lost",1,"Could not be reached"
+"R01609","Site 08","Patient advocacy group",2026-10-15,2026-10-18,2026-10-30,2026-11-15,,"In progress",,
+"R01610","Site 10","Online ads",2026-10-15,,,,,"Lost",1,"Did not meet criteria"
+"R01611","Site 11","Patient advocacy group",2026-10-15,2026-10-19,2026-10-24,2026-10-31,,"Lost",4,"Lab results out of range"
+"R01612","Site 01","Online ads",2026-10-16,2026-10-17,,,,"Lost",2,"Too far to travel"
+"R01613","Site 03","Physician referral",2026-10-16,,,,,"Lost",1,"Did not meet criteria"
+"R01614","Site 04","Patient advocacy group",2026-10-16,2026-10-18,2026-10-30,2026-11-16,,"In progress",,
+"R01615","Site 05","Physician referral",2026-10-16,,,,,"Lost",1,"Not interested"
+"R01616","Site 05","Online ads",2026-10-16,,,,,"Lost",1,"Not interested"
+"R01617","Site 09","Patient advocacy group",2026-10-16,,,,,"Lost",1,"Did not meet criteria"
+"R01618","Site 03","Physician referral",2026-10-17,2026-10-20,2026-10-27,2026-10-30,2026-11-14,"Enrolled",,
+"R01619","Site 06","Physician referral",2026-10-17,,,,,"Lost",1,"Did not meet criteria"
+"R01620","Site 09","Physician referral",2026-10-17,,,,,"Lost",1,"Not interested"
+"R01621","Site 04","Patient advocacy group",2026-10-18,2026-10-21,2026-10-24,,,"In progress",,
+"R01622","Site 07","Online ads",2026-10-18,,,,,"Lost",1,"Did not meet criteria"
+"R01623","Site 08","Online ads",2026-10-18,2026-10-29,,,,"Lost",2,"Could not be reached"
+"R01624","Site 08","Physician referral",2026-10-18,2026-10-20,2026-10-24,,,"In progress",,
+"R01625","Site 08","Patient advocacy group",2026-10-18,,,,,"Lost",1,"Could not be reached"
+"R01626","Site 09","Online ads",2026-10-18,,,,,"Lost",1,"Did not meet criteria"
+"R01627","Site 03","Online ads",2026-10-19,,,,,"Lost",1,"Did not meet criteria"
+"R01628","Site 03","Online ads",2026-10-19,,,,,"Lost",1,"Did not meet criteria"
+"R01629","Site 05","Online ads",2026-10-19,2026-10-21,2026-10-25,2026-11-01,2026-11-10,"Enrolled",,
+"R01630","Site 05","Online ads",2026-10-19,,,,,"Lost",1,"Did not meet criteria"
+"R01631","Site 05","Online ads",2026-10-19,,,,,"Lost",1,"Could not be reached"
+"R01632","Site 08","Online ads",2026-10-19,,,,,"Lost",1,"Did not meet criteria"
+"R01633","Site 08","Physician referral",2026-10-19,,,,,"Lost",1,"Not interested"
+"R01634","Site 10","Patient advocacy group",2026-10-19,,,,,"Lost",1,"Did not meet criteria"
+"R01635","Site 11","Physician referral",2026-10-19,2026-10-22,2026-10-29,2026-11-08,2026-11-18,"Enrolled",,
+"R01636","Site 01","Online ads",2026-10-20,,,,,"Lost",1,"Did not meet criteria"
+"R01637","Site 02","Physician referral",2026-10-20,2026-10-23,2026-10-31,2026-11-21,,"In progress",,
+"R01638","Site 05","Physician referral",2026-10-20,,,,,"Lost",1,"Did not meet criteria"
+"R01639","Site 05","Online ads",2026-10-20,2026-10-24,2026-10-29,2026-11-10,,"Lost",4,"Lab results out of range"
+"R01640","Site 07","Physician referral",2026-10-20,2026-10-23,2026-10-29,2026-11-17,2026-11-27,"Enrolled",,
+"R01641","Site 11","Patient advocacy group",2026-10-20,,,,,"Lost",1,"Did not meet criteria"
+"R01642","Site 12","Physician referral",2026-10-20,2026-10-25,2026-10-29,2026-11-11,,"In progress",,
+"R01643","Site 12","Online ads",2026-10-20,,,,,"Lost",1,"Did not meet criteria"
+"R01644","Site 01","Physician referral",2026-10-21,2026-10-23,,,,"Lost",2,"Too far to travel"
+"R01645","Site 03","Online ads",2026-10-21,2026-10-23,2026-10-25,2026-11-04,,"Lost",4,"Lab results out of range"
+"R01646","Site 04","Physician referral",2026-10-21,,,,,"Lost",1,"Did not meet criteria"
+"R01647","Site 06","Online ads",2026-10-21,,,,,"Lost",1,"Did not meet criteria"
+"R01648","Site 06","Physician referral",2026-10-21,2026-10-26,2026-10-30,2026-11-25,,"In progress",,
+"R01649","Site 08","Online ads",2026-10-21,2026-10-24,2026-10-27,,,"Lost",3,"Withdrew"
+"R01650","Site 10","Online ads",2026-10-21,,,,,"Lost",1,"Could not be reached"
+"R01651","Site 12","Physician referral",2026-10-21,2026-10-23,2026-10-30,2026-11-19,2026-11-29,"Enrolled",,
+"R01652","Site 05","Patient advocacy group",2026-10-22,2026-10-30,2026-11-06,2026-11-10,,"In progress",,
+"R01653","Site 05","Online ads",2026-10-22,,,,,"Lost",1,"Could not be reached"
+"R01654","Site 06","Physician referral",2026-10-22,2026-10-30,2026-11-02,2026-11-05,,"Lost",4,"Exclusion found at visit"
+"R01655","Site 06","Physician referral",2026-10-22,2026-10-31,2026-11-13,,,"In progress",,
+"R01656","Site 06","Physician referral",2026-10-22,2026-10-25,2026-11-03,2026-11-26,,"In progress",,
+"R01657","Site 02","Online ads",2026-10-23,,,,,"Lost",1,"Did not meet criteria"
+"R01658","Site 03","Physician referral",2026-10-23,,,,,"Lost",1,"Did not meet criteria"
+"R01659","Site 03","Patient advocacy group",2026-10-23,2026-10-27,,,,"Lost",2,"Declined after learning more"
+"R01660","Site 04","Physician referral",2026-10-23,2026-10-28,2026-11-03,2026-11-09,,"Lost",4,"Lab results out of range"
+"R01661","Site 08","Online ads",2026-10-23,,,,,"Lost",1,"Did not meet criteria"
+"R01662","Site 08","Physician referral",2026-10-23,2026-10-25,2026-10-28,2026-11-12,,"In progress",,
+"R01663","Site 09","Patient advocacy group",2026-10-23,,,,,"Lost",1,"Did not meet criteria"
+"R01664","Site 09","Patient advocacy group",2026-10-23,,,,,"Lost",1,"Did not meet criteria"
+"R01665","Site 11","Patient advocacy group",2026-10-23,2026-10-26,2026-11-07,,,"In progress",,
+"R01666","Site 07","Patient advocacy group",2026-10-24,,,,,"Lost",1,"Not interested"
+"R01667","Site 08","Online ads",2026-10-24,,,,,"Lost",1,"Did not meet criteria"
+"R01668","Site 08","Patient advocacy group",2026-10-24,,,,,"Lost",1,"Not interested"
+"R01669","Site 01","Online ads",2026-10-25,,,,,"Lost",1,"Not interested"
+"R01670","Site 04","Online ads",2026-10-25,,,,,"Lost",1,"Could not be reached"
+"R01671","Site 04","Patient advocacy group",2026-10-25,2026-10-30,2026-11-06,,,"In progress",,
+"R01672","Site 08","Patient advocacy group",2026-10-25,,,,,"Lost",1,"Did not meet criteria"
+"R01673","Site 01","Patient advocacy group",2026-10-26,,,,,"Lost",1,"Could not be reached"
+"R01674","Site 03","Online ads",2026-10-26,,,,,"Lost",1,"Not interested"
+"R01675","Site 04","Online ads",2026-10-26,,,,,"Lost",1,"Could not be reached"
+"R01676","Site 07","Online ads",2026-10-26,2026-10-28,,,,"Lost",2,"Could not be reached"
+"R01677","Site 07","Physician referral",2026-10-26,,,,,"Lost",1,"Could not be reached"
+"R01678","Site 07","Online ads",2026-10-26,2026-10-29,2026-11-10,2026-11-21,,"In progress",,
+"R01679","Site 08","Online ads",2026-10-26,,,,,"Lost",1,"Did not meet criteria"
+"R01680","Site 08","Patient advocacy group",2026-10-26,,,,,"Lost",1,"Did not meet criteria"
+"R01681","Site 08","Patient advocacy group",2026-10-26,2026-10-28,2026-11-04,2026-11-14,,"In progress",,
+"R01682","Site 09","Patient advocacy group",2026-10-26,,,,,"Lost",1,"Did not meet criteria"
+"R01683","Site 11","Patient advocacy group",2026-10-26,,,,,"Lost",1,"Did not meet criteria"
+"R01684","Site 11","Physician referral",2026-10-26,2026-11-11,,,,"Lost",2,"Declined after learning more"
+"R01685","Site 12","Online ads",2026-10-26,,,,,"Lost",1,"Could not be reached"
+"R01686","Site 01","Online ads",2026-10-27,,,,,"Lost",1,"Could not be reached"
+"R01687","Site 02","Online ads",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01688","Site 02","Physician referral",2026-10-27,2026-11-01,2026-11-09,2026-11-09,,"Lost",4,"Exclusion found at visit"
+"R01689","Site 03","Physician referral",2026-10-27,,,,,"Lost",1,"Could not be reached"
+"R01690","Site 03","Online ads",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01691","Site 03","Online ads",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01692","Site 05","Physician referral",2026-10-27,2026-11-02,2026-11-09,2026-11-28,,"In progress",,
+"R01693","Site 05","Online ads",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01694","Site 07","Patient advocacy group",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01695","Site 08","Online ads",2026-10-27,,,,,"Lost",1,"Did not meet criteria"
+"R01696","Site 11","Online ads",2026-10-27,,,,,"Lost",1,"Could not be reached"
+"R01697","Site 12","Patient advocacy group",2026-10-27,2026-11-05,2026-11-08,2026-11-08,2026-11-23,"Enrolled",,
+"R01698","Site 01","Online ads",2026-10-28,,,,,"Lost",1,"Did not meet criteria"
+"R01699","Site 04","Physician referral",2026-10-28,2026-10-30,2026-11-02,,,"Lost",3,"Missed the visit"
+"R01700","Site 06","Online ads",2026-10-28,,,,,"Lost",1,"Could not be reached"
+"R01701","Site 07","Physician referral",2026-10-28,2026-11-01,2026-11-07,,,"Lost",3,"Withdrew"
+"R01702","Site 07","Online ads",2026-10-28,,,,,"Lost",1,"Could not be reached"
+"R01703","Site 09","Online ads",2026-10-28,,,,,"Lost",1,"Did not meet criteria"
+"R01704","Site 10","Online ads",2026-10-28,,,,,"Lost",1,"Did not meet criteria"
+"R01705","Site 10","Physician referral",2026-10-28,,,,,"Lost",1,"Did not meet criteria"
+"R01706","Site 10","Online ads",2026-10-28,,,,,"Lost",1,"Could not be reached"
+"R01707","Site 12","Online ads",2026-10-28,2026-11-06,2026-11-09,2026-11-12,,"In progress",,
+"R01708","Site 01","Online ads",2026-10-29,,,,,"Lost",1,"Not interested"
+"R01709","Site 01","Online ads",2026-10-29,2026-11-02,,,,"Lost",2,"Declined after learning more"
+"R01710","Site 02","Online ads",2026-10-29,,,,,"Lost",1,"Not interested"
+"R01711","Site 04","Online ads",2026-10-29,2026-11-02,2026-11-13,2026-11-24,,"In progress",,
+"R01712","Site 05","Patient advocacy group",2026-10-29,2026-10-31,2026-11-05,2026-11-18,,"In progress",,
+"R01713","Site 07","Online ads",2026-10-29,2026-11-04,,,,"Lost",2,"Too far to travel"
+"R01714","Site 10","Physician referral",2026-10-29,2026-10-31,2026-11-07,2026-11-18,,"In progress",,
+"R01715","Site 11","Online ads",2026-10-29,,,,,"Lost",1,"Could not be reached"
+"R01716","Site 11","Physician referral",2026-10-29,2026-11-07,2026-11-15,,,"In progress",,
+"R01717","Site 11","Physician referral",2026-10-29,2026-11-01,2026-11-03,2026-11-07,,"Lost",4,"Lab results out of range"
+"R01718","Site 12","Online ads",2026-10-29,2026-11-01,2026-11-04,2026-11-08,,"Lost",4,"Lab results out of range"
+"R01719","Site 01","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01720","Site 01","Physician referral",2026-10-30,2026-11-01,2026-11-02,2026-11-04,,"Lost",4,"Exclusion found at visit"
+"R01721","Site 01","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01722","Site 01","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01723","Site 02","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01724","Site 03","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01725","Site 03","Physician referral",2026-10-30,2026-11-03,2026-11-10,2026-11-14,2026-11-25,"Enrolled",,
+"R01726","Site 03","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01727","Site 05","Physician referral",2026-10-30,2026-11-03,2026-11-19,2026-11-25,,"In progress",,
+"R01728","Site 06","Physician referral",2026-10-30,2026-11-05,2026-11-09,2026-11-23,,"In progress",,
+"R01729","Site 07","Physician referral",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01730","Site 07","Online ads",2026-10-30,2026-11-03,2026-11-08,2026-11-11,,"In progress",,
+"R01731","Site 08","Online ads",2026-10-30,,,,,"Lost",1,"Could not be reached"
+"R01732","Site 08","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01733","Site 10","Patient advocacy group",2026-10-30,2026-11-03,2026-11-10,2026-11-14,2026-11-27,"Enrolled",,
+"R01734","Site 12","Online ads",2026-10-30,,,,,"Lost",1,"Not interested"
+"R01735","Site 12","Online ads",2026-10-30,,,,,"Lost",1,"Did not meet criteria"
+"R01736","Site 12","Physician referral",2026-10-30,2026-11-02,2026-11-11,2026-11-17,,"In progress",,
+"R01737","Site 01","Online ads",2026-10-31,2026-11-07,,,,"Lost",2,"Declined after learning more"
+"R01738","Site 12","Patient advocacy group",2026-10-31,2026-11-02,2026-11-12,2026-11-17,,"Lost",4,"Lab results out of range"
+"R01739","Site 01","Online ads",2026-11-01,,,,,"Lost",1,"Could not be reached"
+"R01740","Site 02","Online ads",2026-11-01,,,,,"Lost",1,"Did not meet criteria"
+"R01741","Site 03","Online ads",2026-11-01,,,,,"Lost",1,"Did not meet criteria"
+"R01742","Site 03","Physician referral",2026-11-01,,,,,"Lost",1,"Did not meet criteria"
+"R01743","Site 05","Physician referral",2026-11-01,2026-11-07,2026-11-12,2026-11-16,2026-11-27,"Enrolled",,
+"R01744","Site 06","Physician referral",2026-11-01,,,,,"Lost",1,"Did not meet criteria"
+"R01745","Site 07","Online ads",2026-11-01,,,,,"Lost",1,"Not interested"
+"R01746","Site 07","Online ads",2026-11-01,,,,,"Lost",1,"Did not meet criteria"
+"R01747","Site 11","Patient advocacy group",2026-11-01,2026-11-04,,,,"Lost",2,"Could not be reached"
+"R01748","Site 02","Patient advocacy group",2026-11-02,,,,,"Lost",1,"Not interested"
+"R01749","Site 05","Online ads",2026-11-02,,,,,"Lost",1,"Did not meet criteria"
+"R01750","Site 07","Online ads",2026-11-02,2026-11-06,,,,"Lost",2,"Could not be reached"
+"R01751","Site 07","Online ads",2026-11-02,2026-11-06,2026-11-17,2026-11-28,,"In progress",,
+"R01752","Site 08","Patient advocacy group",2026-11-02,2026-11-04,2026-11-11,2026-11-22,,"In progress",,
+"R01753","Site 08","Patient advocacy group",2026-11-02,,,,,"Lost",1,"Could not be reached"
+"R01754","Site 09","Physician referral",2026-11-02,,,,,"Lost",1,"Did not meet criteria"
+"R01755","Site 11","Online ads",2026-11-02,,,,,"Lost",1,"Did not meet criteria"
+"R01756","Site 03","Patient advocacy group",2026-11-03,2026-11-06,2026-11-09,2026-11-15,2026-11-25,"Enrolled",,
+"R01757","Site 04","Patient advocacy group",2026-11-03,2026-11-09,2026-11-11,2026-11-24,,"In progress",,
+"R01758","Site 08","Patient advocacy group",2026-11-03,2026-11-05,2026-11-08,2026-11-20,,"In progress",,
+"R01759","Site 11","Physician referral",2026-11-03,,,,,"Lost",1,"Did not meet criteria"
+"R01760","Site 11","Physician referral",2026-11-03,2026-11-04,2026-11-28,,,"In progress",,
+"R01761","Site 02","Online ads",2026-11-04,2026-11-08,2026-11-13,,,"Lost",3,"Withdrew"
+"R01762","Site 02","Patient advocacy group",2026-11-04,2026-11-10,,,,"Lost",2,"Could not be reached"
+"R01763","Site 02","Online ads",2026-11-04,,,,,"Lost",1,"Could not be reached"
+"R01764","Site 05","Online ads",2026-11-04,2026-11-12,,,,"Lost",2,"Could not be reached"
+"R01765","Site 05","Patient advocacy group",2026-11-04,,,,,"Lost",1,"Could not be reached"
+"R01766","Site 06","Online ads",2026-11-04,,,,,"Lost",1,"Did not meet criteria"
+"R01767","Site 07","Physician referral",2026-11-04,,,,,"Lost",1,"Could not be reached"
+"R01768","Site 07","Online ads",2026-11-04,2026-11-09,,,,"Lost",2,"Could not be reached"
+"R01769","Site 07","Physician referral",2026-11-04,2026-11-10,2026-11-13,2026-11-19,,"In progress",,
+"R01770","Site 08","Patient advocacy group",2026-11-04,2026-11-07,2026-11-12,2026-11-23,,"In progress",,
+"R01771","Site 10","Online ads",2026-11-04,,,,,"Lost",1,"Did not meet criteria"
+"R01772","Site 11","Online ads",2026-11-04,,,,,"Lost",1,"Did not meet criteria"
+"R01773","Site 12","Physician referral",2026-11-04,,,,,"Lost",1,"Could not be reached"
+"R01774","Site 01","Online ads",2026-11-05,,,,,"Lost",1,"Did not meet criteria"
+"R01775","Site 01","Patient advocacy group",2026-11-05,2026-11-09,2026-11-17,2026-11-25,,"In progress",,
+"R01776","Site 03","Online ads",2026-11-05,2026-11-11,2026-11-15,,,"In progress",,
+"R01777","Site 05","Patient advocacy group",2026-11-05,,,,,"Lost",1,"Did not meet criteria"
+"R01778","Site 05","Online ads",2026-11-05,2026-11-09,2026-11-15,2026-11-22,2026-11-30,"Enrolled",,
+"R01779","Site 06","Physician referral",2026-11-05,,,,,"Lost",1,"Not interested"
+"R01780","Site 06","Patient advocacy group",2026-11-05,,,,,"Lost",1,"Could not be reached"
+"R01781","Site 06","Patient advocacy group",2026-11-05,,,,,"Lost",1,"Did not meet criteria"
+"R01782","Site 07","Online ads",2026-11-05,,,,,"Lost",1,"Not interested"
+"R01783","Site 07","Patient advocacy group",2026-11-05,2026-11-08,,,,"Lost",2,"Declined after learning more"
+"R01784","Site 09","Online ads",2026-11-05,,,,,"Lost",1,"Could not be reached"
+"R01785","Site 10","Online ads",2026-11-05,2026-11-08,,,,"Lost",2,"Declined after learning more"
+"R01786","Site 11","Physician referral",2026-11-05,,,,,"Lost",1,"Not interested"
+"R01787","Site 11","Online ads",2026-11-05,2026-11-17,2026-11-25,,,"In progress",,
+"R01788","Site 11","Patient advocacy group",2026-11-05,2026-11-09,,,,"Lost",2,"Too far to travel"
+"R01789","Site 12","Physician referral",2026-11-05,,,,,"Lost",1,"Not interested"
+"R01790","Site 04","Online ads",2026-11-06,,,,,"Lost",1,"Did not meet criteria"
+"R01791","Site 04","Physician referral",2026-11-06,2026-11-09,2026-11-14,2026-11-25,,"In progress",,
+"R01792","Site 04","Online ads",2026-11-06,,,,,"Lost",1,"Did not meet criteria"
+"R01793","Site 05","Online ads",2026-11-06,2026-11-10,2026-11-17,2026-11-29,,"In progress",,
+"R01794","Site 05","Physician referral",2026-11-06,,,,,"Lost",1,"Not interested"
+"R01795","Site 07","Patient advocacy group",2026-11-06,2026-11-08,2026-11-16,,,"In progress",,
+"R01796","Site 08","Online ads",2026-11-06,,,,,"Lost",1,"Did not meet criteria"
+"R01797","Site 09","Physician referral",2026-11-06,,,,,"Lost",1,"Did not meet criteria"
+"R01798","Site 05","Physician referral",2026-11-07,2026-11-11,2026-11-14,2026-11-25,,"In progress",,
+"R01799","Site 06","Patient advocacy group",2026-11-07,,,,,"Lost",1,"Could not be reached"
+"R01800","Site 07","Patient advocacy group",2026-11-07,2026-11-12,2026-11-14,,,"In progress",,
+"R01801","Site 08","Online ads",2026-11-07,,,,,"Lost",1,"Could not be reached"
+"R01802","Site 10","Patient advocacy group",2026-11-07,,,,,"Lost",1,"Did not meet criteria"
+"R01803","Site 05","Patient advocacy group",2026-11-08,2026-11-17,2026-11-22,,,"In progress",,
+"R01804","Site 06","Online ads",2026-11-08,,,,,"Lost",1,"Did not meet criteria"
+"R01805","Site 01","Online ads",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01806","Site 02","Physician referral",2026-11-09,2026-11-13,2026-11-20,2026-11-30,,"In progress",,
+"R01807","Site 02","Physician referral",2026-11-09,2026-11-12,2026-11-15,2026-11-22,,"In progress",,
+"R01808","Site 02","Online ads",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01809","Site 02","Online ads",2026-11-09,,,,,"Lost",1,"Did not meet criteria"
+"R01810","Site 03","Online ads",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01811","Site 04","Physician referral",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01812","Site 05","Patient advocacy group",2026-11-09,,,,,"Lost",1,"Did not meet criteria"
+"R01813","Site 06","Online ads",2026-11-09,2026-11-14,,,,"In progress",,
+"R01814","Site 06","Online ads",2026-11-09,,,,,"Lost",1,"Did not meet criteria"
+"R01815","Site 07","Physician referral",2026-11-09,,,,,"Lost",1,"Not interested"
+"R01816","Site 07","Physician referral",2026-11-09,2026-11-28,2026-11-30,,,"In progress",,
+"R01817","Site 09","Patient advocacy group",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01818","Site 10","Physician referral",2026-11-09,,,,,"Lost",1,"Did not meet criteria"
+"R01819","Site 11","Patient advocacy group",2026-11-09,,,,,"Lost",1,"Could not be reached"
+"R01820","Site 01","Physician referral",2026-11-10,2026-11-14,2026-11-21,,,"In progress",,
+"R01821","Site 01","Physician referral",2026-11-10,2026-11-15,2026-11-24,,,"In progress",,
+"R01822","Site 02","Patient advocacy group",2026-11-10,2026-11-14,2026-11-17,,,"In progress",,
+"R01823","Site 05","Patient advocacy group",2026-11-10,2026-11-18,2026-11-22,,,"In progress",,
+"R01824","Site 05","Online ads",2026-11-10,,,,,"Lost",1,"Not interested"
+"R01825","Site 05","Online ads",2026-11-10,,,,,"Lost",1,"Could not be reached"
+"R01826","Site 07","Online ads",2026-11-10,,,,,"Lost",1,"Did not meet criteria"
+"R01827","Site 07","Patient advocacy group",2026-11-10,2026-11-14,2026-11-17,,,"Lost",3,"Missed the visit"
+"R01828","Site 08","Online ads",2026-11-10,,,,,"Lost",1,"Not interested"
+"R01829","Site 08","Online ads",2026-11-10,,,,,"Lost",1,"Could not be reached"
+"R01830","Site 08","Physician referral",2026-11-10,2026-11-12,2026-11-21,2026-11-24,,"In progress",,
+"R01831","Site 09","Physician referral",2026-11-10,,,,,"Lost",1,"Could not be reached"
+"R01832","Site 10","Online ads",2026-11-10,,,,,"Lost",1,"Could not be reached"
+"R01833","Site 11","Online ads",2026-11-10,,,,,"Lost",1,"Could not be reached"
+"R01834","Site 12","Online ads",2026-11-10,,,,,"Lost",1,"Did not meet criteria"
+"R01835","Site 01","Online ads",2026-11-11,,,,,"Lost",1,"Did not meet criteria"
+"R01836","Site 01","Patient advocacy group",2026-11-11,2026-11-13,,,,"Lost",2,"Too far to travel"
+"R01837","Site 03","Online ads",2026-11-11,,,,,"Lost",1,"Could not be reached"
+"R01838","Site 03","Patient advocacy group",2026-11-11,,,,,"Lost",1,"Did not meet criteria"
+"R01839","Site 04","Online ads",2026-11-11,,,,,"Lost",1,"Could not be reached"
+"R01840","Site 06","Physician referral",2026-11-11,,,,,"Lost",1,"Did not meet criteria"
+"R01841","Site 06","Physician referral",2026-11-11,2026-11-13,,,,"In progress",,
+"R01842","Site 06","Online ads",2026-11-11,2026-11-14,2026-11-20,,,"In progress",,
+"R01843","Site 07","Patient advocacy group",2026-11-11,,,,,"Lost",1,"Not interested"
+"R01844","Site 08","Patient advocacy group",2026-11-11,,,,,"Lost",1,"Not interested"
+"R01845","Site 08","Online ads",2026-11-11,,,,,"Lost",1,"Did not meet criteria"
+"R01846","Site 01","Patient advocacy group",2026-11-12,,,,,"Lost",1,"Could not be reached"
+"R01847","Site 01","Online ads",2026-11-12,,,,,"Lost",1,"Not interested"
+"R01848","Site 01","Online ads",2026-11-12,,,,,"Lost",1,"Did not meet criteria"
+"R01849","Site 02","Online ads",2026-11-12,,,,,"Lost",1,"Could not be reached"
+"R01850","Site 04","Online ads",2026-11-12,,,,,"Lost",1,"Did not meet criteria"
+"R01851","Site 05","Online ads",2026-11-12,,,,,"Lost",1,"Did not meet criteria"
+"R01852","Site 06","Online ads",2026-11-12,,,,,"Lost",1,"Did not meet criteria"
+"R01853","Site 07","Online ads",2026-11-12,2026-11-18,,,,"Lost",2,"Could not be reached"
+"R01854","Site 08","Physician referral",2026-11-12,2026-11-16,,,,"Lost",2,"Too far to travel"
+"R01855","Site 09","Physician referral",2026-11-12,,,,,"Lost",1,"Did not meet criteria"
+"R01856","Site 12","Online ads",2026-11-12,,,,,"Lost",1,"Could not be reached"
+"R01857","Site 01","Online ads",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01858","Site 01","Physician referral",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01859","Site 02","Online ads",2026-11-13,2026-11-17,2026-11-29,,,"In progress",,
+"R01860","Site 05","Physician referral",2026-11-13,2026-11-16,2026-11-26,2026-11-30,,"In progress",,
+"R01861","Site 05","Physician referral",2026-11-13,2026-11-16,,,,"Lost",2,"Too far to travel"
+"R01862","Site 06","Online ads",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01863","Site 07","Physician referral",2026-11-13,,,,,"Lost",1,"Could not be reached"
+"R01864","Site 07","Physician referral",2026-11-13,2026-11-15,2026-11-21,2026-11-28,,"In progress",,
+"R01865","Site 07","Online ads",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01866","Site 07","Online ads",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01867","Site 08","Patient advocacy group",2026-11-13,,,,,"Lost",1,"Could not be reached"
+"R01868","Site 09","Patient advocacy group",2026-11-13,,,,,"Lost",1,"Did not meet criteria"
+"R01869","Site 05","Physician referral",2026-11-14,2026-11-21,,,,"In progress",,
+"R01870","Site 05","Physician referral",2026-11-14,2026-11-19,2026-11-25,,,"Lost",3,"Missed the visit"
+"R01871","Site 06","Online ads",2026-11-14,,,,,"Lost",1,"Did not meet criteria"
+"R01872","Site 07","Physician referral",2026-11-14,,,,,"Lost",1,"Did not meet criteria"
+"R01873","Site 01","Online ads",2026-11-15,,,,,"Lost",1,"Not interested"
+"R01874","Site 01","Patient advocacy group",2026-11-15,,,,,"Lost",1,"Not interested"
+"R01875","Site 02","Physician referral",2026-11-15,2026-11-18,2026-11-19,2026-11-22,,"In progress",,
+"R01876","Site 05","Physician referral",2026-11-15,,,,,"Lost",1,"Did not meet criteria"
+"R01877","Site 06","Online ads",2026-11-15,,,,,"Lost",1,"Did not meet criteria"
+"R01878","Site 08","Online ads",2026-11-15,2026-11-22,2026-11-27,,,"In progress",,
+"R01879","Site 08","Physician referral",2026-11-15,2026-11-18,,,,"In progress",,
+"R01880","Site 10","Physician referral",2026-11-15,,,,,"Lost",1,"Did not meet criteria"
+"R01881","Site 01","Physician referral",2026-11-16,2026-11-20,,,,"In progress",,
+"R01882","Site 01","Patient advocacy group",2026-11-16,,,,,"Lost",1,"Did not meet criteria"
+"R01883","Site 02","Physician referral",2026-11-16,2026-11-20,2026-11-27,,,"In progress",,
+"R01884","Site 03","Patient advocacy group",2026-11-16,,,,,"Lost",1,"Did not meet criteria"
+"R01885","Site 03","Physician referral",2026-11-16,2026-11-19,2026-11-24,,,"In progress",,
+"R01886","Site 03","Online ads",2026-11-16,,,,,"Lost",1,"Not interested"
+"R01887","Site 04","Physician referral",2026-11-16,2026-11-18,2026-11-26,,,"In progress",,
+"R01888","Site 05","Online ads",2026-11-16,,,,,"Lost",1,"Did not meet criteria"
+"R01889","Site 07","Online ads",2026-11-16,,,,,"Lost",1,"Could not be reached"
+"R01890","Site 07","Patient advocacy group",2026-11-16,,,,,"Lost",1,"Could not be reached"
+"R01891","Site 08","Online ads",2026-11-16,,,,,"Lost",1,"Not interested"
+"R01892","Site 10","Patient advocacy group",2026-11-16,2026-11-19,2026-11-20,2026-11-28,,"In progress",,
+"R01893","Site 11","Patient advocacy group",2026-11-16,2026-11-18,2026-11-22,,,"In progress",,
+"R01894","Site 11","Physician referral",2026-11-16,2026-11-23,2026-11-26,,,"In progress",,
+"R01895","Site 01","Patient advocacy group",2026-11-17,2026-11-22,,,,"Lost",2,"Declined after learning more"
+"R01896","Site 01","Online ads",2026-11-17,,,,,"Lost",1,"Not interested"
+"R01897","Site 03","Online ads",2026-11-17,2026-11-21,,,,"Lost",2,"Too far to travel"
+"R01898","Site 04","Physician referral",2026-11-17,2026-11-25,,,,"In progress",,
+"R01899","Site 05","Physician referral",2026-11-17,2026-11-19,2026-11-22,2026-11-27,,"In progress",,
+"R01900","Site 06","Physician referral",2026-11-17,2026-11-20,2026-11-26,2026-11-29,,"In progress",,
+"R01901","Site 07","Physician referral",2026-11-17,,,,,"Lost",1,"Did not meet criteria"
+"R01902","Site 08","Online ads",2026-11-17,,,,,"Lost",1,"Not interested"
+"R01903","Site 09","Patient advocacy group",2026-11-17,,,,,"Lost",1,"Did not meet criteria"
+"R01904","Site 09","Physician referral",2026-11-17,2026-11-19,,,,"In progress",,
+"R01905","Site 11","Online ads",2026-11-17,,,,,"Lost",1,"Could not be reached"
+"R01906","Site 11","Physician referral",2026-11-17,,,,,"Lost",1,"Could not be reached"
+"R01907","Site 02","Physician referral",2026-11-18,,,,,"Lost",1,"Did not meet criteria"
+"R01908","Site 02","Online ads",2026-11-18,,,,,"Lost",1,"Did not meet criteria"
+"R01909","Site 03","Online ads",2026-11-18,,,,,"Lost",1,"Did not meet criteria"
+"R01910","Site 04","Patient advocacy group",2026-11-18,,,,,"Lost",1,"Did not meet criteria"
+"R01911","Site 07","Physician referral",2026-11-18,2026-11-25,,,,"In progress",,
+"R01912","Site 12","Online ads",2026-11-18,2026-11-20,2026-11-25,,,"In progress",,
+"R01913","Site 01","Patient advocacy group",2026-11-19,,,,,"Lost",1,"Could not be reached"
+"R01914","Site 01","Physician referral",2026-11-19,,,,,"Lost",1,"Did not meet criteria"
+"R01915","Site 02","Physician referral",2026-11-19,2026-11-23,2026-11-26,,,"In progress",,
+"R01916","Site 03","Online ads",2026-11-19,,,,,"Lost",1,"Did not meet criteria"
+"R01917","Site 03","Patient advocacy group",2026-11-19,2026-11-23,,,,"In progress",,
+"R01918","Site 05","Physician referral",2026-11-19,,,,,"Lost",1,"Did not meet criteria"
+"R01919","Site 06","Patient advocacy group",2026-11-19,2026-11-24,2026-11-28,,,"In progress",,
+"R01920","Site 08","Online ads",2026-11-19,2026-11-22,,,,"In progress",,
+"R01921","Site 01","Online ads",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01922","Site 02","Patient advocacy group",2026-11-20,2026-11-23,2026-11-27,,,"In progress",,
+"R01923","Site 03","Online ads",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01924","Site 05","Online ads",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01925","Site 06","Online ads",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01926","Site 06","Online ads",2026-11-20,,,,,"Lost",1,"Could not be reached"
+"R01927","Site 08","Online ads",2026-11-20,2026-11-22,2026-11-28,,,"In progress",,
+"R01928","Site 09","Online ads",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01929","Site 10","Physician referral",2026-11-20,2026-11-24,2026-11-28,,,"In progress",,
+"R01930","Site 10","Online ads",2026-11-20,,,,,"Lost",1,"Not interested"
+"R01931","Site 11","Patient advocacy group",2026-11-20,,,,,"Lost",1,"Did not meet criteria"
+"R01932","Site 12","Physician referral",2026-11-20,2026-11-23,2026-11-29,,,"In progress",,
+"R01933","Site 12","Patient advocacy group",2026-11-20,2026-11-24,,,,"In progress",,
+"R01934","Site 05","Physician referral",2026-11-21,,,,,"Lost",1,"Did not meet criteria"
+"R01935","Site 07","Online ads",2026-11-21,2026-11-24,2026-11-29,,,"In progress",,
+"R01936","Site 08","Physician referral",2026-11-21,2026-11-29,,,,"In progress",,
+"R01937","Site 01","Online ads",2026-11-23,,,,,"Lost",1,"Did not meet criteria"
+"R01938","Site 04","Patient advocacy group",2026-11-23,2026-11-25,2026-11-30,,,"In progress",,
+"R01939","Site 04","Patient advocacy group",2026-11-23,,,,,"Lost",1,"Did not meet criteria"
+"R01940","Site 05","Online ads",2026-11-23,,,,,"Lost",1,"Could not be reached"
+"R01941","Site 07","Physician referral",2026-11-23,2026-11-29,,,,"In progress",,
+"R01942","Site 07","Online ads",2026-11-23,2026-11-28,,,,"In progress",,
+"R01943","Site 09","Physician referral",2026-11-23,,,,,"Lost",1,"Did not meet criteria"
+"R01944","Site 09","Online ads",2026-11-23,,,,,"Lost",1,"Not interested"
+"R01945","Site 11","Physician referral",2026-11-23,2026-11-27,,,,"In progress",,
+"R01946","Site 12","Physician referral",2026-11-23,2026-11-26,,,,"In progress",,
+"R01947","Site 01","Online ads",2026-11-24,2026-11-28,,,,"In progress",,
+"R01948","Site 01","Online ads",2026-11-24,,,,,"Lost",1,"Did not meet criteria"
+"R01949","Site 01","Online ads",2026-11-24,,,,,"Lost",1,"Did not meet criteria"
+"R01950","Site 03","Online ads",2026-11-24,,,,,"Lost",1,"Did not meet criteria"
+"R01951","Site 04","Patient advocacy group",2026-11-24,,,,,"Lost",1,"Could not be reached"
+"R01952","Site 07","Online ads",2026-11-24,2026-11-26,,,,"Lost",2,"Declined after learning more"
+"R01953","Site 08","Physician referral",2026-11-24,2026-11-28,,,,"In progress",,
+"R01954","Site 08","Online ads",2026-11-24,,,,,"Lost",1,"Did not meet criteria"
+"R01955","Site 08","Online ads",2026-11-24,2026-11-25,,,,"In progress",,
+"R01956","Site 09","Online ads",2026-11-24,2026-11-26,2026-11-29,,,"In progress",,
+"R01957","Site 02","Physician referral",2026-11-25,2026-11-28,,,,"In progress",,
+"R01958","Site 02","Patient advocacy group",2026-11-25,,,,,"Lost",1,"Could not be reached"
+"R01959","Site 03","Physician referral",2026-11-25,2026-11-27,,,,"In progress",,
+"R01960","Site 03","Online ads",2026-11-25,,,,,"In progress",,
+"R01961","Site 03","Physician referral",2026-11-25,2026-11-27,,,,"In progress",,
+"R01962","Site 04","Physician referral",2026-11-25,,,,,"In progress",,
+"R01963","Site 06","Physician referral",2026-11-25,,,,,"In progress",,
+"R01964","Site 09","Patient advocacy group",2026-11-25,2026-11-28,,,,"In progress",,
+"R01965","Site 09","Online ads",2026-11-25,,,,,"Lost",1,"Could not be reached"
+"R01966","Site 12","Patient advocacy group",2026-11-25,,,,,"Lost",1,"Did not meet criteria"
+"R01967","Site 01","Online ads",2026-11-26,2026-11-30,,,,"In progress",,
+"R01968","Site 01","Patient advocacy group",2026-11-26,2026-11-30,,,,"In progress",,
+"R01969","Site 02","Physician referral",2026-11-26,2026-11-29,,,,"In progress",,
+"R01970","Site 02","Physician referral",2026-11-26,2026-11-28,,,,"In progress",,
+"R01971","Site 05","Online ads",2026-11-26,2026-11-29,,,,"In progress",,
+"R01972","Site 05","Online ads",2026-11-26,,,,,"Lost",1,"Not interested"
+"R01973","Site 08","Patient advocacy group",2026-11-26,2026-11-28,,,,"In progress",,
+"R01974","Site 11","Physician referral",2026-11-26,,,,,"In progress",,
+"R01975","Site 11","Physician referral",2026-11-26,,,,,"In progress",,
+"R01976","Site 12","Physician referral",2026-11-26,,,,,"Lost",1,"Could not be reached"
+"R01977","Site 12","Online ads",2026-11-26,,,,,"Lost",1,"Did not meet criteria"
+"R01978","Site 01","Physician referral",2026-11-27,,,,,"In progress",,
+"R01979","Site 02","Online ads",2026-11-27,,,,,"In progress",,
+"R01980","Site 04","Patient advocacy group",2026-11-27,,,,,"Lost",1,"Did not meet criteria"
+"R01981","Site 05","Online ads",2026-11-27,2026-11-30,,,,"In progress",,
+"R01982","Site 06","Physician referral",2026-11-27,,,,,"In progress",,
+"R01983","Site 06","Patient advocacy group",2026-11-27,,,,,"Lost",1,"Did not meet criteria"
+"R01984","Site 07","Online ads",2026-11-27,,,,,"In progress",,
+"R01985","Site 09","Online ads",2026-11-27,,,,,"In progress",,
+"R01986","Site 10","Online ads",2026-11-27,2026-11-29,,,,"In progress",,
+"R01987","Site 03","Online ads",2026-11-28,,,,,"In progress",,
+"R01988","Site 06","Online ads",2026-11-28,,,,,"In progress",,
+"R01989","Site 08","Online ads",2026-11-28,,,,,"Lost",1,"Did not meet criteria"
+"R01990","Site 10","Physician referral",2026-11-28,,,,,"In progress",,
+"R01991","Site 02","Online ads",2026-11-29,,,,,"In progress",,
+"R01992","Site 03","Patient advocacy group",2026-11-29,,,,,"In progress",,
+"R01993","Site 05","Online ads",2026-11-29,,,,,"In progress",,
+"R01994","Site 08","Online ads",2026-11-29,,,,,"In progress",,
+"R01995","Site 09","Online ads",2026-11-29,,,,,"In progress",,
+"R01996","Site 02","Online ads",2026-11-30,,,,,"In progress",,
+"R01997","Site 04","Online ads",2026-11-30,,,,,"In progress",,
+"R01998","Site 06","Physician referral",2026-11-30,,,,,"In progress",,
+"R01999","Site 07","Online ads",2026-11-30,,,,,"In progress",,
+"R02000","Site 07","Online ads",2026-11-30,,,,,"In progress",,
+"R02001","Site 07","Online ads",2026-11-30,,,,,"In progress",,
+"R02002","Site 08","Online ads",2026-11-30,,,,,"In progress",,
+"R02003","Site 12","Patient advocacy group",2026-11-30,,,,,"In progress",,
