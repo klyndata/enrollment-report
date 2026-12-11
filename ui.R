@@ -30,7 +30,7 @@ site_rows <- lapply(seq_len(nrow(sites)), function(i) {
 ui <- bslib::page_fluid(
   title = "Study EX-201 enrollment (synthetic data)",
   theme = bslib::bs_theme(version = 5, bg = "#ffffff", fg = "#1d1d1f"),
-  tags$head(tags$link(rel = "stylesheet", href = "report.css")),
+  tags$head(tags$link(rel = "stylesheet", href = "report.css"), visit_beacon("enrollment-report")),
 
   tags$main(class = "page",
     tags$header(
